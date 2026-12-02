@@ -1,0 +1,1787 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "EURGBP",
+  "base_currency": "EUR",
+  "quote_currency": "GBP",
+  "valuation_date": "2026-12-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "2026-12-01",
+  "quote_dossier_date": "2026-12-01"
+ },
+ "pair_convention": {
+  "spot_reference": "EUR/GBP 0.83447",
+  "spot_explanation": "EUR/GBP at 0.83447 means 1 EUR = 0.83447 GBP (1 December 2026 close). Rising = EUR strengthening vs GBP; falling = GBP strengthening vs EUR. The pair is quoted in pounds per euro, so a falling rate means sterling is strengthening.",
+  "bullish_means": "pair RISES (EUR strengthens vs GBP)",
+  "bearish_means": "pair FALLS (EUR weakens vs GBP)",
+  "base_dossier_tactical_stance": "Bearish EUR against the dollar, conviction 3, net score -0.3129 (strategic Bearish, conviction 2, -0.2189)",
+  "quote_dossier_tactical_stance": "Neutral GBP against the dollar, conviction 1, net score -0.0077 (strategic Bearish, conviction 3, -0.3085)"
+ },
+ "executive_summary": "EUR/GBP closed at 0.83447 on 1 December 2026. The pair is quoted in pounds per euro, so a falling rate means sterling is strengthening. It is down 0.04% over one month, 2.93% over three months, 3.49% over six months and 5.00% over a year, and it sits at the 3rd percentile of its 52-week closing range, 14 pips above the 17 November closing low of 0.83303. The main story is the 150bp gap between Bank Rate and the ECB deposit rate, which both central banks will reset on the same day, 17 December. Going into that day, the euro area's November flash inflation undershot (core 2.4%, services 3.1%), and the Bank of England's Deputy Governor called a December hike \"in play but not assured\". Against the dollar, both dossiers are bearish on their own currency. Head to head, the euro is the weaker leg over the next few weeks because of softer core inflation, a dovish-leaning ECB board turnover and French budget risk. Over six months, the euro area's current-account surplus, its USD 153.6bn goods surplus with the UK and a 9% purchasing-power discount push back against further sterling gains. The tactical stance is Bearish (pair lower), conviction 2, net score -0.2907. The strategic stance is Bearish by the narrowest possible margin, conviction 1, net score -0.1032. We expect 0.8300 in four weeks and 0.8300 by the end of May 2027, against outright forwards of about 0.8357 and 0.8418, and a short position earns roughly 1.5-1.8% a year in carry. The main caveat is where the pair is trading and how it is held: it is pressed against its 52-week lows, and BNY's Geoff Yu highlights that Euro (EUR) holdings are not extreme overall, but EUR/GBP stands out as heavily underheld. That means a euro-friendly surprise on 17 December would be amplified, so new shorts should be sold into rallies toward 0.8380-0.8392 rather than on breaks of the low.",
+ "market_context": {
+  "spot": 0.83447,
+  "performance_1m": "-0.04%",
+  "performance_3m": "-2.93%",
+  "performance_6m": "-3.49%",
+  "performance_1y": "-5.00%",
+  "range_52w_low": 0.83303,
+  "range_52w_high": 0.87864,
+  "range_52w_percentile": 3,
+  "valuation_assessment": "On 2021 World Bank purchasing-power parity, with Germany as the euro proxy, EUR/GBP's fair value is about 0.9178, which makes the euro roughly 9% cheap against sterling at 0.83447. ING's short-term fair-value model put the pair 1.8-2.8% below fair value in November. In real effective terms neither currency is stretched: the BIS index for the euro area is at the 64th percentile of its 33-month range and the UK's at the 52nd. The bilateral discount therefore comes from the cross itself, not from either currency's broad valuation. At the 3rd percentile of its 52-week closing range (closing range 0.83303-0.87864; intraday range 0.83188-0.87864 high 0.88017, spot at the 5th percentile intraday), the pair prices the full 150bp policy gap, a French risk premium and the UK's growth outperformance at the same time. That is a demanding combination to extend from here unless the ECB's 2027 path is cut. Almost all of the year's decline came in one leg: from a 24 September close of 0.86092 to a 30 October intraday low of 0.83209, about 3.3% in five weeks; since then the pair has gone sideways in a 73-pip band.",
+  "positioning": {
+   "base_cftc_net": "Legacy speculative accounts net short 142,710 euro contracts (week to 17 November); leveraged funds a five-year-record euro short of 76,587 contracts; asset managers net long 147,234 (five-year low)",
+   "base_cftc_percentile": 4,
+   "quote_cftc_net": "Legacy speculative accounts net short 32,304 sterling contracts (week to 17 November), mid-range; leveraged funds net long 28,790; asset managers net short 104,615 (14th percentile of five years)",
+   "quote_cftc_percentile": 50,
+   "net_pair_implication": "There is no futures contract on the cross, so the position is read from the two legs: leveraged funds are short euro and long sterling, an implied short EUR/GBP. BNY reports GBP-based investors have sharply increased hedging of euro assets and that the cross's underheld position is fast approaching three times its trailing 12-month average, a level not seen since 2024. Risk reversals have turned to their most euro-bullish since early October (11 November), and Russell Investments is tactically long euro-sterling. A euro-friendly surprise would therefore be amplified by a squeeze.",
+   "crowding_assessment": "Crowded on the sterling side (implied short EUR/GBP); part of the euro short is a dollar trade, so the cross crowding is overstated. This is the main reason tactical conviction is 2 and not higher."
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_down",
+   "support_levels": [
+    0.8319,
+    0.83,
+    0.8289,
+    0.8247,
+    0.82
+   ],
+   "resistance_levels": [
+    0.8392,
+    0.8413,
+    0.8438,
+    0.8528,
+    0.8614,
+    0.8706
+   ],
+   "key_moving_averages": "Simple averages of trading-day closes, fully stacked in bearish order. Spot 0.83447 is below the 50-day (0.84127; 68 pips, 0.81% below), 100-day (0.84862; 142 pips, 1.67% below), 200-day (0.85697; 225 pips, 2.63% below) and 200-week (0.85764; 232 pips, 2.70% below). The 200-week average is falling about 1.5 pips a week (0.000153) and spot has been below it for nine weeks; over 26 weeks it should drift about 40 pips lower to around 0.8537, inside the nine-touch 0.8528-0.8606 band, making 0.8530-0.8540 the main structural ceiling. ATR(14) is 0.00264 (26 pips).",
+   "chart_pattern": "Compression onto support, readable as a descending triangle: lower highs at 0.84023 (26 October) and 0.83917 (25 November) against a flat floor at 0.83209 (30 October) and 0.83188 (18 November); commentators also read a possible double bottom with initial signs of bottoming around 0.8315. Computed zones by touches: resistance 0.86140-0.86902 (10), 0.87060-0.87735 (10), 0.85280-0.86063 (9), 0.83351-0.83943 (4, spot inside), 0.84380-0.85063 (4), 0.88195-0.88690 (4); only one computed support zone, 0.82470-0.82885 (3 touches, containing the February 2025 trough of 0.8247). The October-November swing lows (0.83188-0.83209) and the 0.8300 and 0.8200 round numbers are supplementary, lighter evidence.",
+   "psychological_levels": [
+    0.82,
+    0.83,
+    0.84
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": 2.71,
+   "iv_3m": 2.81,
+   "iv_percentile": null,
+   "rv_1m": 2.32,
+   "rv_vs_iv": "Realised vol is 2.32% over 20 days and 2.41% over 60 days (252-day annualisation), among the lowest in G10. Even on the floor estimate, implied exceeds 20-day realised by about 0.5 vol, and by about 0.7-0.8 vol after correcting for the estimate's bias (true three-month IV probably near 3.0-3.1%), a positive variance risk premium. Options are not cheap against realised movement.",
+   "risk_reversals": "Skew cannot be seen in the estimate (no listed option on the cross), but dealer reporting has euro-sterling risk reversals at their most euro-positive since early October (11 November reading), so hedgers are paying for euro upside, not euro downside.",
+   "vol_term_structure": "Estimated ATM implied vol 2.71% at 40 days, 2.81% at 96 days and 2.97% at 187 days (observed 29 November): gentle contango with no visible premium for the 17 December ECB/BoE double decision. The estimate comes from listed euro and sterling options with realised correlation 0.899 and ran 8.7% below direct dealer quotes in August.",
+   "vol_regime": "Low volatility / range-bound; options price a one-month one-standard-deviation move of about 65 pips"
+  },
+  "recent_regime": "The pair moved from a policy-driven grind in the summer to a sharp sterling rally between late September and late October, when French budget stress and the start of BoE hikes coincided. Since 22 October it has traded in a tight 0.8319-0.8392 range, with closes between 0.83303 and 0.83818. Speculative and hedging flows reached an extreme while price stopped falling, and the BoE's 5 November hike did not produce a new low. The last three sessions drifted from 0.83700 to 0.83447, after a softer euro-area flash and Breeden's cautious comments partly cancelled each other out. The regime now going into the 17 December decisions is compression at the lows.",
+  "citations": [
+   "https://www.fxstreet.com/news/british-pound-scope-for-further-strength-against-euro-ing-202611181313",
+   "https://www.exchangerates.org.uk/news/47724/2026-11-09-euro-to-pound-prediction-the-eur-is-undervalued-against-gbp-say-ing.html",
+   "https://research.titanfx.com/cftc/cot-eur",
+   "https://research.titanfx.com/cftc/cot-gbp",
+   "https://www.indexmundi.com/facts/indicators/PA.NUS.PPP/rankings",
+   "https://www.fxstreet.com/news/eur-gbp-price-forecast-euro-fails-to-take-off-from-19-month-lows-around-08320-202611181250",
+   "https://www.fxstreet.com/news/eur-gbp-price-forecast-buyers-regain-some-ground-as-rsi-approaches-neutral-territory-202611251316",
+   "https://www.fxstreet.com/news/british-pound-positioning-points-to-downside-against-euro-bny-202611250735",
+   "https://www.fxstreet.com/news/eur-gbp-price-forecast-resistance-at-the-08400-area-keeps-holding-bulls-back-202611260827",
+   "https://www.bloomberg.com/news/articles/2026-11-11/euro-pound-options-turn-bullish-as-traders-bet-on-bigger-rebound",
+   "https://www.icmarkets.com.au/blog/technical-outlook-and-review-2nd-december-2026-ic-markets/"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 2.5,
+  "quote_policy_rate": 4,
+  "rate_differential_bps": -150,
+  "annualised_carry_bps": -150,
+  "pair_3m_iv": 2.81,
+  "pair_3m_iv_source": "Estimate, not a quote: triangle estimate derived from listed CME euro and sterling options with a realised correlation of 0.899 (96-day tenor, observed 2026-11-29). EUR/GBP has no listed option; the method ran about 8.7% below direct dealer quotes for this cross in August, so treat as a floor.",
+  "carry_to_vol_ratio": -0.53,
+  "carry_regime": "Carry working for sterling (negative carry for a long EUR/GBP position; a short earns it)",
+  "breakeven_move": "A short position earns about 10 pips a month on policy carry (12 pips on the futures premium); the euro must rise more than about 31-37 pips over three months and 62-74 pips over six months against sterling to erase the carry.",
+  "forward_points": {
+   "1m": "+12.2 pips (outright 0.83569; euro at a forward premium; +10.3 pips on the 150bp policy gap alone)",
+   "3m": "+36.9 pips (outright 0.83816; +31.2 pips on the policy gap alone)",
+   "6m": "+73.7 pips (outright 0.84184; +62.4 pips on the policy gap alone)"
+  },
+  "carry_assessment": "The policy differential is -150bp for long EUR/GBP: the ECB deposit rate is 2.50% (as of 24 November) and Bank Rate 4.00% (as of 23 November). A short position earns this. The annualised premium between listed euro and sterling futures (December to January contracts) was 177.2bp on 29 November; this combines the interest differential and the cross-currency basis, which cannot be separated, so it is not the policy differential but what a rolled futures position actually pays (a long pays it). Policy carry over estimated three-month implied volatility is -0.53 (150bp / 2.81%); against 60-day realised volatility it is -0.62, one of the best carry-to-risk ratios among the European crosses (the volatility estimate runs low, so the true ratio is probably somewhat smaller in absolute terms). Carry is working for sterling and is a meaningful share of expected return in a pair this quiet; ING describes it as meaningful support for sterling. Break-even moves for a short at spot are about 10 pips a month on policy carry and 12 pips on the futures premium, about 31-37 pips over three months and 62-74 pips over six months. Forward points derived from the 177.2bp premium on the 0.83447 spot are +12.2, +36.9 and +73.7 pips at one, three and six months (0.83569, 0.83816, 0.84184); on the 150bp policy gap alone they would be +10.3, +31.2 and +62.4 pips. The euro trades at a forward premium because sterling yields more, so forwards build in euro appreciation that our path does not expect. The regime would change only if the BoE-ECB gap were expected to narrow, which current pricing does not show."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.27,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.27,
+   "weight_adjustment_reason": "Adjusted from the default 0.24 at both horizons. EUR/GBP is a low-risk-beta European cross that trades mainly on the relative pricing of two central banks that decide on the same day, 17 December; the weight taken from USD Liquidity is partly reassigned here.",
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "The policy differential is 150bp against the euro: the ECB deposit rate is 2.50% and Bank Rate 4.00%. Both banks decide on 17 December. The ECB hike to 2.75% stayed about 96% priced even after November's euro-area flash inflation undershot, so the information in the euro leg is the 2027 path in the new staff projections, where one or two further hikes are still priced and some economists doubt any are needed. The sterling leg is less secure on the day: after Deputy Governor Breeden called a further increase 'in play but not assured' on 1 December, December pricing slipped to roughly 85-87%, which leaves a hold as a minority risk. Netting the two, a cautious ECB projection round is the more likely relative surprise after core HICP fell to 2.4%, while the BoE retains a hawkish MPC majority. Carry of 150bp a year paid to holders of short EUR/GBP, against an estimated three-month implied volatility near 2.8%, is a meaningful cushion for the sterling side. Transmission runs through the relative repricing of 2027 paths at the front end of both curves.",
+    "key_bilateral_metrics": [
+     "Policy differential -150bp (ECB deposit 2.50% as of 24 November; Bank Rate 4.00% as of 23 November)",
+     "ECB 17 December hike about 96% priced after the November flash; one or two further hikes priced after December",
+     "BoE 17 December hike about 85-87% priced after Breeden's 1 December speech; two to three 2027 hikes priced",
+     "Listed euro-sterling futures premium 177.2bp annualised (observed 29 November), interest differential plus basis",
+     "Estimated three-month implied volatility 2.81% (96-day tenor); policy carry-to-vol about -0.53"
+    ],
+    "what_is_priced": "About 24bp of ECB tightening and about 21-22bp of BoE tightening are priced for 17 December. We expect the ECB projections to remove 15-25bp of the 2027 euro path, while the BoE delivers with dissents. That leaves the policy gap unchanged or wider against the euro, and the gap is not fully reflected in pricing of the euro leg.",
+    "citations": [
+     2,
+     3,
+     4,
+     5,
+     7,
+     36,
+     42
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 52,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "Over one to six months, the priced paths are close to parallel. The ECB is priced to about 3.25% by June 2027 and the BoE to about 4.70%, which keeps the gap near 145bp, against 150bp today. Both look over-priced by similar amounts. The euro dossier expects the ECB to stop at 3.00%, about 25bp below pricing, and the sterling dossier expects the BoE to peak at 4.50%, about 20bp below pricing. Symmetric over-pricing leaves the differential roughly where it is, so carry decides the factor, and 150bp a year favours sterling. Timing is asymmetric, and that is the main risk to the stance. The verified central-bank calendar lists BoE decisions on 4 February (with a Monetary Policy Report) and 18 March, both provisional, but no ECB decision between 17 December and 31 March. Inside the first three months, the sterling path therefore has more scheduled chances to be trimmed. Beyond the first quarter, the ECB leadership turnover skews the euro path lower. Ten-year yields show the same ordering: in October's monthly data gilts paid 192bp over Bunds, and on 25 November the gap was about 180bp.",
+    "key_bilateral_metrics": [
+     "Priced June 2027: ECB about 3.25%, BoE about 4.70%; implied gap about 145bp",
+     "Expected peaks: ECB 3.00%, BoE 4.50% (both about 20-25bp below pricing)",
+     "10-year differential -192bp (October monthly: Bund 3.42%, gilt 5.34%); about -180bp on 25 November",
+     "Scheduled to end-March: BoE 4 February (MPR, provisional) and 18 March (provisional); no ECB decision listed after 17 December",
+     "Carry to short EUR/GBP about 1.5% a year, or roughly 0.375% over three months"
+    ],
+    "what_is_priced": "Markets price roughly parallel tightening of about 70-75bp by mid-2027 at both banks. We see both paths over-priced by a similar 20-25bp, so the differential holds and carry favours sterling. The unpriced risk to the view is a BoE that endorses a lower plateau at its 4 February report before the ECB has a scheduled chance to reprice.",
+    "citations": [
+     3,
+     12,
+     15,
+     16,
+     36,
+     42
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish. Tactical confidence (53) is slightly higher than strategic (52). In December the ECB projection round meets a soft November flash. Over the strategic horizon the two over-priced paths largely cancel, and the BoE has more scheduled repricing dates than the ECB inside the window.",
+   "carry_analysis": {
+    "reference": "See bilateral_carry_analysis: annualised carry -150bp (long EUR/GBP pays the 150bp policy differential each year; short EUR/GBP earns it); three-month implied vol 2.81% (estimate); carry-to-vol -0.53; carry working for sterling.",
+    "note": "Primary figure is the policy differential of -150bp. The futures premium is 177.2bp (annualised premium between listed euro and sterling futures, December to January contracts, observed 29 November 2026); it combines the interest differential and the cross-currency basis, which cannot be separated, and is not the policy-rate differential. Three-month implied vol of 2.81% is an ESTIMATE derived from listed CME euro and sterling options using a realised correlation of 0.899 (96-day tenor, observed 29 November 2026); EUR/GBP has no listed option and the method understated direct Eurex quotes by about 8.7% in August, so treat it as a floor and the true carry-to-vol ratio as probably somewhat smaller in absolute terms. Carry regime: carry is working for sterling; a 150bp pick-up in a cross this quiet is a material return per unit of risk. Break-even: a short earns about 0.125% a month (roughly 10 pips) and about 0.375% over three months (roughly 31 pips); the euro would need to rise by more than that against sterling to wipe out the carry."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The near-term data differential favours sterling. Euro-area flash HICP fell to 3.7% in November from 4.0%, below the 3.9% Reuters median. Core eased to 2.4% from 2.6% and services to 3.1% from 3.3%, which points to no second-round effects and strengthens the case for cautious ECB projections on 17 December. UK inflation is higher and stickier in the measures the MPC watches: headline 3.6%, core 2.8% and services 3.7% in October. UK growth is also firmer, with 0.7% in the third quarter against 0.4% in the euro area, and a November composite PMI of 52.3 against 51.7. Breeden said growth and wage pressure had been more resilient than expected. The UK releases due before the decision are October GDP on 11 December, labour data on 15 December and November CPI on 16 December. They are more likely to confirm a BoE hike than to derail it. Transmission runs through relative policy expectations: soft euro core data cut the euro's 2027 path, while UK services inflation keeps the BoE path intact.",
+    "key_bilateral_metrics": [
+     "Core inflation: euro area 2.4% (November flash) vs UK 2.8% (October)",
+     "Services inflation: euro area 3.1% vs UK 3.7%",
+     "Headline: euro area 3.7% (3.9% expected) vs UK 3.6%",
+     "Q3 GDP q/q: euro area +0.4% vs UK +0.7%",
+     "November composite PMI: euro area 51.7 vs UK 52.3"
+    ],
+    "what_is_priced": "The euro undershoot barely moved December ECB pricing, so the downside to 2027 euro hikes has not yet been priced. UK pricing already assumes firm data. We expect November UK CPI at 3.6-3.8% with services near 3.7%, which confirms pricing rather than challenging it.",
+    "citations": [
+     1,
+     2,
+     4,
+     17,
+     18,
+     39,
+     40
+    ]
+   },
+   "strategic": {
+    "stance": "Bullish",
+    "confidence": 52,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Over one to six months, the inflation-growth mix turns against sterling. The Bank of England projects CPI at about 4.5% in the first quarter of 2027 and near 5% in the second, driven by a January energy-cap rise of about 26%. Regular pay growth of 3.5% means real wages are flat, and the OBR has cut 2027 UK growth to 1.0%. In the euro area, headline inflation is already falling from its October peak as energy base effects turn, and core is at 2.4%. Germany's 2027 budget gives a fiscal impulse, and economists forecast euro-area growth of 1.3% in 2027. The growth differential, which favours the UK now, should narrow or reverse by the spring. Sterling would then carry the more stagflationary profile: high inflation that forces tightening into weakening real incomes. The higher UK inflation supports BoE rates, but that channel is scored under Policy & Rates. Here the quality of the mix matters, and it is mildly euro-positive for the pair.",
+    "key_bilateral_metrics": [
+     "BoE projection: UK CPI about 4.5% in 2027 Q1 and near 5% in Q2",
+     "UK energy cap about +26% in January 2027",
+     "Growth forecasts for 2027: UK 1.0% (OBR) vs euro area 1.3% (Reuters poll)",
+     "UK regular pay 3.5% vs CPI 3.6%: real pay about zero",
+     "Euro-area core HICP 2.4% (November flash), falling"
+    ],
+    "what_is_priced": "Markets price UK inflation persistence through the BoE curve but not the growth hit from the January energy cap. In the euro area, cooling inflation is being priced but the German fiscal support for growth is not. The relative growth turn in the euro's favour by spring is not in current pricing.",
+    "citations": [
+     1,
+     12,
+     16,
+     23,
+     30,
+     41
+    ]
+   },
+   "horizon_split": "The stance flips. Tactically, the December data window favours sterling: soft euro core inflation and firm UK services inflation and growth. Over six months, the UK energy-cap shock squeezes real incomes and narrows the growth gap while euro-area headline inflation falls, so the mix turns mildly euro-positive.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "EUR/GBP sits in the low risk-sensitivity group of crosses, and both dossiers find their currency's own beta to global equities close to zero. The 60-day correlation of EUR/USD with VIX changes is +0.05, and the 20-day correlation of GBP/USD with the S&P 500 is 0.00. The VIX rose to 26.8 on 26 November before easing to 23.8, and US high-yield spreads widened. In both legs, though, the transmission ran through the dollar rather than through either currency's own risk premium. The tail risks pull in opposite directions. An escalation in the Middle East or a gas spike hits the euro, which has the larger energy-import exposure. A credit-led risk-off that tests deficit financing hits sterling, which runs a current-account deficit, while the euro area runs a surplus. With no measurable bilateral beta and offsetting tails, the factor has no tactical direction.",
+    "key_bilateral_metrics": [
+     "VIX 23.81 (27 November); 26.8 on 26 November",
+     "EUR/USD correlation with VIX changes +0.05 (60-day)",
+     "GBP/USD correlation with the S&P 500 0.00 (20-day), +0.15 (120-day)",
+     "Current account: euro area +1.92% of GDP vs UK -2.5%",
+     "Euro high-yield spread 359bp, up 103bp in three months"
+    ],
+    "what_is_priced": "Equities price a correction, not a recession, and neither leg carries a measurable risk premium beyond its dollar exposure. We see no mispricing between the two legs on this factor over four weeks.",
+    "citations": [
+     19,
+     20
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Over six months the risk regime matters to EUR/GBP mainly through which tail materialises. A deeper AI-led equity correction that spreads into credit would expose sterling's need to finance a current-account deficit of about 2.5% of GDP. The Bank of England has flagged hedge-fund repo concentration in gilts as a channel. An energy-led shock would instead hit the euro area harder, given EU gas storage at a record low for the date and France's elevated sovereign spread. A benign outcome, with energy easing and equities recovering, would lift both currencies against the havens without a clear bilateral winner. The 120-day correlations show weak structure for both legs. With credible tails on each side and no dominant regime, the factor stays Neutral, and a VIX move above 32 is the test of which leg is more exposed.",
+    "key_bilateral_metrics": [
+     "EUR/USD 120-day correlation with the S&P 500 +0.11; GBP/USD +0.15",
+     "EU gas storage 66% (27 November) vs five-year average near 86%",
+     "UK current-account deficit 2.5% of GDP (Q2 2026)",
+     "OAT-Bund spread 147bp (26 November)"
+    ],
+    "what_is_priced": "Neither the credit-funding tail for sterling nor the energy tail for the euro is priced in a way that favours one leg. We see them as roughly equally likely over six months.",
+    "citations": [
+     19,
+     21,
+     22,
+     26
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral at 50. The pair's beta to global risk is low, and the euro's energy tail and sterling's deficit-financing tail offset each other at both horizons.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.06,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 55,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "No CFTC contract exists for EUR/GBP, so pair positioning has to be inferred from the two legs, and that inference points to a crowded short in the pair. Legacy speculative accounts are net short 142,710 euro contracts, at the 4th percentile of the history since 1999. In sterling they are net short only 32,304 contracts, mid-range after five weeks of covering. Leveraged funds amplify the gap: they hold a five-year-record euro short of 76,587 contracts but are net long 28,790 sterling contracts, which is an implied short-EUR/long-GBP position. Bank research leans the same way: ING forecasts 0.83 at year-end and J.P. Morgan holds a short EUR/GBP position. Much of the euro short is a dollar trade, so the implied cross position overstates true pair crowding. Even so, the asymmetry means a hawkish ECB surprise on 17 December, or a BoE hold, would meet a market leaning one way. The latest positioning predates 17 November, because the following report was delayed.",
+    "key_bilateral_metrics": [
+     "EUR legacy non-commercial net -142,710 (17 November), 4th percentile of history",
+     "GBP legacy non-commercial net -32,304 (17 November), mid-range",
+     "Leveraged funds: EUR -76,587 (five-year extreme) vs GBP +28,790",
+     "Asset managers: EUR +147,234 (five-year low) vs GBP -104,615 (14th percentile of five years)",
+     "Bank research leaning short the pair: ING 0.83 year-end; J.P. Morgan short EUR/GBP"
+    ],
+    "what_is_priced": "Speculative positioning, inferred from the two legs, already prices a weaker euro against sterling, and bank research agrees. A relative surprise in the euro's favour on 17 December would meet that crowding and produce a squeeze out of proportion to the news.",
+    "citations": [
+     7,
+     24,
+     25,
+     32
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Over several months, real-money positioning decides the factor, and it is under-allocated to both currencies at once. Asset managers hold their smallest euro long in five years, at 147,234 contracts, and a sterling short of 104,615 contracts, at the 14th percentile of five years. Each leg has a reserve of potential buying. For the euro, it is re-allocation after the French election if the risk premium compresses, helped by reserve diversification: the dollar's reserve share fell to 56.7% on higher euro holdings. For sterling, it is a reduction of post-Brexit hedges as the EU reset proceeds and higher gilt yields make hedging back into sterling cheaper. The two dossiers score their own strategic positioning Bullish at almost identical confidence, 52 for the euro and 51 for sterling, so the net pair signal is close to zero. The speculative skew that drives the tactical signal tends to mean-revert inside a month rather than persist for a whole quarter.",
+    "key_bilateral_metrics": [
+     "Asset managers EUR long +147,234: smallest in five years",
+     "Asset managers GBP short -104,615: 14th percentile of five years; record -156,307",
+     "Dollar share of global reserves 56.7% in Q2, with euro holdings rising",
+     "Both dossiers score strategic positioning Bullish for their own currency (52 and 51)"
+    ],
+    "what_is_priced": "A light real-money allocation to both currencies is priced. Neither re-allocation, euro after the French election or sterling on the EU reset, clearly dominates inside six months.",
+    "citations": [
+     24,
+     25,
+     29
+    ]
+   },
+   "horizon_split": "The stances differ. Tactically, the implied short-EUR/long-GBP skew among speculators and leveraged funds is a contrarian Bullish signal for the pair into 17 December. Strategically, real money is under-allocated to both currencies, so the net signal is Neutral. Flow evidence on the cross itself: BNY's custody data add a cross-specific measure that the futures legs cannot show. It reports that 'EUR/GBP positioning went from nearly flat to extreme in just six months.' It also argues there is little room to add to these hedges without a further hawkish repricing of BoE expectations, which looks unlikely. This is consistent with the tactical Bullish reading of this factor and sets the stop placements in the trade plan.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Amplified short EUR/GBP. Specs are deeply short the euro and only lightly short sterling, and leveraged funds are short the euro and long sterling. The implied pair position is crowded on the sterling side, though part of the euro short is a dollar trade.",
+     "unwind_trigger": "A BoE hold or a vote with three or more dissents on 17 December, or ECB projections that endorse the priced 2027 hikes, at the same meeting date when both legs reprice at once.",
+     "historical_analogue": "Sterling speculators covered 74,660 contracts in five weeks, from -106,964 on 13 October to -32,304 on 17 November, which shows how fast one leg's crowding can unwind. The far larger euro short has not yet faced a comparable test.",
+     "contrarian_case": "Shorts of the pair are paid 150bp of carry and have bank research on their side, but the December decisions are largely priced. A dovish-sounding BoE, with Breeden already signalling hesitation, against an ECB that does not explicitly rule out 2027 hikes, would force a crowded position to cover before year-end liquidity thins."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Balanced. Asset managers are underweight both currencies, the euro long at a five-year low and the sterling short at the 14th percentile of five years, so the reserve buyers offset.",
+     "unwind_trigger": "For the euro, a benign French first round on 18 April 2027. For sterling, visible trade gains from the EU reset and a credible BoE plateau that reduces hedging demand.",
+     "historical_analogue": "Asset managers reduced their sterling short by about 41,000 contracts between mid-October and mid-November as the BoE turned hawkish, which shows real-money hedges do respond to policy over weeks rather than days.",
+     "contrarian_case": "The consensus treats sterling's relative strength as durable, but real money is still structurally short sterling and only modestly long the euro. If French risk clears before UK hedges are cut, euro re-allocation could dominate. That is a scenario rather than a base case, so it argues for caution, not for reversing the view."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.16,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 52,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Over four weeks, the external factor turns on European gas, and the euro is the more exposed leg. EU storage was 66% full on 27 November, against 76.4% a year earlier and a five-year average near 86%. Qatari LNG is under force majeure through December, and the ban on remaining long-term Russian LNG starts on 1 January. TTF was about EUR 85-87/MWh, 25% above its one-year low. The UK is also tight, with lower storage than its neighbours, but the measured sensitivity is larger for the euro. On 20-day returns, EUR/USD correlates -0.48 with TTF, while GBP/USD correlates -0.24 with Dutch gas. Brent shows a smaller gap: -0.42 for EUR/USD and -0.33 for GBP/USD. A cold December that lifts TTF above EUR 100/MWh would therefore weigh on the euro more than on sterling. The UK's September trade deficit of GBP 22.3bn, wider than expected, is a partial offset.",
+    "key_bilateral_metrics": [
+     "EU gas storage 66% (27 November) vs 76.4% a year earlier",
+     "TTF front month about EUR 85-87/MWh; one-year low EUR 69.47",
+     "20-day gas sensitivity: EUR/USD -0.48 to TTF vs GBP/USD -0.24 to Dutch gas",
+     "20-day Brent sensitivity: EUR/USD -0.42 vs GBP/USD -0.33",
+     "UK trade deficit GBP 22.3bn in September (GBP 19.2bn expected)"
+    ],
+    "what_is_priced": "TTF in the mid-80s prices a cold but supplied winter. A December spike above EUR 100/MWh, which the euro dossier puts at about 30%, is not priced and would hit the euro leg harder.",
+    "citations": [
+     19,
+     21,
+     22
+    ]
+   },
+   "strategic": {
+    "stance": "Bullish",
+    "confidence": 54,
+    "evidence_type": [
+     "trade_balance",
+     "valuation"
+    ],
+    "bilateral_analysis": "Over six months, the structural external balance favours the euro. The euro area runs a current-account surplus of EUR 160.0bn over January-September despite the energy shock. The UK ran a deficit of 2.5% of GDP in the second quarter: goods 7.0% of GDP, services surplus 6.5%, and a widening primary-income deficit as higher gilt yields reprice foreign-held debt. Bilaterally, IMF data for 2024 show euro-area goods exports to the UK of USD 312.0bn against imports of USD 158.4bn, a USD 153.6bn surplus. That is a persistent commercial demand for euros from UK importers. On commodities, both economies are energy importers and the direction rules give a negative for both legs. The UK's January energy-cap rise of about 26% hits household real incomes directly, while euro-area headline inflation is already easing. Valuation adds weight: on 2021 World Bank purchasing-power parity the euro is about 9% cheap against sterling, and ING's short-term fair-value model put the euro 1.8-2.8% undervalued against sterling in November. The offset is that EU storage must be refilled in 2027 without Russian LNG.",
+    "key_bilateral_metrics": [
+     "Current account: euro area EUR 160.0bn surplus (Jan-Sep 2026) vs UK -2.5% of GDP (Q2 2026)",
+     "Bilateral goods (IMF, 2024): euro-area exports to UK USD 312.0bn, imports USD 158.4bn; euro-area surplus USD 153.6bn",
+     "UK goods deficit 7.0% of GDP; primary-income deficit widened to GBP 3.8bn",
+     "PPP (World Bank 2021): euro about 9% cheap vs sterling",
+     "ING short-term fair-value model: EUR/GBP 1.8-2.8% below fair value (November)"
+    ],
+    "what_is_priced": "Markets focus on the BoE-ECB gap and treat the UK's external deficit as a known feature. A widening UK income deficit and the January energy squeeze are not priced. Nor is the euro's undervaluation against sterling, which is near the top of its recent range on ING's model.",
+    "citations": [
+     8,
+     19,
+     20,
+     23,
+     33,
+     38
+    ]
+   },
+   "horizon_split": "The stance flips. Over four weeks, record-low EU gas storage makes the euro the more exposed leg to a winter spike (Bearish). Over six months, the euro area's surplus, its bilateral goods surplus with the UK, the UK's energy-cap shock and the euro's valuation discount dominate (Bullish), with higher weight and confidence. Bilateral trade (IMF DOTS, goods, 2024): EUR exports to GBP USD 312.0bn; EUR imports from GBP USD 158.4bn; GBP exports to EUR USD 196.0bn; GBP imports from EUR USD 345.0bn. The euro area's net goods balance with the UK is a USD 153.6bn surplus. The two sides report different totals, which is normal for mirror statistics, but both show the euro area as the large net exporter.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "Euro area, a large net importer of gas, LNG and oil. Under the direction rules, oil up gives -EUR and TTF gas up gives -EUR. Measured sensitivity is high: EUR/USD correlates -0.48 with TTF and -0.42 with Brent on 20-day returns.",
+    "quote_commodity_profile": "UK, a net energy importer with some domestic North Sea output. Under the direction rules, oil up gives -GBP and TTF/NBP gas up gives -GBP. Measured sensitivity is lower: GBP/USD correlates -0.24 with Dutch gas and -0.33 with Brent on 20-day returns.",
+    "net_effect_calculation": "Step 1: gas up is negative for both legs under the rules (-EUR, -GBP). Step 2: the measured euro sensitivity to TTF (-0.48) is about twice sterling's (-0.24), so the net effect of a gas rise is EUR weaker than GBP, and the pair falls. Step 3: oil up is negative for both (-EUR, -GBP), with euro sensitivity of -0.42 against -0.33 for sterling, a small net negative for the pair. Step 4: netting gives a mild pair-negative exposure to energy price rises, concentrated in gas.",
+    "scenario_oil_up_10pct": "Mildly bearish for the pair: both legs weaken, the euro slightly more on its higher oil sensitivity and larger import bill. The effect is a few tenths of a percent at most.",
+    "scenario_oil_down_10pct": "Mildly bullish for the pair: the euro gains slightly more from a smaller energy deficit and faster headline disinflation. The effect is small and secondary to gas.",
+    "dominant_commodity_driver": "European natural gas (TTF), given record-low EU storage for the date and the euro's roughly double sensitivity to it."
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.09,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.14,
+   "weight_adjustment_reason": "Adjusted from the defaults of 0.07 and 0.12. Both central banks are in active hiking cycles with divergent guidance and a same-day decision on 17 December. The ECB's leadership turnover inside the horizon makes communication a larger bilateral driver than for a typical cross.",
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "The guidance differential favours sterling into 17 December. The ECB holds to a meeting-by-meeting approach without pre-commitment. Vice-President Vujcic said 2027 hike expectations could prove justified, while Klaas Knot, the hawkish candidate for the presidency, spoke only of 'a bit of extra tightening'. The BoE's November minutes showed four members (Lombardelli, Greene, Pill and Mann) arguing for further near-term increases. Pill has since said the Bank waited too long and has 'further to go'. Breeden's 1 December caution is the main hawkish-majority risk, but it sits within a committee still leaning toward tightening. Sequencing and stakes differ: the ECB decision carries new staff projections, the higher-impact communication, while the BoE decision on the same day has no Monetary Policy Report. After a November flash with core at 2.4%, the projection round is more likely to sound cautious than to validate 2027 hikes.",
+    "key_bilateral_metrics": [
+     "ECB: meeting-by-meeting, no pre-commitment; 17 December includes staff projections",
+     "BoE: four MPC members signalled further near-term hikes in November minutes",
+     "Pill (late November): Bank 'waited too long', 'further to go'",
+     "Breeden (1 December): further increase 'in play but not assured'",
+     "Knot: only 'a bit of extra tightening' needed"
+    ],
+    "what_is_priced": "Markets have bought the December hike message at both banks. The gap is in 2027: euro pricing assumes hikes that ECB communication does not endorse, while sterling pricing broadly matches the hawkish MPC majority.",
+    "citations": [
+     4,
+     6,
+     11,
+     15,
+     37
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Over six months, the decisive difference is personnel. Isabel Schnabel, the ECB board's most prominent hawk, leaves on 3 January. Christine Lagarde leaves on 7 February, and the reported favourite to succeed her, Pablo Hernandez de Cos, is described as slightly more dovish than Knot. A reported Paris-Berlin arrangement would give the Schnabel portfolio to a French nominee, and Philip Lane's term ends on 31 May. Three of six Executive Board seats change inside the horizon, which tilts the euro's reaction function toward a shorter cycle than priced. The MPC has no scheduled membership changes in the window. Its credibility questions are about speed rather than direction, and it has a 4 February Monetary Policy Report (provisional) at which to set out its medium-term path. The risk to the stance is that the February report endorses a 4.50% plateau and trims sterling pricing, or that Knot wins the presidency at the 17-18 December European Council.",
+    "key_bilateral_metrics": [
+     "ECB: Schnabel leaves 3 January 2027, Lagarde 7 February, Lane's term ends 31 May",
+     "ECB presidency: Hernandez de Cos reported favourite; Knot the hawkish alternative",
+     "BoE: no MPC changes scheduled; 4 February 2027 MPR (provisional)",
+     "65% of economists see 2.75% as the ECB peak vs two further hikes priced"
+    ],
+    "what_is_priced": "Euro pricing assumes a reaction function as hawkish as the departing board's. Sterling pricing assumes the current hawkish majority holds. We expect the euro side of that assumption to break first.",
+    "citations": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish at 53. Tactically, the BoE majority's guidance is more hawkish than the ECB's into a same-day decision. Strategically, the ECB's board turnover reinforces the gap, offset by the risk that the BoE's 4 February report trims sterling pricing.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "The event calendar over the next four weeks is asymmetric against the euro. France's 2027 finance bill reaches its constitutional deadline on 17 December after the National Assembly rejected the revenue part 458-0. The government must then choose between an unprecedented ordinance, Article 49.3 with a censure risk, or a special rollover law. The euro dossier puts a government collapse at about 15%. The European Council on 17-18 December is expected to settle Lagarde's successor, a binary for the euro's policy outlook. The UK has no comparable domestic binary: the Burnham government is stable, the Budget is behind it, and the EU reset was signed on 20 November. Middle East energy risk is shared but, as the external factor shows, falls harder on the euro. Event clustering on 17 December amplifies the effect: the ECB, the BoE, the French deadline and the summit all fall within about 36 hours.",
+    "key_bilateral_metrics": [
+     "French finance bill: Assembly rejected revenue part 458-0; deadline 17 December",
+     "European Council 17-18 December: ECB presidency decision expected",
+     "UK: stable government; Labour 27%, Conservatives 23%, Reform UK 21% (YouGov, mid-November)",
+     "UK-EU reset signed 20 November; no UK binary event before year-end"
+    ],
+    "what_is_priced": "The OAT-Bund spread at 147bp prices adoption of the budget by decree. A December censure motion that topples the French government is not priced and would hit the euro leg alone.",
+    "citations": [
+     13,
+     26,
+     27,
+     29
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "Over the strategic horizon, the largest scheduled political event for the pair is the French presidential election: first round on 18 April 2027, second round on 2 May. The pre-election campaign falls inside the window, and the risk premium tends to build into such a vote rather than appear on the day. ING expects French politics to keep a premium in the euro until the election. The UK side is quieter. English local elections in early May are the first electoral test for the Burnham government, but no general election is due until 2029, and the EU reset gives a mild sterling-positive narrative. Reform UK and the Conservatives have pledged to undo the reset, which is a distant tail. Ukraine and Middle East outcomes are two-sided for both currencies, with energy transmission falling more on the euro. On balance, the event distribution has a fatter euro-negative tail, centred on France.",
+    "key_bilateral_metrics": [
+     "French presidential election: 18 April and 2 May 2027",
+     "English local elections: first week of May 2027",
+     "OAT-Bund spread 147bp vs 61bp six months ago",
+     "UK-EU package estimated at +0.4% of GDP over time"
+    ],
+    "what_is_priced": "Euro pricing carries a French premium but not a market-hostile first-round result, which the euro dossier puts at about 20%. UK pricing assumes political stability, which we share.",
+    "citations": [
+     26,
+     28,
+     29
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish. Strategic confidence (54) is higher than tactical (53) because the French presidential campaign falls inside the strategic window, while the December French budget mechanics are more likely to resolve without a shock.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": [
+     "rates",
+     "macro_data"
+    ],
+    "bilateral_analysis": "Fiscal risk is present on both sides but quiet over four weeks. In the euro area it is concentrated in France. The OAT-Bund spread has compressed to 147bp from a late-October peak of 178bp, the widest since 2011. Moody's held France at Aa3 with a negative outlook, and S&P moved to a negative outlook at A+ with a 2027 deficit forecast of 5.3% of GDP. In the UK, the 28 October Budget left GBP 15bn of headroom against the fiscal mandate, gilts barely moved, and the Bank of England finds term premia stable and gilt and repo markets functioning well. Sovereign ratings are close: the UK is rated AA/Aa3/AA- against France at A+/Aa3/A+, while Germany is AAA. Neither leg faces a fiscal event before year-end beyond the French budget mechanics, which are scored under event risk. The fiscal differential therefore gives no tactical signal.",
+    "key_bilateral_metrics": [
+     "OAT-Bund spread 147bp (26 November); 178bp peak in late October",
+     "France deficit 5.4% of GDP (2026), 5.3% forecast for 2027 (S&P)",
+     "UK fiscal headroom GBP 15bn; PSNB 4.2% of GDP (2026-27)",
+     "Gilt-Bund 10-year spread about 180bp (25 November)"
+    ],
+    "what_is_priced": "French spreads price a budget adopted by decree, and gilts price a stable UK fiscal path. We agree with both pricings for December.",
+    "citations": [
+     26,
+     30
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": [
+     "rates",
+     "macro_data"
+    ],
+    "bilateral_analysis": "Over six months both legs carry fiscal tails of similar size. France goes into its presidential election with no prospect of consolidation, a deficit near 5.3% of GDP, and a TPI backstop whose conditionality France does not meet. The euro dossier expects the spread to widen toward 160-180bp into April. The UK's buffer is thin: the OBR estimates that a 1-percentage-point rise in gilt yields and rate expectations adds about GBP 16bn to borrowing, more than the GBP 15bn headroom, and a persistent energy peak could add up to GBP 17bn. The sterling dossier puts a fiscal scare by May at about 20%. Germany's 2027 expansion, with EUR 210.4bn of net borrowing, supports euro-area growth and Bund supply without credit concern. Because both dossiers score their own strategic fiscal risk Bearish at near-identical confidence, the bilateral differential is close to zero.",
+    "key_bilateral_metrics": [
+     "OBR: +1pp in yields adds about GBP 16bn to borrowing vs GBP 15bn headroom",
+     "French 10-year yield 4.73% vs Italy 4.33% (late November)",
+     "Germany 2027 net borrowing EUR 210.4bn",
+     "Both dossiers score own-currency strategic fiscal risk Bearish (53 for EUR, 52 for GBP)"
+    ],
+    "what_is_priced": "Each market prices a muddle-through: France reaching its election, the UK holding its mandate. The tails are comparable in probability, so the differential is not mispriced in either direction.",
+    "citations": [
+     26,
+     30
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral at 51. Tactically, both fiscal fronts are calm. Strategically, both carry comparable tails, French election-driven and UK yield-sensitivity-driven, which cancel at the pair level.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "pair_price_action",
+    "bilateral_analysis": "This verdict deliberately scores market structure without reference to the pair's recent trend, moving averages or ranges. Those feed the trade plan's levels, not the direction call. The structural evidence available is the volatility surface. Estimated at-the-money implied volatility is 2.71% at 40 days, 2.81% at 96 days and 2.97% at 187 days, a gentle contango with no visible premium for the 17 December double meeting. These are estimates built from the euro and sterling legs, because no option on the cross is listed. On a comparable test the method ran about 9% below direct quotes for this pair, so true implied volatility is probably near 3.0-3.1% at three months. Very low volatility makes carry relatively valuable, which is captured under Policy & Rates. It does not by itself indicate direction. With no directional information admitted here, the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "Estimated ATM implied vol: 2.71% (40 days), 2.81% (96 days), 2.97% (187 days)",
+     "Estimate method: leg volatilities with realised correlation 0.899; runs low",
+     "No listed EUR/GBP option; no skew observable for the cross",
+     "Term structure in contango; no event premium visible for 17 December"
+    ],
+    "what_is_priced": "Options price a very quiet cross through year-end despite two same-day central-bank decisions. We think the 17 December cluster deserves some event premium, but that is a view on volatility, not on direction.",
+    "citations": []
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "pair_price_action",
+    "bilateral_analysis": "Over six months, the estimated term structure rises to about 3.0% at 187 days, consistent with a market that expects the pair to stay among the least volatile G10 crosses. The French election in April and the ECB leadership change are not visibly priced as a regime shift in volatility, but the estimate cannot see skew, so it cannot tell whether euro downside is being hedged in the cross. The ratio of the 150bp carry to an estimated 3% volatility is high relative to most crosses, which favours carry-based expression of any sterling-positive view. That is again an expression point rather than a directional one. Without admitting the pair's own trend history into the direction call, the structure offers no strategic signal, and the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "Estimated 187-day ATM implied vol 2.97%",
+     "Estimate likely understates true implied vol by roughly 9%",
+     "Carry of 150bp against about 3% vol: one of the higher ratios among G10 crosses"
+    ],
+    "what_is_priced": "Longer-dated estimated volatility prices no regime change around the French election. We regard that as complacent on volatility, but it carries no directional signal for the pair.",
+    "citations": []
+   },
+   "horizon_split": "Both horizons are Neutral at 50. The only structural evidence admitted is an estimated volatility surface. It says the cross is very quiet and carry-friendly, but it gives no direction at either horizon. Pair technicals for execution (not scored): The full level map is in Market Context. Resistance starts with the minor 4-touch band at 0.8335-0.8394, whose upper half holds the November rally highs of 0.83917. Next are the 50-day average at 0.84127 and the 4-touch 0.8438-0.8506 band (lower edge 93 pips above spot). The structural ceiling is the 9-touch 0.8528-0.8606 band, which the falling 200-week average (0.85764, declining about 1.5 pips a week) will reach over the strategic horizon. Support starts with the October-November swing lows at 0.83188-0.83209, then the 0.8300 round number, then the only computed support zone, the 3-touch 0.8247-0.8289 band, then 0.8200. Spot is below all four averages in bearish order. The daily structure shows lower highs pressing onto a flat floor, and commentators read the same chart as a possible double bottom. Dealer commentary marks 1st support: 0.8319, identified as a swing-low support level, which agrees with the computed swing lows. ATR(14) is 26 pips.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "Estimated implied volatility of 2.7-3.0% across 40 to 187 days, in contango, with no visible event premium. The estimate runs low, by about 9% for this cross on a past comparison, so true implied volatility is probably near 3% at three months. It is still among the lowest in G10.",
+    "directional_expression": "With volatility this low, the 150bp carry dominates the expected return of a spot or forward position, so a sterling-positive view is most efficiently held in spot or forwards, where carry accrues. Options look cheap on the estimate, but because the estimate is a floor, the apparent cheapness should be discounted. Price-data addendum: realised volatility of 2.32% (20-day) sits about 0.5 vol below even the floor estimate of implied volatility, so options are not cheap against realised movement. With the skew reported as euro-positive, euro calls cost more than the low headline volatility suggests. That supports holding the sterling-side view in forwards, which collect about 12 pips a month, rather than buying sterling calls. A cheap hedge against the positioning squeeze is a small euro-call spread from 0.8400 to 0.8450 over 17 December, financed by the forward carry.",
+    "event_timing_consideration": "The ECB (with projections) and the BoE decide on 17 December, alongside the French budget deadline and the European Council. A relative surprise on that day is the main source of gap risk for the month. Because positioning is crowded on the sterling side, size should allow for a squeeze on a euro-positive relative surprise.",
+    "liquidity_note": "EUR/GBP is a liquid major cross, deepest during European hours. Liquidity thins sharply in the second half of December, which raises slippage and gap risk around 17-18 December and over the year-end turn."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": "Adjusted from the defaults of 0.11 and 0.12. EUR/GBP is a non-USD cross. Dollar funding conditions reach it only through the vehicle-currency channel, and both legs have similar dollar sensitivity, so the weight is cut by 0.05 at each horizon.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "rates",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Dollar liquidity is tightening into year-end. The Fed is priced to hike on 9 December, SOFR printed 3.95% against effective fed funds of 3.88%, reserves fell to USD 2,928.7bn on 25 November, and the overnight reverse repo facility is effectively empty. For EUR/GBP, what matters is whether that pressure falls more heavily on one leg, and the evidence says it does not. EUR/USD correlates -0.68 with the broad dollar on 60-day returns, and GBP/USD -0.80 on 20-day and -0.65 on 120-day returns. Both legs therefore move largely together against the dollar. European and UK banks are both significant dollar borrowers through London, and swap-line usage is negligible. No free source publishes the three-month cross-currency basis for either currency against the dollar, so a differential funding premium cannot be measured. The factor is Neutral for the cross.",
+    "key_bilateral_metrics": [
+     "SOFR 3.95% vs effective fed funds 3.88% (25 November)",
+     "Reserve balances USD 2,928.7bn (25 November); ON RRP near zero",
+     "Broad-dollar correlation: EUR/USD -0.68 (60-day) vs GBP/USD -0.65 (120-day), -0.80 (20-day)",
+     "Central bank liquidity swaps USD 145m: no offshore stress",
+     "Three-month EUR and GBP cross-currency basis: no public quote"
+    ],
+    "what_is_priced": "A December Fed hike and year-end funding demand are priced into both legs roughly equally. We see no differential funding stress that would move the cross.",
+    "citations": [
+     34,
+     35
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "rates",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Over six months, the dollar smile drives both legs in the same direction. The Fed is priced for three hikes by July 2027, and the two dossiers differ only in how far each currency would lag the dollar. The sterling dossier argues sterling underperforms at the risk-off end of the smile and gains less than the euro at the bottom. The euro dossier finds the euro's losses concentrated in the dollar leg as well. Those mechanisms are real but small relative to the bilateral rate and external factors, and the correlation evidence does not separate the legs consistently. The Bank of England's concern about concentrated gilt repo funding among hedge funds is a channel through which a dollar squeeze could reach sterling more directly, partly offset by the euro area's larger cross-border dollar-funding footprint. Without a measurable basis differential, the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "Fed priced for three hikes by July 2027",
+     "Broad dollar index 123.60 (20 November), top of one-year range",
+     "Fed total assets USD 6,732.0bn, up USD 179.6bn year on year",
+     "Basis differential between EUR and GBP against USD: unmeasured"
+    ],
+    "what_is_priced": "The dollar's rate and haven support is priced against both legs. Any residual differential is too small and too poorly measured to give the cross a direction.",
+    "citations": [
+     34,
+     35
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral at 50. Dollar liquidity moves both legs together, and the cross-currency basis that could separate them is not publicly observable.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "default_weight": 0.24,
+     "applied_weight": 0.27,
+     "reason": "Tactical: The pair is driven by relative BoE-ECB pricing, with both banks deciding on 17 December and a 150bp differential that matters in a low-volatility cross."
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "default_weight": 0.07,
+     "applied_weight": 0.09,
+     "reason": "Tactical: Divergent guidance (hawkish MPC majority vs meeting-by-meeting ECB) and an ECB projection round on the same day as the BoE decision."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.11,
+     "applied_weight": 0.06,
+     "reason": "Tactical: Non-USD cross with similar dollar beta on both legs; the dollar channel affects the pair only marginally."
+    },
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "default_weight": 0.24,
+     "applied_weight": 0.27,
+     "reason": "Strategic: Relative 2027 policy paths and carry are the pair's principal fundamental driver."
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "default_weight": 0.12,
+     "applied_weight": 0.14,
+     "reason": "Strategic: Three of six ECB Executive Board seats change inside the horizon, a bilateral guidance shock with no UK counterpart."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.12,
+     "applied_weight": 0.07,
+     "reason": "Strategic: As tactical; the dollar smile moves both legs together."
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 53,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.27,
+     "weighted_contribution": -0.1431
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.18,
+     "weighted_contribution": -0.0972
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.1,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 1,
+     "confidence": 55,
+     "conf_adj_score": 0.55,
+     "weight": 0.1,
+     "weighted_contribution": 0.055
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 52,
+     "conf_adj_score": -0.52,
+     "weight": 0.06,
+     "weighted_contribution": -0.0312
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.09,
+     "weighted_contribution": -0.0477
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.05,
+     "weighted_contribution": -0.0265
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0,
+     "weight": 0.04,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.2907,
+   "score_interpretation": "A net score of -0.2907 is a Bearish reading for EUR/GBP (pair lower, sterling stronger). The score comes from breadth, not depth. Five factors point the same way, but none carries confidence above 54, and Policy & Rates and Inflation & Growth together supply -0.2403. The single Bullish factor, Flows & Positioning (+0.055), is the most confident signal in the set. The call is therefore a consistent lean rather than a strong conviction: removing Policy & Rates alone would cut the score to about -0.15. Under the stance rule (<= -0.10 is Bearish) the stance is Bearish, and conviction is set at 2.",
+   "rationale": "At tactical weights, Policy & Rates (0.27) and Inflation & Growth (0.18) dominate, and both favour sterling. Together they contribute -0.2403 of the -0.2907 net score. The two dossiers reinforce each other once read bilaterally: the euro dossier is Bearish against the dollar (conviction 3) and the sterling dossier is Neutral (conviction 1), so the euro is the weaker of the two European legs. The bilateral modifier is the 1 December data and speech. Euro-area core HICP fell to 2.4% and services to 3.1%, undershooting forecasts, which strengthens the case for cautious ECB projections on 17 December. Breeden's 'in play but not assured' trimmed BoE December pricing to about 85-87%, but the MPC majority still leans toward tightening. What is priced is a near-certain ECB hike and a likely BoE hike. Our edge is that the euro's 2027 path, one or two more hikes, is more vulnerable to the projection round and the dovish leadership change than sterling's is to a split vote. Carry of 150bp a year, against estimated implied volatility near 2.8%, pays holders of the sterling side to wait. Guidance and event risk add to the lean: the BoE's hawkish majority faces an ECB that is pre-committing to nothing, and the euro alone faces the French budget deadline and the presidency decision on 17-18 December. The path of least resistance is a modest drift in sterling's favour, punctuated by the 17 December cluster. Key dates are UK GDP on 11 December, labour data on 15 December, UK CPI on 16 December, and the ECB, BoE, French budget deadline and European Council on 17-18 December. Conviction is 2 rather than 3 for two reasons. Every directional factor sits at 52-54 confidence. And inferred speculative positioning is crowded short the pair, with leveraged funds at a record euro short while long sterling, so a relative surprise in the euro's favour would produce an outsized squeeze. Price levels for entry and risk are set in the trade plan.",
+   "g10_relative_ranking": "Tactically, short EUR/GBP is a mid-ranked sterling expression and a mid-ranked euro short. The euro ranks 8th of 11 and sterling 3rd of 11 in the dossiers, a five-place gap. Among euro shorts it ranks behind EUR/USD and EUR/JPY, where the dollar and yen rank higher, but ahead of EUR/CHF on carry. Among sterling longs it is the cleanest European expression and offers better carry-to-volatility than GBP/USD, which carries almost none.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/GBP 0.8300",
+     "timeframe": "By the end of December 2026 (2-4 weeks)",
+     "conditions": [
+      "The ECB hikes to 2.75% on 17 December with projections showing 2027 HICP at or below 2.6% and no endorsement of further hikes",
+      "The BoE hikes to 4.25% with no more than two dissents for a hold",
+      "UK November services CPI prints 3.6-3.9% on 16 December",
+      "The French budget is adopted by ordinance or a rollover law without a government collapse"
+     ],
+     "path": "EUR/GBP falls 45 pips (-0.54% from 0.83447) to 0.8300 by the end of December, trading 0.8290-0.8395. The 0.8319-0.8392 range holds to 10 December, UK data on 11-16 December press the pair toward 0.8320-0.8340, and the 17-18 December cluster brings a two-way 40-60 pip swing followed by a close below the 0.83188 low that carries to 0.8300 into the year-end turn."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/GBP 0.8420",
+     "conditions": [
+      "The BoE holds or hikes with three or more dissents and drops its reference to further near-term increases",
+      "The ECB projections show 2027 HICP at or above 2.8% and the press conference does not rule out 2027 hikes",
+      "The crowded sterling-side positioning covers into thin year-end liquidity"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/GBP 0.8250",
+     "conditions": [
+      "The French government falls on a censure motion and the OAT-Bund spread returns above 170bp",
+      "TTF rises above EUR 100/MWh in a December cold spell",
+      "Hernandez de Cos is appointed and euro 2027 pricing falls below one further hike"
+     ]
+    }
+   },
+   "path_expectation": "Expect compression followed by a break, not a steady trend. From 1 to 10 December the 0.8319-0.8392 range should hold, with daily moves near the 26-pip ATR, because the Fed on 9 December moves both legs against the dollar together. The UK data cluster from 11 to 16 December should press the pair toward the lower end, 0.8320-0.8340, if services CPI confirms the BoE hike. The 17-18 December cluster is the volatility point: a two-way swing of 40-60 pips (about two ATRs) is likely, and our base case is a close below the 0.83188 low that carries to 0.8300 into the year-end turn. Thin holiday liquidity makes a 30-40 pip spike through 0.8392 possible on any euro-positive surprise. Rallies should stall below the 50-day average at 0.8413, and only a close above 0.8445 would show the positioning squeeze has taken over.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if: (a) after 17 December the ECB projections show 2027 HICP at or below 2.6% and the market-implied June 2027 deposit rate falls to 3.00% or below, while the BoE hikes with no more than two dissents",
+     "Increase to 3 if: (b) EUR/GBP closes below 0.8300 for two sessions with UK November services CPI at or above 3.8%"
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if: (a) the BoE hikes with three dissents for a hold or drops the near-term tightening language",
+     "Decrease to 1 if: (b) EUR/GBP closes above the November range high of 0.8392 for two sessions before 17 December",
+     "Decrease to 1 if: (c) euro-area December services HICP is reported at or above 3.3%",
+     "Stance review toward Neutral if the BoE holds at 4.00% on 17 December, or EUR/GBP closes two sessions above 0.8445 (above the 50-day average and into the 0.8438-0.8506 band)"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+45 pips (+0.54%) to 0.8300 for a short from 0.83447, plus about 12 pips of carry over a month on the futures premium; extension payoff +95 pips (+1.14%) to 0.8250",
+    "downside_case_loss": "-75 pips (-0.90%) to 0.8420 (adverse scenario)",
+    "risk_reward_ratio": "0.6:1 on the base case against the adverse case at spot; 1.27:1 on the extension against the adverse case",
+    "expected_value": "0.50 x 45 + 0.25 x 95 - 0.25 x 75 = +27.5 pips before carry, about +39 pips including carry",
+    "asymmetry_assessment": "Mildly favourable in expectation but poor at spot, because the pair sits 26 pips above its low. Selling rallies toward 0.8380-0.8392 (the November highs) with a stop at 0.8445 risks 55-65 pips to make 80-92 pips to 0.8300, about 1.4:1 before carry. Trade plan and sizing: enter short in two halves, at 0.8380 and 0.8392. Stop at 0.8445, about 2.3 ATR above the upper entry, above the 50-day average and inside the 0.8438-0.8506 band. Target 0.8300; trail the stop to 0.8360 on a close below 0.8319. Conviction 2 means half of standard risk: for 25bp of portfolio risk on a stop roughly 0.70% away, notional is about 35% of NAV. Halve that if holding through 17 December without the two-stage entry."
+   }
+  },
+  "strategic": {
+   "net_stance": "Bearish",
+   "conviction": 1,
+   "overall_confidence": 51,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": -1,
+     "confidence": 52,
+     "conf_adj_score": -0.52,
+     "weight": 0.27,
+     "weighted_contribution": -0.1404
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 1,
+     "confidence": 52,
+     "conf_adj_score": 0.52,
+     "weight": 0.1,
+     "weighted_contribution": 0.052
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 1,
+     "confidence": 54,
+     "conf_adj_score": 0.54,
+     "weight": 0.16,
+     "weighted_contribution": 0.0864
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.14,
+     "weighted_contribution": -0.0742
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.05,
+     "weighted_contribution": -0.027
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.03,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.1032,
+   "score_interpretation": "A net score of -0.1032 sits just beyond the -0.10 threshold, so the stance is Bearish by rule, but only barely. Three sterling-positive factors (Policy & Rates -0.1404, Guidance -0.0742, Event Risk -0.027) are almost fully offset by two euro-positive ones (External Balance +0.0864, Inflation & Growth +0.052). A one-point drop in Policy & Rates confidence, or a Knot presidency turning Guidance Neutral, would move the score into the Neutral band. The reading is a weak lean, not a thesis.",
+   "rationale": "At strategic weights the heaviest factors are Policy & Rates (0.27), External Balance (0.16) and Guidance (0.14), and they disagree. Policy & Rates is Bearish for the pair because both 2027 paths look over-priced by a similar 20-25bp, which leaves the 150bp differential intact, so carry tips the factor toward sterling. Guidance is Bearish because three of six ECB Executive Board seats change by May 2027 and the reported favourite for the presidency is the more dovish candidate, while the MPC has no personnel changes. Event Risk adds the French presidential campaign ahead of 18 April. Against that, External Balance is Bullish. The euro area keeps a current-account surplus and a USD 153.6bn bilateral goods surplus with the UK, while the UK finances a deficit of 2.5% of GDP and faces a 26% energy-cap rise in January. The euro is also about 9% cheap against sterling on purchasing-power parity and below ING's short-term fair value. Inflation & Growth also leans euro-positive, as the UK moves toward a stagflationary second quarter while euro-area headline inflation falls. The dossiers interact unevenly here. The sterling dossier is more bearish on its own currency strategically (-0.3085) than the euro dossier is on the euro (-0.2189), but both bearish cases run mainly against the dollar. What is priced is roughly parallel tightening. The edge, such as it is, lies in the ECB leadership change. A timing risk cuts the other way: the verified calendar lists BoE decisions on 4 February (with a Monetary Policy Report) and 18 March, both provisional, and no ECB decision after 17 December inside the window. The sterling path can therefore be trimmed before the euro path gets a scheduled chance. The path of least resistance is a slow, carry-driven lean toward sterling that the external balance resists. Conviction is 1 because the score barely clears the threshold and the largest offsetting factor, External Balance, is the most confident in the set.",
+   "g10_relative_ranking": "Strategically, the euro ranks 7th of 11 and sterling 6th in the dossiers, adjacent places, which makes EUR/GBP one of the least differentiated crosses in either currency's opportunity set. Short EUR/GBP ranks well behind euro shorts against the yen, franc and dollar, and behind sterling longs against the Australian dollar and krone. It is a carry trade with a weak fundamental tailwind rather than a top-tier directional idea.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/GBP 0.8300",
+     "timeframe": "By the end of May 2027 (1-6 months)",
+     "conditions": [
+      "The ECB stops at 2.75% or 3.00% under a new president who does not endorse the priced 2027 path",
+      "The BoE reaches 4.50% by March and holds, keeping the gap at 150-175bp",
+      "The OAT-Bund spread trades 150-180bp into the 18 April first round",
+      "The UK current-account deficit stays at 2.5-3.0% of GDP without a gilt funding scare"
+     ],
+     "path": "EUR/GBP at 0.8300 at the end of May 2027 (-45 pips, -0.54%), in a 0.8250-0.8420 range. December to January is the drift toward 0.8300, helped by Schnabel's departure on 3 January and year-end hedging; the 4 February BoE report is the likeliest point for a rebound to 0.8380-0.8410 if the Bank signals a plateau; from April to May the French campaign rebuilds a euro premium, holding the pair in 0.8250-0.8330 into the 18 April first round."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/GBP 0.8550",
+     "conditions": [
+      "The BoE's 4 February report guides to a 4.50% plateau and June 2027 BoE pricing falls to 4.45% or below, while ECB pricing holds",
+      "Knot is appointed, or the French first round compresses the OAT-Bund spread below 120bp, releasing the euro's valuation discount and real-money re-allocation"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/GBP 0.8200",
+     "conditions": [
+      "The first round points to a government hostile to EU fiscal rules and the OAT-Bund spread exceeds 200bp",
+      "The BoE delivers the full priced path to about 4.70% while the new ECB president signals 2.75% as the peak"
+     ]
+    }
+   },
+   "path_expectation": "The strategic path has three phases. December to January is the drift toward 0.8300 described in the tactical path, helped by Schnabel's departure on 3 January and year-end hedging. Late January to March is the main risk window. The BoE's 4 February report is the most likely point for a rebound to 0.8380-0.8410 if the Bank signals a plateau, and the ECB has no scheduled decision to answer it. Lagarde's successor takes office on 7 February. From April to May the French campaign should rebuild a euro premium, holding the pair in 0.8250-0.8330 into the 18 April first round. Volatility should rise from an estimated 3.0% toward 3.5-4% around the election, and the shape is a flat, carry-driven range rather than a trend. A weekly close above 0.8445 in February would signal the strategic lean has lapsed.",
+   "conviction_ladder": {
+    "current": 1,
+    "increase_conditions": [
+     "Increase to 2 if: (a) Hernandez de Cos is appointed and market-implied June 2027 ECB pricing falls to 3.00% or below while BoE June pricing stays at or above 4.60%",
+     "Increase to 2 if: (b) the OAT-Bund spread rises above 165bp before the election",
+     "Increase to 2 if: (c) EUR/GBP posts a weekly close below 0.8247"
+    ],
+    "decrease_conditions": [
+     "Stance review toward Neutral if: (a) Knot is appointed ECB president",
+     "Stance review toward Neutral if: (b) the 4 February BoE report guides to a plateau and June 2027 BoE pricing falls to 4.45% or below",
+     "Stance review toward Neutral if: (c) the UK third-quarter current-account deficit, published 22 December, comes in above 3.5% of GDP",
+     "Stance review toward Neutral if: (d) EUR/GBP posts a weekly close above 0.8528"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+45 pips (+0.54%) to 0.8300 for a short from 0.83447, plus about 74 pips of carry over six months on the futures premium (62 pips on policy carry alone); extension payoff +145 pips (+1.73%) to 0.8200",
+    "downside_case_loss": "-205 pips (-2.46%) to 0.8550 (adverse scenario), about -131 pips net of carry",
+    "risk_reward_ratio": "0.22:1 on the base case against the adverse case before carry; about 0.9:1 including carry; 0.71:1 on the extension against the adverse case before carry",
+    "expected_value": "0.50 x 45 + 0.25 x 145 - 0.25 x 205 = +7.5 pips before carry, about +81 pips including carry",
+    "asymmetry_assessment": "Unfavourable on spot alone and modestly favourable only because of carry. The strategic position is a carry trade with a weak directional tailwind, which matches conviction 1. Trade plan and sizing: carry a residual quarter-sized short after the tactical trade is reduced, re-entered on rallies toward 0.8380-0.8410 after the 4 February report. Use a weekly-close stop above 0.8530, the lower edge of the 9-touch band. For 15bp of portfolio risk on a stop about 1.7% away, notional is about 9% of NAV."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "Bank research on EUR/GBP is split. ING forecasts 0.83 at end-2026, citing a relatively hawkish BoE and closer UK-EU ties. J.P. Morgan holds a short EUR/GBP position targeting 0.82. MUFG's 2 November dollar forecasts imply about 0.84 at end-2026 and about 0.87 by the third quarter of 2027. Goldman Sachs forecasts 0.86 in twelve months. Crédit Agricole had 0.86 for December 2026 as of September. The near-term bank lean is sterling-positive and the twelve-month lean is euro-positive. ING has moved a long way: its December 2026 target of 0.87 for EUR/GBP stood in September, and by mid-November a more hawkish Bank of England relative to the ECB over the coming months and PM Andy Burnham's efforts to get closer to Europe had become its case for 0.83. On the buy side, Russell Investments is long the cross, and BNY's flow research expects the underheld position to unwind.",
+   "bank_consensus_forecast_source": "ING; J.P. Morgan; MUFG (implied from 2 November dollar forecasts); Goldman Sachs; Crédit Agricole (September); BNY (flow research); Russell Investments (buy-side, not a bank). Model-based forecast pages and the 21-provider survey are excluded.",
+   "our_tactical_view": "Bearish EUR/GBP (pair lower), conviction 2, net score -0.2907, driven by relative 2027 policy pricing, the December data differential, guidance and euro-specific event risk.",
+   "our_strategic_view": "Bearish EUR/GBP by the narrowest margin, conviction 1, net score -0.1032; carry and ECB leadership change offset by the euro area's external surplus and valuation.",
+   "divergence_direction": "In line with ING and J.P. Morgan on direction over the tactical horizon. Against MUFG, Goldman Sachs and Crédit Agricole, whose twelve-month forecasts point to a higher pair. Strategically closer to the split consensus than to either camp.",
+   "divergence_magnitude": "Directional only: this verdict sets no price level. Levels and their distance from consensus targets are set in the trade plan. In levels, our one-month 0.8300 matches ING and sits 80 pips below MUFG's implied 0.8402 for year-end. Our six-month 0.8300 is about 400 pips below MUFG's third-quarter 2027 path toward 0.87 and about 300 pips below Goldman's twelve-month 0.86 interpolated to May. It is 100 pips above J.P. Morgan's 0.82 target.",
+   "why_we_differ": "We side with the near-term sterling-positive camp because the November euro-area flash (core 2.4%) makes the ECB's 17 December projections more likely to cast doubt on priced 2027 hikes than the BoE's split is to remove its path. We are less sterling-positive than ING and J.P. Morgan over six months because we weight External Balance heavily (0.16). The euro area's surplus, its large bilateral goods surplus with the UK and the euro's valuation discount resist further sterling gains. We also give weight to the BoE having two scheduled decisions before the ECB's next listed one. The twelve-month bullish banks, in turn, appear to weight euro recovery after the French election more than we do.",
+   "payoff_if_right": "A short EUR/GBP position earns the move plus about 150bp a year of carry, which in a cross with estimated volatility near 3% is a meaningful share of the expected return.",
+   "risk_if_wrong": "If the ECB's projections endorse 2027 hikes, or the BoE holds or signals a plateau at its 4 February report, the crowded sterling-side positioning would amplify a move higher in the pair, and carry would not cover a squeeze. Where this analysis is uneasy with its own call: the fundamentals lean the pair lower, but the price location is the least favourable place to act on that lean. Spot is at the 3rd percentile of its 52-week closing range, the daily chart shows five weeks of compression onto a flat floor, and options skew and custody flows both lean the other way. Price action cannot change the fundamental scores, and it has not. It does mean the tactical target of 0.8300 sits only 45 pips away, about two ATRs, while the adverse case is 75 pips away. The risk is therefore less about being wrong on direction and more about being right but stopped out on the way. This is why the trade plan asks for entries on rallies and half-sized risk. A reader who prefers to wait for a close below 0.8300 before acting gives up about 45 pips of move but avoids the most crowded point in the trade."
+  },
+  "cross_horizon_consistency": {
+   "aligned": true,
+   "tactical_stance": "Bearish (conviction 2, score -0.2907)",
+   "strategic_stance": "Bearish (conviction 1, score -0.1032)",
+   "explanation": "Both horizons lean toward sterling, but the strength fades with time. Tactically, the December data, guidance and euro-specific events stack in sterling's favour, with only positioning against. Strategically, External Balance gains weight (0.06 to 0.16) and turns euro-positive, and Inflation & Growth flips as the UK energy-cap shock arrives. That leaves carry and the ECB leadership change only just ahead.",
+   "inflection_point": "The 4 February 2027 BoE Monetary Policy Report (provisional) is where the strategic lean is most likely to lapse to Neutral, if the Bank guides to a lower plateau before the ECB has a listed decision. The 17-18 December cluster decides the tactical call.",
+   "trading_implication": "The tactical lean is the more actionable: hold sterling-side exposure through the 17 December cluster, sized for a positioning squeeze. Reduce into the new year, when the strategic edge thins to carry alone, and reassess after the BoE's February report. In levels: take most of the tactical position off at 0.8300 or by 31 December, whichever comes first. Keep at most a quarter-sized carry position with a weekly-close stop above 0.8530 through January. Do not add before 4 February unless the pair has rallied to 0.8380-0.8410."
+  },
+  "forward_vs_spot": {
+   "current_spot": 0.83447,
+   "forward_1m": "Outright 0.83569 (+12.2 pips on the 177.2bp futures premium; +10.3 pips on the 150bp policy gap), forward-implied move +0.15% (euro firmer); our expected 0.8300, edge -57 pips. Derived, not a dealer quote.",
+   "forward_3m": "Outright 0.83816 (+36.9 pips; +31.2 pips on the policy gap), forward-implied move +0.44%. Derived, not a dealer quote.",
+   "forward_6m": "Outright 0.84184 (+73.7 pips; +62.4 pips on the policy gap), forward-implied move +0.88%. Derived, not a dealer quote.",
+   "expected_rate_3m": "0.8320",
+   "expected_rate_6m": "0.8300",
+   "edge_3m": "-62 pips (our expected 0.8320 vs forward 0.83816); a short forward earns the premium plus the directional edge if the view is right",
+   "edge_6m": "-118 pips (our expected 0.8300 vs forward 0.84184); the edge grows with tenor mainly through carry, not a deeper spot target"
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-02",
+   "event": "BoE speech: Catherine Mann",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "Mann voted for 50bp in November and is the MPC's most hawkish voice. Coming a day after Breeden's caution, a firm message would restore some of the December hike probability lost on 1 December and support sterling against the euro.",
+   "priced_in": "Partially",
+   "citations": [
+    4,
+    15
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "event": "UK monthly GDP (October) and trade balance",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Third-quarter UK growth of 0.7% outpaced the euro area's 0.4%. A firm October print would confirm the growth differential behind BoE delivery, while a soft one would raise the risk of dissents for a hold. The September trade deficit of GBP 22.3bn is a reminder of the external weakness that matters strategically.",
+   "priced_in": "Partially",
+   "citations": [
+    18,
+    19
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "event": "UK labour market (August-October)",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Private-sector regular pay of 3.1% and falling payrolls are the main argument for a split BoE vote. Pay growth below about 3.3% would add to hold dissents on 17 December and lift the pair. A firm print would support the sterling-side lean.",
+   "priced_in": "Partially",
+   "citations": [
+    41
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "event": "UK CPI (November) and euro-area and UK flash PMIs (December)",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Both",
+   "rationale": "UK services CPI at 3.7% against euro-area services at 3.1% is the core of the inflation differential. A UK services print at or above 3.9% would harden the BoE hike the day before the decision, while one at or below 3.4% would raise hold risk. Same-day PMIs test the growth gap on both sides.",
+   "priced_in": "Partially",
+   "citations": [
+    17,
+    39,
+    40
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "ECB Governing Council decision with staff projections",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "A hike to 2.75% is about 96% priced, so the projections carry the information. After November core HICP of 2.4%, we expect projections that do not endorse the one or two further hikes priced for 2027, which would lower the euro path relative to sterling's. This is the higher-stakes of the two same-day decisions because it includes projections. Before the flash, money markets priced 24 basis points of ECB tightening for 17 December and 55 basis points by the end of 2027.",
+   "priced_in": "Partially",
+   "citations": [
+    2,
+    3,
+    11,
+    12,
+    51
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Bank of England MPC decision and minutes",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "A hike to 4.25% is about 85-87% priced after Breeden's speech. Our base case is a hike with dissents, which keeps the 150bp gap and the carry intact. A hold would be the main euro-positive relative surprise of the month and would meet crowded sterling-side positioning.",
+   "priced_in": "Partially",
+   "citations": [
+    4,
+    5,
+    15,
+    53
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "French 2027 finance bill constitutional deadline",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "After the deadline the French government can adopt the budget by ordinance for the first time, use Article 49.3 and face censure, or pass a rollover law. A government collapse would widen the OAT-Bund spread toward its 178bp October peak and weigh on the euro, with no sterling counterpart.",
+   "priced_in": "Partially",
+   "citations": [
+    26,
+    27
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "European Council (17-18 December): ECB presidency and Executive Board appointments",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Leaders are expected to choose Lagarde's successor. A Hernandez de Cos appointment would confirm a shorter ECB tightening cycle than priced and widen the expected BoE-ECB gap. A Knot appointment would be the main event that could turn the strategic guidance factor Neutral.",
+   "priced_in": "Partially",
+   "citations": [
+    13,
+    14
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "event": "UK current account (third quarter)",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "The second-quarter UK deficit was 2.5% of GDP with a widening primary-income deficit, against a euro-area surplus. A third-quarter deficit of 2.5-3.0% of GDP would reinforce the structural external case for the euro against sterling that underpins the strategic offset.",
+   "priced_in": "Not priced",
+   "citations": [
+    19,
+    20
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "event": "UK energy price cap rises about 26%; EU ban on remaining long-term Russian LNG takes effect",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Both",
+   "rationale": "The UK cap rise lifts CPI toward the BoE's projected peak but squeezes real incomes, which is sterling-negative strategically. The EU LNG ban tightens supply with storage at a record low for the date, which is euro-negative if cold weather persists. The net pair effect depends on which shock dominates.",
+   "priced_in": "Partially",
+   "citations": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "event": "Isabel Schnabel leaves the ECB Executive Board",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "The board's most prominent hawk departs and a French successor is reported. This tilts the ECB's centre toward a shorter cycle, with no matching change at the BoE, and widens the expected policy differential against the euro.",
+   "priced_in": "Not priced",
+   "citations": [
+    13,
+    14
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "event": "Bank of England MPC decision with Monetary Policy Report (provisional date)",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "New projections will show whether the Bank endorses the priced path toward 4.70% or guides to a 4.50% plateau, which the sterling dossier expects. A plateau signal would trim sterling pricing while the verified calendar shows no ECB decision before end-March, which favours a higher pair. This is the main risk to the strategic lean. The date is provisional.",
+   "priced_in": "Partially",
+   "citations": [
+    15,
+    16
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "event": "Lagarde leaves; new ECB president takes office",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "The new president's first communications set the 2027 reaction function. A dovish-leaning successor would challenge priced euro hikes with no corresponding change at the BoE, which narrows the euro's rate support against sterling.",
+   "priced_in": "Partially",
+   "citations": [
+    13
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "Bank of England MPC decision (provisional date)",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "If a February hike is delivered, a hold here would confirm a BoE plateau, a mild positive for the pair. A further hike would sustain sterling's carry advantage. The date is provisional, and no ECB decision is listed in the verified calendar before 31 March.",
+   "priced_in": "Partially",
+   "citations": [
+    15
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "event": "French presidential election, first round",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "The largest scheduled political event for the pair. A risk premium is expected to build into the vote, and a result pointing to a government hostile to EU fiscal rules would widen French spreads sharply. A mainstream outcome would release the premium and is the main route to a stronger euro against sterling.",
+   "priced_in": "Partially",
+   "citations": [
+    26,
+    28
+   ]
+  },
+  {
+   "date": "2027-05-02",
+   "event": "French presidential election, second round",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "A mainstream winner would release the French premium and, combined with the euro's 9% discount to sterling on purchasing-power parity, is the clearest route to the strategic adverse scenario near 0.8550. A disruptive winner would extend the downside case toward 0.8200. The euro dossier's tail estimate for a market-hostile result is about 20%.",
+   "priced_in": "Partially",
+   "citations": [
+    28
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "The ECB's 17 December projections show 2027 HICP at or above 2.8% and the press conference endorses further hikes, lifting market-implied June 2027 ECB pricing above 3.40%",
+   "new_stance": "Neutral (tactical)",
+   "mechanism": "The relative-repricing edge in Factors 1 and 6 would be gone and the crowded sterling-side position would be squeezed.",
+   "monitor_indicator": "ECB staff projections; market-implied June 2027 deposit rate",
+   "monitor_frequency": "Per meeting, then daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The BoE holds at 4.00% on 17 December, or hikes with four or more dissents",
+   "new_stance": "Neutral or Bullish (tactical)",
+   "mechanism": "The 150bp gap would be expected to narrow and leveraged-fund sterling longs would be liquidated against a record euro short.",
+   "monitor_indicator": "BoE vote split; February 2027 implied Bank Rate (below 4.30%)",
+   "monitor_frequency": "Per meeting",
+   "probability_pct": 15
+  },
+  {
+   "condition": "EUR/GBP closes two sessions above 0.8445 (above the 50-day average of 0.84127 and into the 0.8438-0.8506 band)",
+   "new_stance": "Neutral (tactical trade closed, stance reviewed)",
+   "mechanism": "A break of that size in a 26-pip-ATR cross would mean the underheld position is being unwound faster than the fundamental lean can absorb.",
+   "monitor_indicator": "EUR/GBP daily close",
+   "monitor_frequency": "Daily",
+   "probability_pct": 25
+  },
+  {
+   "condition": "Klaas Knot rather than Pablo Hernandez de Cos is appointed ECB president at or after the 17-18 December European Council",
+   "new_stance": "Neutral (strategic)",
+   "mechanism": "Factor 6 would lose its personnel asymmetry, removing about -0.074 from a -0.1032 score.",
+   "monitor_indicator": "European Council conclusions",
+   "monitor_frequency": "Event",
+   "probability_pct": 30
+  },
+  {
+   "condition": "The 4 February BoE report guides to a 4.50% plateau and market-implied June 2027 Bank Rate falls to 4.45% or below while ECB pricing is unchanged",
+   "new_stance": "Neutral (strategic)",
+   "mechanism": "The BoE-ECB gap would be expected to narrow before the ECB's next listed decision, removing the carry argument's forward support.",
+   "monitor_indicator": "Implied Bank Rate for June 2027; two-year gilt-Schatz spread",
+   "monitor_frequency": "Daily; per MPR",
+   "probability_pct": 25
+  },
+  {
+   "condition": "The OAT-Bund ten-year spread falls below 120bp for ten sessions before the French first round",
+   "new_stance": "Neutral (strategic), or Bullish if combined with the Knot appointment",
+   "mechanism": "Event Risk would neutralise and real-money euro re-allocation would meet the euro's valuation discount against sterling.",
+   "monitor_indicator": "French minus German ten-year yield",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "EUR/GBP posts a weekly close above 0.8528, the lower edge of the 9-touch 0.8528-0.8606 band",
+   "new_stance": "Neutral (strategic position closed, stance reviewed)",
+   "mechanism": "A pair 200 pips above spot would mean the external-balance and valuation forces have overwhelmed carry.",
+   "monitor_indicator": "EUR/GBP weekly close",
+   "monitor_frequency": "Weekly",
+   "probability_pct": 15
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "Expected BoE minus ECB policy gap at June 2027 (market-implied)",
+   "current_level": "About 145bp (BoE about 4.70%, ECB about 3.25%)",
+   "confirms_if": "Widens to 160bp or more after 17 December",
+   "invalidates_if": "Narrows to 130bp or less, especially after the 4 February BoE report",
+   "bilateral_importance": "The gap captures both legs' repricing at once; either central bank alone can move one leg against the dollar without changing the cross, but this gap moves EUR/GBP directly",
+   "source": "https://tradingeconomics.com/euro-area/interest-rate",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "UK services CPI minus euro-area services HICP",
+   "current_level": "+0.6 percentage points (UK 3.7% October; euro area 3.1% November flash)",
+   "confirms_if": "+0.6 points or wider on the 16 December UK print and the January euro-area flash",
+   "invalidates_if": "+0.2 points or narrower",
+   "bilateral_importance": "Services inflation is the measure each central bank cites for its 2027 path, so the differential maps directly onto relative policy pricing",
+   "source": "https://www.cityam.com/?p=2479227 and https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+   "frequency": "Monthly"
+  },
+  {
+   "indicator": "EUR/GBP versus the October-November floor and the 50-day average",
+   "current_level": "0.83447; floor 0.83188-0.83209; 50-day average 0.84127",
+   "confirms_if": "Two daily closes below 0.8300",
+   "invalidates_if": "Two daily closes above 0.8445",
+   "bilateral_importance": "The cross has compressed into a 73-pip range for five weeks with crowded positioning; which side of the range breaks shows whether fundamentals or positioning are in control",
+   "source": "https://www.fxstreet.com/news/eur-gbp-price-forecast-resistance-at-the-08400-area-keeps-holding-bulls-back-202611260827",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "TTF front-month gas and EU storage",
+   "current_level": "About EUR 85-87/MWh; storage 66% (27 November)",
+   "confirms_if": "TTF above EUR 100/MWh or storage below 55% by 1 January",
+   "invalidates_if": "TTF below EUR 70/MWh for two weeks",
+   "bilateral_importance": "The euro's sensitivity to gas (-0.48) is about twice sterling's (-0.24), so gas is the only commodity that clearly moves the cross",
+   "source": "https://tradingeconomics.com/commodity/eu-natural-gas/news/601857",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Leveraged-fund positioning gap (euro net minus sterling net)",
+   "current_level": "Euro -76,587 vs sterling +28,790 contracts (17 November); implied short EUR/GBP",
+   "confirms_if": "The gap holds or widens while EUR/GBP stays below 0.8350, showing the crowding is not being forced out",
+   "invalidates_if": "The euro short falls below -40,000 contracts with EUR/GBP above 0.8400",
+   "bilateral_importance": "No futures contract exists on the cross; the gap between the two legs is the only listed measure of how crowded the pair trade is",
+   "source": "https://research.titanfx.com/cftc/cot-eur and https://research.titanfx.com/cftc/cot-gbp",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "OAT-Bund ten-year spread",
+   "current_level": "147bp (26 November); 178bp peak in late October",
+   "confirms_if": "Above 165bp",
+   "invalidates_if": "Below 120bp for ten sessions",
+   "bilateral_importance": "French risk is a euro-only premium with no sterling counterpart, so it moves EUR/GBP more cleanly than it moves EUR/USD",
+   "source": "https://www.thestar.com.my/business/business-news/2026/10/28/frenchbond-risk-falls-the-most-since-2020",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "UK current-account balance",
+   "current_level": "-2.5% of GDP (Q2 2026)",
+   "confirms_if": "At or better than -2.5% of GDP in the 22 December release",
+   "invalidates_if": "Worse than -3.5% of GDP",
+   "bilateral_importance": "The UK deficit set against the euro area's surplus and its USD 153.6bn bilateral goods surplus is the main structural force behind the strategic offset",
+   "source": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/apriltojune2026/pdf",
+   "frequency": "Quarterly"
+  }
+ ],
+ "assumptions": [
+  "The price series is daily closing prices for 130 weekday sessions from 2026-06-03 to 2026-12-01. Spot is 0.83447 at the 1 December 2026 close, the same date as the valuation date, so there is no gap between the spot date and the analysis date. Every level, pip distance and percentage in this report is measured against that close.",
+  "Moving averages are simple averages of trading-day closes computed over the full stored history, 4,942 weekday sessions from 24 December 2007 to 1 December 2026 (1,015 weekly and 486 monthly bars), so the 200-day and 200-week figures are genuine trading-day averages.",
+  "Support and resistance zones come from clustering weekly and monthly swing closes over that history. Only six resistance zones and one support zone met the two-touch threshold. The support side was therefore supplemented with the October-November daily swing lows (0.83188-0.83209) and the 0.8300 and 0.8200 round numbers, flagged as lighter evidence than the computed zones.",
+  "Realised volatility is annualised on 252 trading days, and ATR(14) is 26 pips.",
+  "Implied volatility for the cross is an estimate, not a quote. No option on EUR/GBP is listed, so it is built from listed euro and sterling options with a realised correlation of 0.899 (2.71% at 40 days, 2.81% at 96 days, 2.97% at 187 days, observed 29 November). It ran 8.7% below direct dealer quotes for this cross in August and is treated as a floor.",
+  "The 177.2bp carry figure is the annualised premium between listed euro and sterling futures observed 29 November. It includes the cross-currency basis and is not the policy differential. Forward outrights are derived from it, not taken from dealer quotes. The annualised_carry_bps field uses the -150bp policy differential (first stated, sign as earned by a long EUR/GBP position).",
+  "Ten-year yields of 3.42% (Bund) and 5.34% (gilt) are October monthly averages and are not quoted as live levels. Policy rates are the ECB deposit rate of 2.50% (as of 24 November) and Bank Rate of 4.00% (as of 23 November).",
+  "Positioning for the cross is inferred from the euro and sterling futures reports for the week to 17 November, because no EUR/GBP contract exists. BNY custody-flow commentary and press reports of options skew are used as qualitative supplements, since no skew is observable in the volatility estimate.",
+  "Bilateral goods trade is IMF Direction of Trade data for 2024, and purchasing-power parity uses World Bank 2021 factors with Germany as the euro proxy.",
+  "The factor stances, confidences and weights were set from rates, data, central-bank communication, positioning, trade and valuation evidence without reference to the pair's own price history. The price history is used only for levels, scenario targets, stops, sizing and the technical narrative, and for Factor 9 only through the volatility surface. Weights differ from the defaults for Factors 1, 6 and 10 at both horizons, and both sets sum to 1.00.",
+  "Scenario probabilities are fixed at 50/25/25. 'Upside' and 'downside' scenarios are labelled by pair direction, so for a Bearish stance the upside case is the adverse one. Model-generated forecast pages are excluded from the bank consensus, and the 21-provider survey (0.85110 year-end 2026, 0.85220 mid-2027) is reported separately as an aggregate and not as bank research.",
+  "Position sizes are illustrative risk budgets (25bp of portfolio risk tactically, 15bp strategically) scaled by conviction and stop distance, not recommendations for any particular account.",
+  "Formatting notes: the report gives no explicit dossier dates, so base and quote dossier dates are set to the valuation date; the sterling CFTC percentile is recorded as 50 for the report's 'mid-range'; the report gives no IV percentile, so iv_percentile is null; the 'Mostly' priced-in label for the BoE decision is mapped to 'Partially'; upside and downside scenario pip distances are omitted because the schema holds only the target level and conditions for those cases; the 52-week range fields use the closing basis (0.83303-0.87864) consistent with the 3rd-percentile figure."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "Euro area annual inflation down to 3.7% (flash estimate, November 2026)",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 2,
+   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 3,
+   "title": "Euro Zone Inflation Eases More Than Expected in November",
+   "publisher": "IndexBox (Reuters)",
+   "url": "https://www.indexbox.io/blog/euro-zone-inflation-eases-more-than-expected-in-november/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 4,
+   "title": "Bank of England's Breeden says a December rate hike is 'in play' but not assured",
+   "publisher": "Reuters via WIFC",
+   "url": "https://wifc.com/2026/12/01/bank-of-englands-breeden-says-another-rate-hike-might-be-needed/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 5,
+   "title": "BoE's Breeden signals December rate hike is not assured as policy divide widens",
+   "publisher": "Investing.com",
+   "url": "https://au.investing.com/news/world-news/boes-breeden-signals-december-rate-hike-is-not-assured-as-policy-divide-widens-4804737",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 6,
+   "title": "Bank of England boss warns second interest rate rise is 'in play'",
+   "publisher": "AOL UK",
+   "url": "https://www.aol.co.uk/articles/bank-england-boss-warns-second-155040000.html",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 7,
+   "title": "British Pound: Scope for further strength against Euro – ING",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-scope-for-further-strength-against-euro-ing-202611181313",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 8,
+   "title": "Euro To Pound Prediction: The EUR Is Undervalued Against GBP, Say ING",
+   "publisher": "ExchangeRates.org.uk",
+   "url": "https://www.exchangerates.org.uk/news/47724/2026-11-09-euro-to-pound-prediction-the-eur-is-undervalued-against-gbp-say-ing.html",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 9,
+   "title": "EUR to GBP Forecast: Euro to Pound Outlook for 2026, 2027 and Beyond (MUFG-implied forecasts)",
+   "publisher": "PrimeXBT",
+   "url": "https://primexbt.com/market-research/eur-gbp-forecast/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 10,
+   "title": "Pound-to-Euro Forecast 2026: 1.15 Risk Before A 2027 Recovery",
+   "publisher": "ExchangeRates.org.uk",
+   "url": "https://www.exchangerates.org.uk/news/47222/2026-09-20-pound-to-euro-forecast-2026-1-15-risk-before-a-2027-recovery.html",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 11,
+   "title": "Monetary policy decisions, 29 October 2026",
+   "publisher": "European Central Bank",
+   "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 12,
+   "title": "ECB set for last rate hike in December, inflation risks keep door open for one more - Reuters poll",
+   "publisher": "Euronext Live (Reuters)",
+   "url": "https://live.euronext.com/en/financial-news/ecb-set-last-rate-hike-december-inflation-risks-keep-door-open-one-more-reuters-poll",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 13,
+   "title": "Eurozone ministers weigh two-horse race to succeed Lagarde at the ECB",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/11/eurozone-ministers-weigh-two-horse-race-to-succeed-lagarde-at-the-ecb/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 14,
+   "title": "Paris and Berlin near ECB carve-up that would hand Hernandez de Cos the top job",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/11/paris-and-berlin-near-ecb-carve-up-that-would-hand-hernandez-de-cos-the-top-job/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 15,
+   "title": "Monetary Policy Summary and minutes, November 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-november-2026.pdf",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 16,
+   "title": "Monetary Policy Report - November 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/november-2026",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 17,
+   "title": "Inflation rises higher as Healey faces cost of living test",
+   "publisher": "City AM",
+   "url": "https://www.cityam.com/?p=2479227",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 18,
+   "title": "GDP first quarterly estimate, UK: July to September 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpfirstquarterlyestimateuk/julytoseptember2026",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 19,
+   "title": "Balance of payments, UK: April to June 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/apriltojune2026/pdf",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 20,
+   "title": "Euro Area Current Account",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/euro-area/current-account",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 21,
+   "title": "European Natural Gas Prices (news to 30 November)",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas/news/601857",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 22,
+   "title": "Is Europe's gas storage really 75% full? It is lower, and a record low for the date",
+   "publisher": "OilPriceAPI",
+   "url": "https://www.oilpriceapi.com/blog/europe-gas-storage-record-low-fact-check-november-2026",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 23,
+   "title": "Households set for GBP443 increase on energy bills",
+   "publisher": "City AM",
+   "url": "https://www.cityam.com/?p=2479542",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 24,
+   "title": "CFTC Commitments of Traders: euro non-commercial positions",
+   "publisher": "Titan FX Research",
+   "url": "https://research.titanfx.com/cftc/cot-eur",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 25,
+   "title": "CFTC Commitments of Traders: British pound non-commercial positions",
+   "publisher": "Titan FX Research",
+   "url": "https://research.titanfx.com/cftc/cot-gbp",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 26,
+   "title": "French bond risk falls the most since 2020",
+   "publisher": "The Star (Bloomberg)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/10/28/frenchbond-risk-falls-the-most-since-2020",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 27,
+   "title": "Budget 2027 rejeté: quelles sont les prochaines étapes au Parlement?",
+   "publisher": "LCP Assemblée nationale",
+   "url": "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 28,
+   "title": "France heads for post-Macron era on April 18 and May 2",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/07/france-heads-for-post-macron-era-on-april-18-and-may-2/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 29,
+   "title": "Andy Burnham signs EU reset deal in Brussels",
+   "publisher": "Brussels Morning",
+   "url": "https://brusselsmorning.com/?p=106803",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 30,
+   "title": "Economic and fiscal outlook - October 2026",
+   "publisher": "Office for Budget Responsibility",
+   "url": "https://obr.uk/efo/economic-and-fiscal-outlook-october-2026/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 31,
+   "title": "Pound to dollar and euro forecast 2027: Goldman Sachs",
+   "publisher": "Pound Sterling Live",
+   "url": "https://www.poundsterlinglive.com/gbp-live-today/23897-pound-to-dollar-and-euro-forecast-2027-goldman-sachs",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 32,
+   "title": "British Pound: Scope for further strength against Euro - ING",
+   "publisher": "Mitrade (FXStreet)",
+   "url": "https://www.mitrade.com/insights/news/live-news/article-1-2262716-20261118",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 33,
+   "title": "Direction of Trade Statistics (DOTS)",
+   "publisher": "International Monetary Fund",
+   "url": "https://data.imf.org/?sk=9d6028d4-f14a-464c-a2f2-59b2cd424b85",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 34,
+   "title": "Factors Affecting Reserve Balances (H.4.1), 27 November 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/releases/h41/20261127/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 35,
+   "title": "United States implied rates: markets price December Fed hike",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/implied-rates/news/602003",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 36,
+   "title": "Euro Area Interest Rate (decisions and market pricing)",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/euro-area/interest-rate",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 37,
+   "title": "Markets still pricing in two more ECB rate hikes",
+   "publisher": "The Irish Times",
+   "url": "https://www.irishtimes.com/business/2026/11/15/markets-still-pricing-in-two-more-ecb-rate-hikes/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 38,
+   "title": "PPP conversion factor, GDP (LCU per international $) - country rankings",
+   "publisher": "IndexMundi (World Bank data)",
+   "url": "https://www.indexmundi.com/facts/indicators/PA.NUS.PPP/rankings",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 39,
+   "title": "United Kingdom Composite PMI (November flash)",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-kingdom/composite-pmi",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 40,
+   "title": "Euro Area Composite PMI (November flash)",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/euro-area/composite-pmi",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 41,
+   "title": "UK wage growth slows from 3.7% to 3.5% as unemployment falls to 4.6%",
+   "publisher": "StockAnalysis (Reuters)",
+   "url": "https://stockanalysis.com/news/uk-wage-growth-and-unemployment-september-2026/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 42,
+   "title": "Bund Yields Hit Multi-Week High (news to 27 November)",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/germany/government-bond-yield/news/601553",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 43,
+   "title": "EUR/GBP Price Forecast: Euro fails to take off from 19-month lows around 0.8320",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/eur-gbp-price-forecast-euro-fails-to-take-off-from-19-month-lows-around-08320-202611181250",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 44,
+   "title": "EUR/GBP Price Forecast: Buyers regain some ground as RSI approaches neutral territory",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/eur-gbp-price-forecast-buyers-regain-some-ground-as-rsi-approaches-neutral-territory-202611251316",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 45,
+   "title": "British Pound: Positioning points to downside against Euro – BNY",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-positioning-points-to-downside-against-euro-bny-202611250735",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 46,
+   "title": "EUR/GBP Price Forecast: Resistance at the 0.8400 area keeps holding bulls back",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/eur-gbp-price-forecast-resistance-at-the-08400-area-keeps-holding-bulls-back-202611260827",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 47,
+   "title": "Pound-to-Euro Forecast: GBP Recovers but BNY Warns of Reversal Risk",
+   "publisher": "Currency News",
+   "url": "https://www.currencynews.co.uk/forecast/20261128-47867_pound-to-euro-forecast-gbp-recovers-but-bny-warns-of-reversal-risk.html",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 48,
+   "title": "Euro-Pound Options Turn Bullish as Traders Bet on Bigger Rebound",
+   "publisher": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-11/euro-pound-options-turn-bullish-as-traders-bet-on-bigger-rebound",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 49,
+   "title": "Traders Bet on Euro Rebound vs Pound",
+   "publisher": "Briefs",
+   "url": "https://www.briefs.co/news/traders-lean-into-euro-rebound-versus-pound-after-rare-slide/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 50,
+   "title": "GBP/USD forecast: Pound set to break $1.30 barrier?",
+   "publisher": "FOREX.com",
+   "url": "https://www.forex.com/en/news-and-analysis/gbp-usd-forecast-pound-set-to-break-1-30-barrier-technical-tuesday/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 51,
+   "title": "Euro Dealt Inflation Headwind",
+   "publisher": "Pound Sterling Live",
+   "url": "https://poundsterlinglive.com/eur/23967-euro-exposed-to-ecb-rate-hike-retreat-as-eurozone-inflation-undershoots",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 52,
+   "title": "Pound-to-Euro Week Ahead Forecast: Staying Constructive",
+   "publisher": "Pound Sterling Live",
+   "url": "https://www.poundsterlinglive.com/eur/23958-pound-to-euro-week-ahead-forecast-bullish-stance",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 53,
+   "title": "GBP/USD Price Forecast — 1.3262 Upside Target on BoE 4.25% Hike Bets",
+   "publisher": "TradingNews",
+   "url": "https://www.tradingnews.com/news/gbp-usd-pound-holds-1-3022-above-1-30-as-boe-and-fed-race-to-hike-1-3262-usd-target-in-view",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 54,
+   "title": "Euro to Pound Forecast: EUR/GBP Expected to Reach 0.85110",
+   "publisher": "ExchangeRates.org.uk",
+   "url": "https://www.exchangerates.org.uk/currency-forecasts/euro-to-pound-forecast",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 55,
+   "title": "Technical Outlook and Review, 2 December 2026",
+   "publisher": "IC Markets",
+   "url": "https://www.icmarkets.com.au/blog/technical-outlook-and-review-2nd-december-2026-ic-markets/",
+   "date_accessed": "2026-12-01"
+  }
+ ]
+}

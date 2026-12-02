@@ -1,0 +1,1651 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "EURCHF",
+  "base_currency": "EUR",
+  "quote_currency": "CHF",
+  "valuation_date": "2026-12-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "2026-12-01",
+  "quote_dossier_date": "2026-12-01"
+ },
+ "pair_convention": {
+  "spot_reference": "EUR/CHF 0.91985",
+  "spot_explanation": "EUR/CHF at 0.91985 means 1 EUR = 0.91985 CHF. Rising = EUR strengthening vs CHF; falling = CHF strengthening vs EUR.",
+  "bullish_means": "pair RISES (EUR strengthens vs CHF)",
+  "bearish_means": "pair FALLS (EUR weakens vs CHF, franc strengthens)",
+  "base_dossier_tactical_stance": "Bearish (tactical, conviction 3, net score -0.3129); Bearish strategically (conviction 2, -0.2189), expressed mainly against the US dollar",
+  "quote_dossier_tactical_stance": "Bearish (tactical, conviction 2, net score -0.1094); Neutral strategically (conviction 1, +0.0951). Franc weakness is concentrated against the dollar, and the strategic tilt favours the franc against the euro."
+ },
+ "executive_summary": "EUR/CHF closed at 0.91985 on 1 December 2026, quoted in francs per euro, so a rising pair means a stronger euro. The pair is 0.40% higher over one month, 2.03% lower over three months, flat over six months (-0.04%) and 1.57% lower over a year, and it sits at the 40th percentile of its 52-week closing range of 0.90152-0.94701. Since the intraday high of 0.94884 on 17 September the pair has made lower highs and lower lows. It touched 0.90726 intraday on 25 November and has rebounded 0.82% since then, and the whole decline happened even though the euro holds a 250bp policy-rate advantage. The main story is that the franc is working as the refuge from euro-area stress: France's budget and election, gas storage at a record low for the date, and a risk-off equity market. That shows up in this cross more clearly than in either currency's standalone view. Our euro analysis is bearish the euro mainly against the dollar, and our franc analysis is bearish the franc against the dollar but leans franc-positive against the euro strategically. EUR/CHF captures exactly that overlap and nets out the Fed and dollar-liquidity drivers that dominate both standalone calls. The tactical stance is Bearish at conviction 2 (score -0.175) and the strategic stance is Bearish at conviction 2 (score -0.2348). Policy and rates are Neutral at both horizons, so the call rests on breadth across growth, risk, energy, fiscal and political factors. We target 0.9120 in one month and 0.9000 in six months, against forwards of 0.91762 and 0.90633. The preferred entry is selling into the 11-touch resistance band at 0.92242-0.93087, which also contains the 50-day and 200-day averages, with a stop above 0.9320. Three things keep sizing at half of normal: the euro speculative short is at the 4th percentile of its history since 1999, the short pays 2.5-2.9% a year in carry, and the six-month forward already prices 135 pips of franc gains, which leaves only 63 pips of strategic edge.",
+ "market_context": {
+  "spot": 0.91985,
+  "performance_1m": "+0.40%",
+  "performance_3m": "-2.03%",
+  "performance_6m": "-0.04%",
+  "performance_1y": "-1.57%",
+  "range_52w_low": 0.90152,
+  "range_52w_high": 0.94701,
+  "range_52w_percentile": 40,
+  "valuation_assessment": "On World Bank 2021 purchasing-power parity, using Germany as the euro proxy, EUR/CHF would be 1.5205. At 0.91985 the euro is about 39.5% below parity, or equivalently the franc is about 66% rich. That gap has persisted for two decades, so it says nothing about timing. Real effective rates are more useful. The BIS real broad index for the franc was 98.37 in September, the lowest of 33 monthly readings since January 2024, while the euro's was 103.27, at the 64th percentile of the same window. The franc's real rate has fallen because Swiss inflation (1.5% headline, 0.5% core) runs far below euro-area inflation (3.7% headline in the November flash). A flat nominal EUR/CHF therefore means a steadily weakening franc in real terms, and that leaves room for nominal franc gains without hurting Swiss competitiveness. At 0.91985 the pair prices a French and energy risk premium in the euro plus a franc still treated partly as a funding currency. The euro analysis puts the French premium in EUR/USD at about 1.5%. No comparable estimate exists for the cross. (The 52-week intraday range is 0.89814-0.94884, which puts spot at the 43rd percentile; the closing range of 0.90152-0.94701 puts it at the 40th.)",
+  "positioning": {
+   "base_cftc_net": "-142,710 contracts (legacy non-commercial euro futures, week to 17 November 2026); leveraged funds -76,587 (about USD 10.5bn), asset managers +147,234",
+   "base_cftc_percentile": 4,
+   "quote_cftc_net": "-8,281 contracts (legacy non-commercial franc futures, least short of the year); leveraged funds -19,763 (about USD 3bn), asset managers -11,204",
+   "quote_cftc_percentile": 98,
+   "net_pair_implication": "The implied EUR/CHF position is short the cross, and nearly all of the crowding sits in the euro leg (4th percentile since 1999, sixth consecutive weekly report beyond -100,000). A euro-short squeeze would lift the pair. One nuance cuts the other way: the leveraged franc short is mostly a long-USD/CHF carry trade, and unwinding it would lift the franc against everything, including the euro, pushing EUR/CHF down. SNB sight deposits rose CHF 0.6bn in the week to 20 November after falling CHF 9.2bn the week before, which shows no franc-selling intervention.",
+   "crowding_assessment": "Pair short is crowded in the euro leg at a multi-decade extreme; the franc leg is near flat in aggregate, so pair-level crowding comes almost entirely from euro shorts."
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_down",
+   "support_levels": [
+    0.91067,
+    0.90726,
+    0.90188,
+    0.9,
+    0.89814
+   ],
+   "resistance_levels": [
+    0.92242,
+    0.93087,
+    0.93225,
+    0.939,
+    0.94217,
+    0.9509
+   ],
+   "key_moving_averages": "Simple averages of daily closes: 50-day 0.92623 (spot 64 pips / 0.69% below), 100-day 0.93129 (114 pips / 1.23% below), 200-day 0.92422 (44 pips / 0.47% below). Order is 100-day > 50-day > 200-day > spot; the 50-day is only 20 pips above the 200-day and is likely to cross below it within about a week of sessions if spot holds near 0.92, completing a bearish stack. The 200-week average is 0.94519 (253 pips / 2.68% above spot), falling about 3.3 pips a week toward about 0.9367 over 26 weeks; the last weekly close above it was 389 weeks ago.",
+   "chart_pattern": "Descending channel drawn from the September, October and November lower highs (0.94884 on 17 Sep, 0.93696 on 7 Oct, 0.92752 on 19 Nov) and lower lows (0.91936 on 23 Oct, 0.91216 on 9 Nov, 0.90726 on 25 Nov). Dominant resistance is the 11-touch band 0.92242-0.93087 (contains the 200-day and 50-day); the only computed support band is 0.90188-0.91067 (4 touches). ATR(14) is 47 pips.",
+   "psychological_levels": [
+    0.92,
+    0.93,
+    0.9
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": 5.48,
+   "iv_3m": 5.547,
+   "iv_percentile": null,
+   "rv_1m": 4.68,
+   "rv_vs_iv": "Estimated 40-day implied runs 0.8 vol above 20-day realised on the uncorrected estimate. The estimate understated directly quoted EUR/CHF volatility by about 18% in August, so true three-month implied is probably 6.5-6.8% and the gap is closer to 1.8-2.0 vols: options look rich against delivered moves and cheap only against the tail. 60-day realised is 4.97%.",
+   "risk_reversals": "No risk-reversal reading exists for the cross, because no EUR/CHF option is listed. The legs show euro puts mildly bid (-0.36 vols at about six weeks in EUR/USD) and franc puts heavily bid (-1.05 vols in franc-futures terms, 1st percentile of August-November), meaning hedgers pay more for franc weakness against the dollar than for euro weakness, which does not translate cleanly into the cross.",
+   "vol_term_structure": "Gently upward-sloping estimated curve: 5.48% at 40 days, 5.55% at 96 days, 5.73% at 187 days (observed 29 November, realised correlation 0.663). The estimate cannot detect event premia around 10 and 17 December, so its flat shape is not evidence the meetings are unpriced.",
+   "vol_regime": "Low realised volatility with a gently upward-sloping term structure, inside a pair with a history of discontinuous moves (e.g. 2015 floor removal: 1.20 to as low as 0.85 in two minutes)."
+  },
+  "recent_regime": "Since late September the pair has been in a franc-strength regime driven by euro-area stress rather than by the policy gap, which stayed at 250bp throughout. The decline began with a 1.34% drop on 1 October. It then ground lower through October and November as French spreads reached 178bp, the VIX rose from 17.5 to 26.8 and euro high-yield spreads widened 103bp in three months. The sharpest leg was the four sessions from the 19 November close of 0.92637 to the 25 November close of 0.91236, matching the peak of the equity sell-off. Since then the pair has rebounded 0.82% to 0.91985 as the VIX eased to 23.8, and the 1 December gain came on the same day euro-area inflation missed to the downside. That suggests risk sentiment, not euro data, is setting the day-to-day tone.",
+  "citations": [
+   "https://www.actionforex.com/action-insight/market-overview/662227-eur-chf-breakdown-as-safe-haven-demand-outweighs-ecb-snb-rate-repricing/",
+   "https://finscans.com/news/2026/11/30/eurchf-faces-downward-pressure-as-commerzbank-eyes-march",
+   "https://research.titanfx.com/cftc/cot-eur",
+   "https://research.titanfx.com/cftc/cot-chf",
+   "https://snbchf.com/snb/interventions-sight-deposits-speculative-positions-CHF/",
+   "https://tradingeconomics.com/switzerland/currency",
+   "https://www.tradingpedia.com/2026/10/20/swiss-franc-recovery-tests-snb-tolerance-against-euro/"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 2.5,
+  "quote_policy_rate": 0,
+  "rate_differential_bps": 250,
+  "annualised_carry_bps": 250,
+  "pair_3m_iv": 5.547,
+  "pair_3m_iv_source": "Data-Cache/derived/fx_iv.csv (triangle estimate from CME-listed euro and franc futures options, realised correlation 0.663; observed 29 November 2026, 96-day tenor). Estimate, not a quote: no EUR/CHF option is listed, and the method understated direct Eurex EUR/CHF quotes by about 18% in August 2026, so treat as a floor.",
+  "carry_to_vol_ratio": 0.45,
+  "carry_regime": "carry not compensating",
+  "breakeven_move": "A short EUR/CHF position pays about 19 pips a month on policy rates and about 22 pips on the futures roll. On the futures roll, the pair must fall below 0.91762 within a month, 0.91309 within three months and 0.90633 within six months before a short makes money (about 0.21% / 19 pips a month and 0.62% / 57 pips over three months on policy rates).",
+  "forward_points": {
+   "1m": "-22.3 pips (EUR at discount; outright 0.91762, implied move -0.24%)",
+   "3m": "-67.6 pips (outright 0.91309, implied move -0.73%)",
+   "6m": "-135.2 pips (outright 0.90633, implied move -1.47%)"
+  },
+  "carry_assessment": "Carry is 250bp in favour of a long-euro position on policy rates (ECB deposit rate 2.50%, SNB 0.00%, both as of 24 November). Rolling a position through futures pays about 295bp a year (observed 29 November), a figure that includes any cross-currency basis and the priced December ECB hike, which cannot be separated. Carry-to-volatility is 0.45 on the estimated three-month implied volatility of 5.55%, 0.50 on 60-day realised volatility of 4.97% and 0.53 using the futures roll; if true implied volatility is nearer 6.6%, the ratio is about 0.38. Carry is not working: over three months the pair fell 2.03% while a long-euro position earned about 0.62% in carry, a total-return loss of about 1.4% for euro longs, and over one year the pair fell 1.57% against about 2.5% of carry, roughly flat on a total-return basis. In this cross the haven channel has outweighed the yield channel since September. A short pays about 19 pips a month on policy rates and about 22 on the futures roll. On the 250bp policy differential alone, the 1M/3M/6M points would be -18.9, -57.3 and -114.7 pips, versus -22.3, -67.6 and -135.2 on the futures-implied 294.7bp (365-day basis)."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.24,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.24,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "The policy gap is 250bp in the euro's favour, with the ECB deposit rate at 2.50% and the SNB policy rate at 0.00%, both as of 24 November. Two scheduled decisions fall inside the four-week window, and the SNB moves first. The SNB assessment on 10 December is priced at roughly one-third odds of a 25bp hike, about 8bp on the late-November overnight index swap snapshot. The ECB decision on 17 December carries new staff projections, and a 25bp hike to 2.75% is about 98% priced. If both outcomes match pricing, the gap widens to 275bp, but that widening is already in the forwards and is not new information. The information that matters is in two small surprises pulling in opposite directions. We put an SNB hike at about 25%, so a hold would be a mild hawkish disappointment that favours the pair. Against that, the November euro-area flash came in at 3.7% against a 3.9% consensus, with core easing to 2.4%, which makes the 17 December projections less likely to endorse the further 2027 hikes the market prices. Rolling the position through futures pays a long-euro holder about 295bp a year, above the 250bp policy gap, so carry favours the euro. Carry is a cost to the short, not a forecast of spot. Taken together, the rates factor has no tactical direction.",
+    "key_bilateral_metrics": [
+     "Policy differential 250bp (ECB 2.50% vs SNB 0.00%, as of 24 November 2026); 275bp if the ECB hikes on 17 December and the SNB holds on 10 December",
+     "10-year yield differential 290.6bp (Germany 3.42% vs Switzerland 0.51%, monthly readings as of 1 October 2026)",
+     "Overnight index swap snapshot of 26 November: about 23bp of ECB tightening priced for December against about 8bp for the SNB",
+     "Futures calendar spread: about 295bp a year in favour of a rolled long-euro, short-franc position (observed 29 November)",
+     "Euro-area November flash HICP 3.7% (3.9% expected), core 2.4% (2.6% in October)"
+    ],
+    "what_is_priced": "Pricing has an ECB hike on 17 December as near-certain and about one-third odds of an SNB hike on 10 December. We expect an SNB hold, a small euro-positive surprise, and cautious ECB projections, a small euro-negative surprise. The two roughly cancel, so the edge is in neither the decisions nor the gap.",
+    "citations": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     12,
+     20
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "Over one to three months, the question is which central bank's priced 2027 path is more overstated. In the snapshot of 26 November, SNB tightening was priced at about 28bp by March, 44bp by June and 54bp by September 2027. The cumulative ECB-minus-SNB tightening gap had narrowed to about 4bp by September 2027, so the market expects the policy differential to stay close to 250-275bp. Other reports have the ECB priced for two further hikes after December, so estimates of the euro leg differ. On the franc side, Commerzbank and Goldman Sachs expect no SNB hike, the economists' consensus has a first hike in June 2027, and UBS expects hikes in March and June. On balance the SNB looks about 25bp over-priced. On the euro side, a new Executive Board and core inflation at 2.4% make one hike after December more likely than two, so the ECB also looks 25-50bp over-priced. The SNB's 18 March assessment is the scheduled date that tests the franc leg. Our verified schedule of policy decisions through 31 March 2027 lists no ECB decision after 17 December, so we do not date the euro-side test. With both paths over-priced by similar amounts, the expected differential is close to what is priced, and the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "SNB tightening priced about 28bp by March, 44bp by June and 54bp by September 2027 (26 November snapshot)",
+     "ECB-minus-SNB cumulative tightening gap priced about 4bp by September 2027, down from 13bp",
+     "SNB views: Commerzbank and Goldman Sachs no hike; economists' consensus first hike June 2027; UBS March and June 2027",
+     "Our expected policy gap by mid-2027: 250-300bp vs about 250-275bp priced",
+     "Carry-to-volatility about 0.45 (250bp over an estimated 5.55% three-month implied volatility)"
+    ],
+    "what_is_priced": "Pricing keeps the policy differential roughly where it will be after December, with both banks hiking at a similar pace in 2027. We think both 2027 paths are over-priced by similar amounts, so there is no clean relative edge. The risk around that view is that a dovish new ECB leadership could remove euro hikes faster than the SNB removes its own.",
+    "citations": [
+     5,
+     6,
+     9,
+     12,
+     13,
+     14,
+     20,
+     21
+    ]
+   },
+   "horizon_split": "Neutral at both horizons with equal confidence. Tactically the 10 December SNB and 17 December ECB surprises offset each other. Strategically both 2027 hiking paths look over-priced by similar amounts, so the expected differential matches pricing. Positive carry is a cost to a short rather than directional evidence.",
+   "carry_analysis": {
+    "reference": "See bilateral_carry_analysis: annualised carry +250bp on policy rates (futures-implied about 294.7bp), carry-to-vol 0.45 on estimated 3M implied vol of 5.547%.",
+    "note": "Futures note: the futures calendar spread measures what a rolled position actually earns. It equals the interest differential plus any cross-currency basis, and the two cannot be separated without an overnight index swap curve. The roughly 45bp excess over the policy gap is consistent with the priced December ECB hike. Pair 3M implied volatility 5.547 is an estimate, not a quote: no option is listed on EUR/CHF, so it is derived from CME-listed euro and franc futures options using a realised correlation of 0.663 in place of an unobservable implied one (observed 29 November 2026, 96-day tenor); checked against direct Eurex quotes in August 2026, the method understated EUR/CHF volatility by about 18%, so treat it as a floor. Carry-to-volatility ratio 0.45. Carry regime: positive for a long-euro position at 250bp of policy carry, about 295bp on the futures roll, against low estimated volatility, an attractive ratio on paper. But carry in a cross against the leading European haven is exposed to risk-off and euro-specific stress episodes, and whether carry is currently working is a market-structure question that this factor does not score. Breakeven: a short EUR/CHF position pays about 2.5% a year on policy rates (2.9% on the futures roll), about 0.21% (roughly 19 pips) a month and 0.62% (roughly 57 pips) over three months, which the pair must fall by before a bearish view breaks even."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 52,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Over the next four weeks the data-surprise differential leans against the euro. Euro-area headline inflation fell to 3.7% in November from 4.0%, below the 3.9% consensus. Core eased to 2.4% from 2.6% and services to 3.1% from 3.3%, which undercuts the case for 2027 ECB hikes just before the 17 December projections. Euro-area growth is uneven: third-quarter GDP rose 0.4% on the quarter, but France contracted 0.2% and its composite PMI is 46.2, while the euro-area composite of 51.7 missed consensus. Swiss data have surprised the other way. Third-quarter GDP rose 0.2% against an expected contraction, the procure.ch PMI is 56.7 and the KOF barometer 107.6. October CPI of 1.5% beat expectations, although Swiss core is only 0.5%. Swiss November CPI on 2 December is expected to soften on lower fuel prices, which would trim SNB pricing. The euro-side surprise is larger and reaches a meeting with projections sooner. Euro inflation has also been running about 2.2 points above Swiss inflation, which steadily erodes the euro's real value against the franc. Net, the four-week factor leans Bearish for the pair at low confidence.",
+    "key_bilateral_metrics": [
+     "Headline inflation: euro area 3.7% (November flash) vs Switzerland 1.5% (October), a 2.2-point gap",
+     "Core: euro area 2.4% (November flash) vs Switzerland 0.5% (October)",
+     "Q3 GDP q/q: euro area +0.4% (France -0.2%) vs Switzerland +0.2% against an expected contraction",
+     "PMIs: euro-area composite 51.7 (France 46.2) vs Swiss manufacturing 56.7; KOF 107.6"
+    ],
+    "what_is_priced": "The euro-area miss on headline and core arrived only on 1 December, before the 17 December projections. Pricing of further 2027 ECB hikes has not yet been tested against it, while the Swiss growth beat is already in SNB pricing.",
+    "citations": [
+     1,
+     2,
+     3,
+     22,
+     34
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Over one to three months the cycle differential is two-sided. Euro-area headline inflation should keep falling toward 3% as energy base effects turn. Core near 2.4-2.8% and a wage tracker at 2.8% for the first half of 2027 keep underlying inflation well above Switzerland's. That supports ECB rates relative to the SNB, but it also keeps eroding the euro in real terms. Euro-area growth near 1-1.3% depends on German fiscal spending while France is in recession. Swiss growth near 1.5% rests on price-inelastic pharmaceutical exports and planned 2027 pay rises of only 1.0%. Both economies are in a late, energy-distorted phase, with the euro area more stagflationary and Switzerland closer to steady growth with low inflation. These forces leave no clear strategic direction, so the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "ECB wage tracker 2.8% for H1 2027 vs Swiss planned 2027 pay rises of 1.0%",
+     "Expected 2027 growth: euro area about 1.3% vs Switzerland about 1.5%",
+     "SNB conditional inflation forecast 0.8% for 2027 vs euro-area 2027 forecasts near 2.6-2.8%"
+    ],
+    "what_is_priced": "Both rate curves price inflation staying above each bank's comfort level into mid-2027. We expect headline inflation to ease on both sides, so neither economy's data should reprice the cross on its own.",
+    "citations": [
+     1,
+     21,
+     33,
+     34
+    ]
+   },
+   "horizon_split": "Tactically the euro-area inflation miss just before projections tilts the factor Bearish. Strategically, stickier euro core inflation and steadier Swiss growth balance out, leaving it Neutral.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.13,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": "Tactical weight adjusted from the 0.10 default (+0.03) because EUR/CHF pairs the leading European haven with a currency carrying a regional political and energy risk premium, so risk appetite works through this pair more directly than through the default mix.",
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "The global risk regime turned risk-off in November. The VIX rose from 17.5 in late October to 26.8 on 26 November and closed at 23.8 on 27 November, while the S&P 500 fell about 7% in a month. Credit confirms the move, and the stress has a European accent: euro high-yield spreads widened about 103bp in three months to 359bp, more than in US credit. In this pair one leg is a haven and the other carries a French fiscal and energy premium. Risk-off flows into the franc against the euro are therefore the regime's natural expression, and gold's decline has removed only part of the franc's support. Over four weeks the main risk events are another leg of the equity correction, renewed Gulf energy escalation and French budget stress around 17 December. Each of these favours the franc against the euro. We score the factor Bearish for the pair.",
+    "key_bilateral_metrics": [
+     "VIX 23.81 (27 November); 26.8 on 26 November; 17.5 a month earlier",
+     "Euro high-yield spread 359bp, +103bp in three months; US investment-grade 99bp",
+     "S&P 500 down about 7% over the month to late November",
+     "Gold down about 15.6% over three months, a mild loss of franc support"
+    ],
+    "what_is_priced": "Equity and credit volatility price a correction in progress. We expect risk sentiment to stay fragile into the December central-bank cluster, and the franc's haven role against a euro carrying a French premium is not offset by any euro-specific risk support.",
+    "citations": [
+     17
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Over one to three months the outcome depends on whether November's sell-off becomes a regime. UBS's base case for 2027 is a resilient cycle. In that world the franc funds carry and the euro's 250bp yield advantage gets more room, which favours the pair. UBS's AI-bust and yield-reset scenarios are the opposite tail, in which the franc rallies hardest against the euro. Credit spreads are elevated but not at stress levels, consistent with a late-cycle correction rather than a credit event. We give similar weight to a resilient recovery and to further risk aversion, so the strategic factor has no direction. The test is whether the VIX holds above 30, which would turn it Bearish.",
+    "key_bilateral_metrics": [
+     "VIX at the 82nd percentile of five years (27 November)",
+     "Euro high-yield spread 359bp; US high yield about 377bp",
+     "Policy carry of 250bp in the euro's favour is the payoff in a resilient regime"
+    ],
+    "what_is_priced": "Markets price a correction inside a resilient cycle. We agree, which leaves the franc's haven premium as a tail event rather than a base case over three months.",
+    "citations": [
+     17
+    ]
+   },
+   "horizon_split": "Tactically the live risk-off episode and euro-specific credit stress favour the franc (Bearish). Strategically a resilient base case, in which euro carry works, balances the risk-off tail (Neutral).",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.06,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 53,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Speculative positioning implies a stretched short in EUR/CHF, and the stretch sits in the euro leg. On 17 November, legacy non-commercial euro futures were net short 142,710 contracts, at the 4th percentile of the history since 1999 and beyond the -100,000 level that has marked euro extremes. Leveraged funds held their largest euro short in five years at -76,587 contracts, and asset managers had the smallest euro long in five years. In the franc, the aggregate non-commercial position is close to flat at -8,281, the least short of the year. Leveraged funds are short 19,763 franc contracts, their most short of the year, but that is about USD 3bn of notional against roughly USD 10.5bn of leveraged euro shorts. The weekly sight-deposit figures show no SNB franc selling: sight deposits rose CHF 0.6bn in the week to 20 November after falling CHF 9.2bn the week before. Net, the euro leg is far more crowded than the franc leg. That makes a positioning squeeze a euro-positive risk for the pair, so the contrarian signal is Bullish at moderate confidence. The figures for the week to 24 November had not been published by 1 December.",
+    "key_bilateral_metrics": [
+     "Euro legacy non-commercial net -142,710 contracts (17 November), 4th percentile since 1999",
+     "Franc legacy non-commercial net -8,281 contracts, least short of the year (98th percentile)",
+     "Leveraged funds: euro -76,587 (about USD 10.5bn) vs franc -19,763 (about USD 3bn)",
+     "SNB sight deposits +CHF 0.6bn (week to 20 November) after -CHF 9.2bn: no franc-selling intervention"
+    ],
+    "what_is_priced": "Speculative positioning prices continued euro weakness much more heavily than franc weakness. With both December central-bank decisions largely priced, a hawkish surprise on the euro side would meet a crowded short.",
+    "citations": [
+     11,
+     18,
+     19
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "positioning",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "Over one to three months the euro-leg extreme is offset by structural flows that favour the franc. Switzerland's current-account surplus of about 9.2% of GDP creates steady net demand for francs. The SNB has slowed its foreign-currency purchases from CHF 3.9bn in the first quarter to CHF 1.4bn in the second and has dropped its heightened-intervention language, so less of that surplus is recycled out of francs. Real money is also likely to keep euro exposure light ahead of the French presidential election in April. Against that, the speculative euro short leaves room for a sizeable cover, and franc asset managers have already reduced their shorts sharply over the year. Because the speculative and structural signals point in opposite directions, the strategic factor is Neutral.",
+    "key_bilateral_metrics": [
+     "Swiss current account about 9.2% of GDP vs euro area 1.9%",
+     "SNB foreign-currency purchases CHF 1.4bn in Q2 2026 vs CHF 3.9bn in Q1",
+     "Euro asset-manager net long +147,234, smallest in five years",
+     "Franc asset-manager net short cut to -11,204 from a one-year low of -55,687"
+    ],
+    "what_is_priced": "Light euro allocations and a passive SNB are both visible in positioning. We see no strategic positioning edge until the French election clarifies real-money appetite for euro assets.",
+    "citations": [
+     18,
+     19,
+     24,
+     28
+    ]
+   },
+   "horizon_split": "Tactically the extreme euro short is a squeeze risk that favours the pair (Bullish). Strategically, Swiss surplus flows and a less interventionist SNB offset it (Neutral).",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Implied speculative positioning is short EUR/CHF. The euro leg is at a multi-decade extreme while the franc leg is near flat in aggregate, so the pair-level crowding comes almost entirely from euro shorts.",
+     "unwind_trigger": "ECB projections on 17 December that endorse further 2027 hikes; a hawkish candidate chosen at the 17-18 December European Council; a Middle East de-escalation that pulls euro gas prices sharply lower; or a dovish SNB assessment on 10 December that restores intervention language.",
+     "historical_analogue": "Legacy euro net shorts beyond -100,000 contracts have historically marked euro extremes. The threshold was crossed on 13 October and has held for six consecutive weekly reports, a setting in which covering has tended to follow the absence of fresh euro-negative news.",
+     "contrarian_case": "Euro shorts have been built on French risk, energy and the dollar, and both December policy decisions are largely priced. If the French budget is adopted by ordinance without a government collapse and gas stays contained, the crowded euro short needs new bad news. The franc leg offers no comparable crowding to cushion a euro squeeze."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Mildly short EUR/CHF. The euro speculative extreme is partly offset by structural franc demand from the Swiss current-account surplus and a less active SNB.",
+     "unwind_trigger": "A market-friendly outcome in the French first round on 18 April 2027, or an ECB that delivers more 2027 tightening than its new leadership is expected to favour.",
+     "historical_analogue": "Previous cycles of euro under-allocation tied to French or Italian politics have unwound slowly after the political event rather than before it.",
+     "contrarian_case": "If French risk is resolved, light euro allocations and a speculative short could combine with 250bp of carry to support the euro against the franc over months. That case depends on an event that falls at the edge of, or beyond, the strategic horizon."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.16,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "The external balances have diverged on energy. The euro-area goods balance swung to a EUR 10.3bn deficit in September, with an energy deficit of EUR 33bn, and the current account narrowed to about 1.9% of GDP. Switzerland's surplus is about 9.2% of GDP, and its October trade surplus widened to CHF 4.09bn. Bilateral goods trade is large but does not drive the cross. On IMF data for 2024 the euro area reports a USD 56.3bn goods surplus with Switzerland, while Swiss-reported figures show Switzerland running a small deficit with the euro area, a gap typical of gold and pharmaceutical transit. Gas is the tactical swing variable. EU storage was 66% full on 27 November against a five-year average near 86%, and the EU ban on remaining long-term Russian LNG starts on 1 January. A cold December would hit the euro's terms of trade far harder than Switzerland's. Gold's fall is a mild franc negative, but on balance the four-week external factor is Bearish for the pair.",
+    "key_bilateral_metrics": [
+     "Current account: Switzerland about 9.2% of GDP vs euro area about 1.9%",
+     "Euro-area September goods balance -EUR 10.3bn; energy deficit EUR 33bn",
+     "Bilateral goods 2024 (IMF): euro-area exports to Switzerland USD 195.8bn, imports USD 139.5bn, net +USD 56.3bn (euro-reported)",
+     "EU gas storage 66% (27 November) vs five-year average near 86%; TTF about EUR 85-87/MWh"
+    ],
+    "what_is_priced": "TTF near EUR 85-87/MWh prices a cold but supplied winter. A gas spike on record-low storage would hit the euro leg alone and is not priced in the cross.",
+    "citations": [
+     23,
+     24,
+     25,
+     26,
+     35
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": [
+     "trade_balance",
+     "valuation"
+    ],
+    "bilateral_analysis": "Over one to three months the structural external gap favours the franc. Switzerland earns a surplus of about 7 points of GDP more than the euro area. Its export base is 53% chemicals and pharmaceuticals, whose demand is price-inelastic, and it has a net international investment position of about 119% of GDP. The euro area must refill gas storage in 2027 without long-term Russian LNG, which keeps its energy bill and terms-of-trade loss elevated after the winter. Valuation is mixed and is not the deciding input. On purchasing-power parity the franc is very rich against the German proxy for the euro. In real effective terms, however, the franc is at a 33-month low (98.37) while the euro sits at the 64th percentile of its recent range (103.27), so the franc has more real room to appreciate. The main risk to the franc is US tariffs on Swiss goods, capped at 15% but still under negotiation. On balance the strategic factor is Bearish for the pair.",
+    "key_bilateral_metrics": [
+     "Current-account gap about 7.3 points of GDP in Switzerland's favour",
+     "BIS real effective exchange rate: franc 98.37 (33-month low) vs euro 103.27 (64th percentile), September 2026",
+     "PPP: franc about 66% rich against the German proxy for the euro (World Bank 2021), structural rather than a timing signal",
+     "US tariffs on Swiss goods capped at 15%; binding agreement still under negotiation"
+    ],
+    "what_is_priced": "Markets treat the Swiss surplus as a background constant that carry overrides. We expect it to matter more as euro energy costs persist through the storage refill, with the franc's low real exchange rate leaving room for nominal gains against the euro.",
+    "citations": [
+     23,
+     24,
+     25,
+     29
+    ]
+   },
+   "horizon_split": "Bearish at both horizons. Tactically the driver is winter gas risk on record-low storage. Strategically it is the structural current-account gap and the 2027 storage refill, with confidence equal at 53.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "The euro area is a large net importer of natural gas and oil. Higher TTF gas prices hurt the euro sharply and higher oil prices hurt it moderately. It has no meaningful commodity export offset.",
+    "quote_commodity_profile": "Switzerland imports energy, but energy is a small share of its import bill and its exports are high-value manufactures. Gold matters through its correlation with the franc as a haven rather than through trade: higher gold tends to support the franc.",
+    "net_effect_calculation": "Step 1, gas: TTF up is a strong euro negative, and the franc has negligible gas exposure, so EUR/CHF falls. Step 2, oil: oil up is a euro negative and a mild Swiss negative through imports, but the Swiss energy bill is far smaller relative to output, so EUR/CHF falls moderately. Step 3, gold: gold up supports the franc, so EUR/CHF falls mildly. All three commodity shocks net to a lower EUR/CHF when energy or gold rise, and to a higher EUR/CHF when they fall. The gas channel is the largest by a wide margin.",
+    "scenario_oil_up_10pct": "EUR/CHF falls modestly. The euro's terms of trade deteriorate more than Switzerland's, and an oil spike tied to Gulf escalation would also add haven demand for the franc.",
+    "scenario_oil_down_10pct": "EUR/CHF rises modestly. The euro area's energy deficit narrows and inflation eases, while Switzerland's gain is smaller; a de-escalation would also reduce haven demand.",
+    "dominant_commodity_driver": "European natural gas (TTF), given storage at a record low for the date and the end of long-term Russian LNG imports from 1 January 2027."
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.12,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "The SNB communicates first. Its 10 December quarterly assessment will publish a new conditional inflation forecast, a week before the ECB's 17 December decision, which carries new staff projections. Since September the SNB has dropped its earlier 'increased willingness' to intervene against franc strength. Chairman Schlegel said in early November that the SNB would not hesitate to modify policy if price stability were endangered, while stressing that energy is the main driver and that price pressures are not broadening. The ECB's account of its October meeting showed most policymakers backing a December hike, with further tightening described as less urgent. We expect an SNB hold with a slightly higher 2027 forecast and an ECB hike with cautious projections. That pairing of communications is close to what is priced, so the tactical factor has no direction.",
+    "key_bilateral_metrics": [
+     "SNB 10 December quarterly assessment, then ECB 17 December decision with projections",
+     "SNB removed its heightened-intervention wording on 24 September and still says it is ready to intervene",
+     "Schlegel, 5 November: won't hesitate to modify policy if price stability is endangered",
+     "ECB October account: most policymakers supported a December hike; further moves less urgent"
+    ],
+    "what_is_priced": "Hawkish SNB rhetoric is priced at about one-third odds of a December hike, and the ECB's December hike is priced almost fully. We expect both communications to roughly meet expectations.",
+    "citations": [
+     4,
+     7,
+     8,
+     10,
+     12
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Over one to three months the two central banks' reaction functions move in a direction that favours the franc. Three of the ECB's six Executive Board seats change within the horizon or soon after: Schnabel leaves on 3 January, Lagarde on 7 February and Lane's term ends on 31 May. The reported favourite for the presidency, Hernandez de Cos, is seen as slightly more dovish than Knot, which points to a shorter ECB cycle than priced. The SNB, meanwhile, has moved from capping franc strength toward watching for a reason to hike. It has cut its foreign-currency purchases and removed its heightened-intervention language, although it remains ready to act against a sharp appreciation. For EUR/CHF, that weakens the SNB's informal protection against euro weakness just as euro-side guidance is likely to soften. Credibility is high at both banks, so this is a change in direction, not a credibility shock. The stance is Bearish at modest confidence because the ECB appointment is not final.",
+    "key_bilateral_metrics": [
+     "ECB board changes: Schnabel 3 January, Lagarde 7 February, Lane 31 May 2027",
+     "Presidency candidates: Knot (hawkish) vs Hernandez de Cos (seen as slightly more dovish, reported favourite)",
+     "SNB foreign-currency purchases down to CHF 1.4bn in Q2 from CHF 3.9bn in Q1",
+     "Next scheduled SNB assessment: 18 March 2027"
+    ],
+    "what_is_priced": "ECB rate pricing assumes the current board's hawkish wing stays influential, and EUR/CHF pricing assumes the SNB still leans against franc strength. We expect both assumptions to weaken over the horizon.",
+    "citations": [
+     7,
+     9,
+     13,
+     14,
+     28
+    ]
+   },
+   "horizon_split": "Tactically the December communications should meet expectations (Neutral). Strategically the ECB's leadership change and the SNB's retreat from intervention both favour the franc (Bearish, 53).",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": "Adjusted from the 0.05 default by +0.01 tactically and +0.02 strategically because French fiscal and political risk transmits more directly into EUR/CHF than into most euro crosses: the franc is the natural European refuge from euro-area sovereign stress.",
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "Event risk in the window is concentrated on the euro side. France's 2027 finance bill was rejected in the National Assembly. After the constitutional deadline of 17 December, the government can adopt it by ordinance, which would be a first, use Article 49.3 and face a censure motion, or pass a special rollover law. A government collapse would push the French-German spread back toward its October high. The European Council on 17-18 December is expected to choose Lagarde's successor. Gulf tanker attacks and Qatari LNG force majeure keep an energy tail open. On the franc side, new US tariff proposals and the UBS capital bill carry an ambiguous currency sign. The euro side is heavier, and each of its likely surprises sends flows into the franc, so the tactical factor is Bearish.",
+    "key_bilateral_metrics": [
+     "French finance bill: constitutional deadline 17 December; ordinance, Article 49.3 or special law",
+     "European Council 17-18 December: ECB presidency decision",
+     "Probability of a French government collapse in December about 15% (our estimate)",
+     "Swiss risks: US tariff cap at 15% under negotiation; UBS capital bill before the National Council"
+    ],
+    "what_is_priced": "A French-German spread of about 147bp prices a budget adopted by decree with no collapse. A censure-driven collapse is not priced, and its effect would fall more on EUR/CHF than on most euro crosses.",
+    "citations": [
+     13,
+     15,
+     17,
+     29
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "The strategic horizon runs into the French presidential election, with the first round on 18 April and the second on 2 May 2027, the largest scheduled euro-area political event in years. Polling will become a growing driver of French spreads in the weeks before the vote. Even if the outcome falls just beyond a three-month window, the premium builds during it. A result pointing to a government hostile to EU fiscal rules is the main euro-negative tail. In that scenario the franc, not the dollar, is the European refuge. On the Swiss side, a binding US trade agreement would remove a franc-negative tail, and the Swiss-EU bilateral package is progressing through Parliament. The Ukraine and Gulf energy tails remain open and would hit the euro leg harder. The event distribution has a fatter euro-negative tail, so the factor is Bearish.",
+    "key_bilateral_metrics": [
+     "French presidential election: 18 April and 2 May 2027",
+     "French-German 10-year spread 147bp (26 November) vs 61bp six months earlier",
+     "Swiss-EU bilateral package signed 2 March 2026, in its parliamentary phase",
+     "Our six-month odds of a US tariff above the Swiss 15% cap: about 20%"
+    ],
+    "what_is_priced": "A French premium is in the spread but not an election result that challenges EU fiscal rules. We assign roughly 20% to a market-hostile outcome, which would hit EUR/CHF hard.",
+    "citations": [
+     16,
+     17,
+     29
+    ]
+   },
+   "horizon_split": "Bearish at both horizons with equal confidence. The December French budget and ECB succession drive the tactical view; the run-up to the April-May French election drives the strategic view.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.09,
+   "weight_adjustment_reason": "Strategic weight adjusted from the 0.07 default (+0.02) because the fiscal gap between France and Switzerland is the widest sovereign divergence among the euro's major crosses, and it feeds haven demand into this pair specifically.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": [
+     "rates",
+     "macro_data"
+    ],
+    "bilateral_analysis": "The sovereign gap is wide but has not moved in the near term. Switzerland is rated AAA, has gross government debt of about 37.6% of GDP and runs a debt brake, and its 10-year yield is far below every peer. Euro-area fiscal risk is concentrated in France. The deficit is near 5.3-5.4% of GDP, S&P has moved France's outlook to negative and Moody's holds Aa3 negative. Even so, the French-German 10-year spread has narrowed to about 147bp from 178bp in late October, and adoption of the budget by decree is the rating agencies' baseline. Over four weeks the fiscal variables will not change, and the budget mechanics are covered under event risk. The tactical factor is therefore Neutral.",
+    "key_bilateral_metrics": [
+     "Swiss government debt 37.6% of GDP, AAA stable; French deficit about 5.4% of GDP in 2026",
+     "French-German 10-year spread 147bp (26 November), from 178bp in late October",
+     "Ratings: France Aa3 negative (Moody's), A+ negative (S&P); Switzerland AAA"
+    ],
+    "what_is_priced": "The spread prices a French budget adopted by decree and no collapse. We agree for December, so the fiscal factor gives no tactical signal.",
+    "citations": [
+     17,
+     27,
+     30
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": [
+     "rates",
+     "macro_data"
+    ],
+    "bilateral_analysis": "Over one to three months France's political calendar rules out fiscal consolidation before the election. S&P projects a 2027 deficit near 5.3% of GDP without further measures, and the Assembly showed no majority for tax increases. Six months ago the French-German spread was 61bp, so France has already been repriced from core to semi-core, and a return toward the October peak is plausible as the vote approaches. The ECB's Transmission Protection Instrument (TPI) requires compliance with EU fiscal rules, which France does not meet, so the backstop is weaker for France than it was for Italy in 2022. Switzerland's debt brake keeps its structural balance near zero, and Commerzbank cites solid Swiss public finances as medium-term support for the franc. The fiscal gap is widening in relevance, not in level, which makes the factor Bearish for EUR/CHF.",
+    "key_bilateral_metrics": [
+     "S&P French 2027 deficit forecast 5.3% of GDP; Swiss relief programme of about CHF 5.2bn over 2027-29",
+     "French-German spread 147bp vs 61bp six months earlier",
+     "10-year yields: France about 4.7% vs Switzerland about 0.5% (monthly, 1 October)"
+    ],
+    "what_is_priced": "The spread prices France muddling through to the election. We expect it to widen into April as polling dominates, a move that would carry into EUR/CHF through haven demand.",
+    "citations": [
+     6,
+     15,
+     17,
+     27,
+     30
+    ]
+   },
+   "horizon_split": "Tactically nothing fiscal changes within four weeks (Neutral). Strategically the absence of French consolidation before the election and a conditional ECB backstop turn the factor Bearish.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "pair_price_action",
+    "bilateral_analysis": "This factor is scored only on the pair's volatility landscape, because no trend, moving-average or level evidence was used in this verdict. Price levels are set in the trade plan below. Estimated EUR/CHF implied volatility is 5.48% at 40 days, 5.55% at 96 days and 5.73% at 187 days, a mild upward-sloping curve. These figures are an estimate built from listed euro and franc options and a realised correlation, because no EUR/CHF option is listed. In August the method understated directly quoted EUR/CHF volatility by about 18%, so true implied volatility is probably nearer 6.5-6.8%. Even at that level, volatility is low for a pair with a history of abrupt SNB-driven gaps. The estimate cannot detect event premia around 10 and 17 December, so its flat shape is not evidence that the meetings are unpriced. No risk-reversal reading exists for this cross. Low volatility alone carries no direction, so the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "Estimated implied volatility 5.48% (40 days), 5.55% (96 days), 5.73% (187 days), observed 29 November",
+     "The estimation method understated directly quoted EUR/CHF volatility by about 18% in August 2026",
+     "No listed EUR/CHF option; no risk-reversal reading available"
+    ],
+    "what_is_priced": "Options on the legs imply a quiet cross. Given the method's downward bias and the SNB's history, we treat the estimate as a floor rather than a sign of complacency to trade against.",
+    "citations": []
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "pair_price_action",
+    "bilateral_analysis": "Over one to three months the volatility structure offers no direction. The estimated term structure rises gently toward six months, consistent with the French election and the SNB's March assessment falling in that window. Because the method understates volatility by an amount that varies by pair, the shape is more reliable than the level. Low estimated volatility against a structural tail, a disorderly French outcome or an abrupt SNB policy change, argues for owning optionality rather than selling it. That is a question of how to express a view, not evidence for a direction. The strategic factor is Neutral.",
+    "key_bilateral_metrics": [
+     "Estimated six-month implied volatility 5.73%, above the 40-day estimate",
+     "Realised correlation of 0.663 between the euro and franc legs used in the estimate",
+     "Tail events in window: SNB 18 March assessment; French election run-up"
+    ],
+    "what_is_priced": "A gently rising volatility curve prices modest event risk later in the horizon. We see no structural edge in the volatility surface itself.",
+    "citations": []
+   },
+   "horizon_split": "Neutral at both horizons with equal confidence. The volatility landscape informs how to express the view and how large positions should be, not which way the pair moves.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "Estimated implied volatility of about 5.5% at three months, probably 6.5-6.8% in practice given the method's downward bias, with a mild upward slope. Volatility is low relative to the pair's history of SNB-driven gaps and to the euro-specific political calendar.",
+    "directional_expression": "A bearish view in spot or forwards pays about 2.5-2.9% a year of negative carry, so it must outrun roughly 0.2% a month. Because no listed option exists on the cross, option expressions are over-the-counter only. Low volatility makes downside optionality relatively cheap against the French-election and SNB tails. That favours options or reduced-size forwards over full-size spot shorts, given the crowded euro short identified under positioning. Execution levels (supplementary, not part of the scored stance): the 11-touch resistance band at 0.92242-0.93087 contains the 200-day (0.92422) and 50-day (0.92623) averages and sits just below the 100-day (0.93129), which makes it the natural area to sell into. The only computed support band below spot is 0.90188-0.91067 (4 touches), above the 0.9000 round number. ATR(14) of 47 pips means a stop above 0.9320 is about 2.6 normal days away from spot. Realised volatility of 4.68% running below even the uncorrected implied estimate means options are rich against delivered moves, so any optional expression should keep premium outlay small relative to the forward's 22 pips a month of carry cost.",
+    "event_timing_consideration": "The SNB assesses on 10 December, before the ECB's 17 December decision with projections. The French budget deadline and the European Council fall in the same 17-18 December window, so the third week of December concentrates the euro-side risk. Year-end liquidity then thins. The SNB's 18 March assessment is the next scheduled franc-side test.",
+    "liquidity_note": "EUR/CHF is a liquid European cross but thinner than EUR/USD, and holiday liquidity in late December raises gap risk. The franc's history of abrupt policy-driven moves, most notably the 2015 removal of the floor, argues for sizing that survives a discontinuous move."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.08,
+   "weight_adjustment_reason": "Adjusted from the 0.11 / 0.12 defaults (-0.04 at both horizons) because EUR/CHF is a non-USD cross. Dollar conditions reach it only through the funding and vehicle-currency channel, and both legs were sold against the dollar in November.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Dollar liquidity is tightening at the margin. The Fed is priced to hike on 9 December, SOFR sits 7.5bp above the fed funds midpoint, and the overnight reverse repo facility has drained to about USD 0.2bn, so year-end funding pressure is more likely than usual. Both legs weaken against the dollar in that regime, and in the cross the effects largely cancel. There is a small asymmetry. European banks are large dollar borrowers, while Switzerland's net foreign assets and franc-funded carry mean the franc tends to gain in a genuine dollar squeeze. Central-bank dollar swap-line usage is only USD 171m, however, so there is no sign of funding stress, and the asymmetry stays a tail rather than a base case. The tactical factor is Neutral.",
+    "key_bilateral_metrics": [
+     "Fed hike on 9 December priced near 100%; SOFR 3.95% vs fed funds midpoint 3.875%",
+     "Overnight reverse repo (other counterparties) about USD 0.2bn; reserves about USD 2.96tn",
+     "Central-bank dollar swap lines USD 171m: no offshore dollar stress"
+    ],
+    "what_is_priced": "Year-end dollar firmness is priced against both legs. Only a disorderly funding squeeze would separate them, in the franc's favour, and we do not expect one.",
+    "citations": [
+     31,
+     32
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Over one to three months the dollar's position on its smile matters for this cross only at the extremes. With US exceptionalism and Fed hikes, both legs lose against the dollar and the cross is little changed. In a dollar funding squeeze, the franc outperforms the euro as carry trades unwind and Swiss investors repatriate. In a goldilocks dollar decline, the euro, as the higher yielder, tends to outperform the franc. These outcomes are roughly balanced, reserves are ample, and swap-line usage is negligible, so the factor has no strategic direction.",
+    "key_bilateral_metrics": [
+     "Fed priced for three hikes by July 2027",
+     "Reserve balances about USD 2.96tn; reverse repo buffer exhausted",
+     "No public 3-month cross-currency basis quote for either leg"
+    ],
+    "what_is_priced": "Dollar funding is priced as orderly but tight. We see balanced tails for this cross, with franc convexity to a squeeze offset by euro carry in a softer-dollar world.",
+    "citations": [
+     31,
+     32
+    ]
+   },
+   "horizon_split": "Neutral at both horizons. Dollar strength hits both legs similarly; only a funding squeeze, which we do not expect, would favour the franc.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment (tactical)",
+     "default_weight": 0.1,
+     "applied_weight": 0.13,
+     "reason": "Tactical only: the pair sets the leading European haven against a currency carrying a French and energy premium, so risk appetite transmits strongly."
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics (tactical)",
+     "default_weight": 0.05,
+     "applied_weight": 0.06,
+     "reason": "French budget and election risk transmits more directly into EUR/CHF than into most euro crosses."
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics (strategic)",
+     "default_weight": 0.05,
+     "applied_weight": 0.07,
+     "reason": "French budget and election risk transmits more directly into EUR/CHF than into most euro crosses; strategic weight raised to 0.07."
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk (strategic)",
+     "default_weight": 0.07,
+     "applied_weight": 0.09,
+     "reason": "Strategic only: the France-Switzerland fiscal gap is the widest sovereign divergence among the euro's major crosses."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding (tactical)",
+     "default_weight": 0.11,
+     "applied_weight": 0.07,
+     "reason": "Non-USD cross: dollar conditions act only through the funding channel and largely cancel between the legs."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding (strategic)",
+     "default_weight": 0.12,
+     "applied_weight": 0.08,
+     "reason": "Non-USD cross: dollar conditions act only through the funding channel and largely cancel between the legs."
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 52,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.24,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": -1,
+     "confidence": 52,
+     "conf_adj_score": -0.52,
+     "weight": 0.18,
+     "weighted_contribution": -0.0936
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.13,
+     "weighted_contribution": -0.0702
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 1,
+     "confidence": 53,
+     "conf_adj_score": 0.53,
+     "weight": 0.1,
+     "weighted_contribution": 0.053
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.06,
+     "weighted_contribution": -0.0318
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.06,
+     "weighted_contribution": -0.0324
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.04,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.175,
+   "score_interpretation": "A net score of -0.175 is a moderate Bearish reading for EUR/CHF: four factors are Bearish, one Bullish and five Neutral. The result comes from breadth, not depth. No factor carries more than 54% confidence, and the heaviest factor, Policy and Rates, is Neutral. Inflation and Growth (-0.0936) and Risk Appetite (-0.0702) do most of the work, External Balance and Event Risk add to it, and the crowded euro short under Flows and Positioning (+0.053) offsets about a quarter. The call would fall back toward Neutral if Risk Appetite turned Neutral and positioning confidence rose. Mapping to conviction: at -0.175 the score is past the -0.10 Bearish threshold and inside the -0.10 to -0.25 band consistent with a conviction-2 call.",
+   "rationale": "At tactical weights the call is decided by Inflation and Growth (0.18) and Risk Appetite (0.13), because the heaviest factor, Policy and Rates (0.24), is Neutral. The 250bp policy gap will most likely become 275bp after an SNB hold on 10 December and an ECB hike on 17 December, but both outcomes are largely priced and the small surprises on each side offset. The score of -0.175 is therefore a breadth result. The euro-area November inflation miss, with headline at 3.7% against 3.9% expected and core down to 2.4%, arrives just before the ECB's projections. A live risk-off regime with euro-specific credit stress favours the European haven. Record-low gas storage threatens the euro's terms of trade. And the euro side carries most of the December event risk: the French budget deadline on 17 December and the ECB succession at the 17-18 December European Council. Our euro and franc analyses reinforce each other in this cross. The euro analysis is Bearish on ECB repricing, French risk and energy. The franc analysis is Bearish on the franc mainly against the dollar and, strategically, leans franc-positive against the euro specifically. What the bilateral view adds is that French fiscal stress and energy shocks hit EUR/CHF more cleanly than EUR/USD, because the franc is the refuge from euro-area risk rather than a competing dollar story. Our edge against pricing is modest. The market has not tested 2027 ECB pricing against the soft November data, and it prices only a contained outcome to the French budget process. The path of least resistance is a gradual franc-positive drift through the December decision cluster, with the SNB date first and the ECB, French and Council dates in the same week. Conviction is held at 2 for three reasons. The euro speculative short is at the 4th percentile of its history, so a hawkish ECB surprise or a hawkish presidential appointment could trigger a sharp cover. Positive carry of 2.5-2.9% a year works against the short. And no single factor exceeds 54% confidence.",
+   "g10_relative_ranking": "Among euro shorts, EUR/CHF ranks behind EUR/USD and EUR/GBP tactically, where the euro analysis finds stronger rate and dollar-liquidity drivers, but ahead of EUR/JPY on lower carry cost. Among franc longs it ranks first tactically: the franc analysis is Bearish on the franc against the dollar, sterling and the yen, so the euro is the one major leg against which the franc's haven and fiscal advantages are not overwhelmed by rate gaps. Our euro analysis ranks the euro 8th of 11 tactically and our franc analysis ranks the franc 7th, so this cross pairs two mid-to-low-ranked currencies, and its edge is bilateral rather than broad.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/CHF 0.9120",
+     "timeframe": "4 weeks",
+     "conditions": [
+      "The SNB holds at 0% on 10 December, causing a brief euro-positive spike that fails inside the 0.92242-0.93087 band.",
+      "The ECB hikes to 2.75% on 17 December with projections that do not endorse further 2027 hikes.",
+      "The French budget is adopted by ordinance or Article 49.3 amid noisy censure votes, keeping the French-German spread at 145-170bp.",
+      "The VIX holds 20-28."
+     ],
+     "path": "EUR/CHF trades 0.9100-0.9265 and ends four weeks near 0.9120 (-78.5 pips, -0.85% from 0.91985), 56 pips below the one-month forward of 0.91762."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/CHF 0.9300",
+     "conditions": [
+      "The ECB projections endorse further 2027 hikes, or Knot is chosen at the European Council.",
+      "The VIX falls below 18 and TTF drops toward EUR 70/MWh, triggering a cover of the 142,710-contract euro short."
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/CHF 0.9020",
+     "conditions": [
+      "A French government falls on a censure motion, or the French-German spread exceeds 170bp.",
+      "The VIX rises above 30 with a further leg of the equity correction, or TTF rises above EUR 100/MWh on a cold spell.",
+      "The SNB surprises with a hike or a 2027 forecast above 1.2%."
+     ]
+    }
+   },
+   "path_expectation": "Expect a rally-and-fade rather than a straight decline. In the first week, Swiss CPI on 2 December and the residual bounce from the 25 November low can carry the pair into the lower half of the 11-touch band at 0.9224-0.9262, where the 200-day and 50-day averages sit. That area is the entry zone, not a signal that the thesis has failed. An SNB hold on 10 December is the most likely trigger for the high of the month, a spike of one to one-and-a-half ATRs (47-70 pips) that should stall below the 19 November high of 0.92752. The third week concentrates the euro-negative events: the ECB projections, the French budget deadline and the European Council on 17-18 December. We expect them to push the pair back toward 0.9120-0.9150. Thin year-end liquidity can then extend the move toward the top of the support band at 0.9107 in a gap rather than a grind. Realised volatility should rise from 4.7% toward 5.5-6% around the meetings, and the shape is a lower high followed by a lower close, not a collapse.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if EUR/CHF closes below 0.9070, beneath the 25 November intraday low, with the VIX above 25.",
+     "Increase to 3 if market pricing for the ECB deposit rate in June 2027 falls to 3.00% or below after the 17 December projections.",
+     "Increase to 3 if the French-German 10-year spread closes above 165bp after the 17 December deadline."
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if EUR/CHF records two daily closes above 0.9275 (above the 19 November high and the 50-day average).",
+     "Decrease to 1 if Knot is appointed ECB president.",
+     "Decrease to 1 if the VIX closes below 18 for three sessions.",
+     "Exit and review the stance if EUR/CHF closes above 0.9320, beyond the top of the 11-touch band and the 100-day average.",
+     "Exit and review the stance if the ECB projections show 2027 inflation at or above 3.0% with explicit endorsement of further hikes."
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+78.5 pips / +0.85% gross to 0.9120 (+56.5 pips net of ~22 pips one-month carry)",
+    "downside_case_loss": "-101.5 pips / -1.10% gross if the squeeze reaches 0.9300 (-123.5 pips net of carry); bearish tail to 0.9020 pays +178.5 gross / +156.5 net",
+    "risk_reward_ratio": "Base to adverse 0.77:1 gross and 0.46:1 net; bearish tail to adverse 1.26:1 net",
+    "expected_value": "0.5 x 78.5 + 0.25 x 178.5 - 0.25 x 101.5 = +58.5 pips gross, or about +36.5 pips net of carry",
+    "asymmetry_assessment": "Mildly favourable on expected value but unfavourable on the base case alone, because the squeeze is larger than the base-case gain. Entering at 0.9250 changes this: the base payoff becomes +130 pips against a 70-pip stop, which is why half the position is reserved for the rally. Trade plan: sell half at spot (0.91985) and half on a rally into 0.9240-0.9260 for an average near 0.9220; target 0.9120; stop on a daily close above 0.9320 (121.5 pips / 1.32% from spot, about 2.6 ATRs); sizing with a 0.5% capital-at-risk budget is about 38% of capital notional at the spot entry, half of a standard conviction-3 allocation, allowing for SNB gap risk."
+   }
+  },
+  "strategic": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 53,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.24,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.1,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.16,
+     "weighted_contribution": -0.0848
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.12,
+     "weighted_contribution": -0.0636
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.07,
+     "weighted_contribution": -0.0378
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.09,
+     "weighted_contribution": -0.0486
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.03,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.08,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.2348,
+   "score_interpretation": "A net score of -0.2348 is a moderate Bearish reading for EUR/CHF: four factors are Bearish, none Bullish and six Neutral. The four Bearish factors are External Balance (-0.0848), Guidance (-0.0636), Fiscal (-0.0486) and Event Risk (-0.0378), all at 53-54% confidence and all structural or political rather than rate-driven. The heaviest factor, Policy and Rates, is Neutral. The score therefore rests on breadth across slow-moving factors, and positive euro carry is the main force against it. Mapping to conviction: at -0.2348 the score sits in the upper part of the -0.10 to -0.25 band, consistent with conviction 2. One more Bearish factor at similar confidence would move it into conviction-3 territory.",
+   "rationale": "At strategic weights the heaviest factors are Policy and Rates (0.24), External Balance (0.16) and Guidance (0.12). The score of -0.2348 comes from the structural and political factors, because Policy and Rates is Neutral. Both the ECB and SNB 2027 hiking paths look over-priced by similar amounts, about 25bp for the SNB and 25-50bp for the ECB, so the 250-275bp differential is likely to hold roughly where it is priced. External Balance is Bearish: Switzerland's surplus exceeds the euro area's by about 7 points of GDP, the euro area must refill gas storage in 2027 without long-term Russian LNG, and the franc is at a 33-month low in real effective terms while the euro sits mid-range. Guidance is Bearish because three ECB Executive Board seats change around the horizon with a reportedly more dovish favourite, while the SNB has stepped back from capping franc strength. Fiscal and Event Risk are Bearish because France heads into its April-May 2027 presidential election with a deficit near 5.3% of GDP, no prospect of consolidation and a conditional ECB backstop, while Switzerland's debt brake and AAA rating make it the natural refuge. These factors reinforce one another through a single channel, euro-area political and energy stress, and the franc is its most direct beneficiary. Our franc analysis reaches the same conclusion from the other side, preferring short EUR/CHF as its strategic franc-positive expression, and Commerzbank's view points the same way. What is priced is a contained French outcome and an SNB that still leans against franc strength; we doubt both. The path of least resistance is a slow franc-positive drift punctuated by squeezes. Key dates are the SNB assessments on 10 December and 18 March, the ECB's 17 December projections, the 17-18 December European Council, Lagarde's departure on 7 February and the run-up to 18 April. Conviction is 2, not 3, because 250-295bp of carry works against the short, the speculative euro short is extreme, and a Knot presidency or a clean French outcome would remove two of the four Bearish factors.",
+   "g10_relative_ranking": "Strategically EUR/CHF is among the cleanest euro shorts. Our franc analysis ranks the franc 2nd of 11 and our euro analysis ranks the euro 7th, a wider gap than in EUR/USD, where the franc-like structural supports are absent and the dollar faces a possible Fed peak. Against EUR/GBP it offers less carry cost per unit of risk but a stronger structural tilt. Among franc longs, it ranks ahead of short USD/CHF, where 387.5bp of negative carry and a hiking Fed dominate, and behind CHF/NOK only in a pure oil-down scenario.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/CHF 0.9000",
+     "timeframe": "to end-May 2027 (about 6 months)",
+     "conditions": [
+      "The ECB hikes once more at most after December, under a new president whose first communications lean against further tightening.",
+      "The French-German spread trades 150-180bp into the 18 April first round.",
+      "The SNB holds or hikes once by June 2027 without reinstating its heightened-intervention language.",
+      "TTF averages EUR 70-90/MWh through the winter with storage ending the season low."
+     ],
+     "path": "EUR/CHF ends May 2027 near 0.9000 (-198.5 pips, -2.16% from 0.91985), close to the 52-week closing low of 0.90152 and 63 pips below the six-month forward of 0.90633. Expected path: 0.9120 at one month and 0.9060 at three months."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/CHF 0.9400",
+     "conditions": [
+      "Knot is appointed and the ECB delivers both priced 2027 hikes.",
+      "French polling points to a mainstream outcome and the spread compresses below 120bp.",
+      "The SNB stays at 0% and signals renewed readiness to sell francs."
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/CHF 0.8800",
+     "conditions": [
+      "The French first-round result points to a government hostile to EU fiscal rules and the spread widens beyond 200bp.",
+      "A cold winter lifts TTF above EUR 100/MWh with storage below 40% by March.",
+      "The SNB hikes in March while the new ECB president signals a peak."
+     ]
+    }
+   },
+   "path_expectation": "The strategic path has three phases. December-January is a range of 0.9070-0.9275 with a downward bias, as the December cluster and the Russian LNG ban test the euro and the speculative short limits the follow-through. February-March is the leadership phase: Lagarde leaves on 7 February, the new president's first communications set the 2027 reaction function, and the SNB's 18 March assessment decides whether franc-side tightening is real. We expect a test of the 0.90188-0.91067 support band in this window. April-May is driven by the French election premium, with a break toward 0.9000 most likely in the weeks before 18 April. The shape is a staircase lower with squeezes of 80-120 pips into each rally. Volatility should rise from about 5.7% (estimated six-month implied) toward 6.5-7.5% around the election, and the pair's history of discontinuous moves means a gap through 0.9000 is more plausible than a smooth trend.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if the French-German spread rises above 180bp before the election.",
+     "Increase to 3 if TTF holds above EUR 100/MWh for two weeks in December or January.",
+     "Increase to 3 if the SNB hikes on 18 March while the new ECB president signals that 2.75% or 3.00% is the peak.",
+     "Increase to 4 if EUR/CHF records a weekly close below 0.9000.",
+     "Increase to 4 if French polling in March points to a fiscal-rules-hostile government."
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if Knot is appointed ECB president and June 2027 ECB pricing rises above 3.40%.",
+     "Decrease to 1 if EUR/CHF records a weekly close above 0.9390, the top of the 8-touch band.",
+     "Decrease to 1 if the SNB reinstates heightened-intervention language, or domestic sight deposits rise more than CHF 10bn over four weeks."
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+198.5 pips / +2.16% gross to 0.9000 (+63.5 pips / +0.69% net of ~135 pips six-month carry)",
+    "downside_case_loss": "-201.5 pips gross if the euro recovers to 0.9400 (-336.5 pips / -3.66% net of carry); euro-stress tail to 0.8800 pays +398.5 gross / +263.5 net",
+    "risk_reward_ratio": "Base to adverse 0.99:1 gross and 0.19:1 net",
+    "expected_value": "+148.5 pips gross and only about +13.5 pips net of carry from spot; from a 0.9250 average entry, expected value rises to about +65 pips net (base +115, tail +315, adverse -285 net)",
+    "asymmetry_assessment": "Unfavourable from spot once carry is counted, and acceptable only when entered on rallies. Trade plan: build in thirds between spot and 0.9300 on rallies for an average near 0.9250; target 0.9000; stop on a weekly close above 0.9390; keep the position to no more than half of a standard allocation, with part held as limited-premium downside optionality to cap the carry bleed. Actionability note: the bearish direction is well founded, but the six-month forward already prices 135 pips of franc appreciation, so a full-size forward short is paid almost nothing for being right on the base case; Commerzbank also noted in October that the pair was nearing the area at which the SNB had threatened to step up intervention, suggesting SNB tolerance near 0.90-0.91 may be lower than Factor 6's strategic reading implies. The scored direction stands, but it should be held small, entered on rallies and partly expressed through optionality."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "No single numeric bank consensus for EUR/CHF could be sourced. Commerzbank (30 November 2026) expects downward pressure on EUR/CHF back toward its 2026 low, citing European sovereign-debt concern, solid Swiss public finances and the ECB ending its hiking cycle by March 2027, with the SNB unchanged. Bank of America forecasts 0.93 by December 2026 and 0.95 by December 2027. JPMorgan's London desk reported its projection cut to 0.93 from 0.95 (no stated horizon). UBS set a December 2026 forecast of 0.95 a year ago. Commerzbank's Pfister also argued that at the mid-September level of around 0.945, SNB rate hikes would certainly be more likely.",
+   "bank_consensus_forecast_source": "Commerzbank research (analyst Michael Pfister, as reported by FinScans and FXStreet, 30 November 2026); Bank of America; JPMorgan (London desk); UBS (Investing.com report)",
+   "our_tactical_view": "Bearish EUR/CHF at conviction 2 (score -0.175): a franc-positive drift through the 10-18 December decision cluster, driven by euro data misses, risk-off and French event risk, capped by a crowded euro short.",
+   "our_strategic_view": "Bearish EUR/CHF at conviction 2 (score -0.2348): structural external, fiscal and political factors and a softening ECB leadership favour the franc, offset by positive euro carry.",
+   "divergence_direction": "In line with the only sourced bank view on direction (Commerzbank: franc stronger against the euro); below the larger-bank forecasts of 0.93-0.95 (Bank of America, JPMorgan, UBS), which assume euro growth and carry reassert themselves.",
+   "divergence_magnitude": "Not quantified against a single consensus: this verdict sets direction, and levels are set in the trade plan. Against Bank of America, its 0.93 for December 2026 is 180 pips above our one-month target of 0.9120 and its end-2027 0.95 is 500 pips above our six-month 0.9000. A non-bank aggregate of published forecasts (0.9229 by mid-2027) is 229 pips above our six-month view. We agree with Commerzbank on direction but differ on the main driver, and on the SNB, where we see one hike by mid-2027 as plausible while Commerzbank expects none.",
+   "why_we_differ": "Commerzbank's case rests mainly on rates: the ECB ending its cycle by March 2027 while the SNB stays put. We score Policy and Rates Neutral, because both central banks' 2027 paths look over-priced by similar amounts. Our bearish view rests instead on the euro-area energy terms of trade, the French fiscal and electoral premium, and the SNB's retreat from intervention. Those factors still work if the ECB delivers one more hike, and they are what make this a bilateral view rather than a rates view. We differ from the larger banks at 0.93-0.95 because they assume euro growth and carry reassert themselves, whereas we attribute the move to energy and French politics and weigh the franc's real-rate room to appreciate more heavily.",
+   "payoff_if_right": "A franc-positive drift as French election risk builds and winter gas risk persists. The short is paid if the move outruns about 2.5-2.9% a year of negative carry, and the payoff is concentrated around the 17-18 December cluster and the April run-up.",
+   "risk_if_wrong": "If the ECB endorses further 2027 hikes, a hawkish president is appointed or French risk fades, a crowded euro short would cover against a short EUR/CHF position, and carry of 2.5-2.9% a year would add to the loss."
+  },
+  "cross_horizon_consistency": {
+   "aligned": true,
+   "tactical_stance": "Bearish (score -0.175, conviction 2)",
+   "strategic_stance": "Bearish (score -0.2348, conviction 2)",
+   "explanation": "Both horizons are Bearish, but for different reasons. Tactically the drivers are cyclical and event-based: a euro inflation miss before the ECB projections, a risk-off regime and the 17 December French deadline, partly offset by a crowded euro short. Strategically the drivers are structural: the current-account gap, the 2027 gas refill, the fiscal divergence, the French election run-up and a softer ECB leadership. Positioning, the one Bullish tactical factor, fades to Neutral over the longer horizon, which is why the strategic score is slightly larger.",
+   "inflection_point": null,
+   "trading_implication": "The views can be held together. The crowded euro short argues for building exposure gradually through the December cluster rather than all at once, and the negative carry argues for keeping the position modest or partly optional until the French election premium starts to build. In practice the tactical position is sold into 0.9224-0.9260 ahead of 10 December and partly taken off near 0.9120 after 18 December. The strategic position is rebuilt on any January squeeze into the same 11-touch band, so the two horizons share one entry zone and one invalidation level (0.9320 daily, 0.9390 weekly)."
+  },
+  "forward_vs_spot": {
+   "current_spot": 0.91985,
+   "forward_1m": "0.91762 (-22.3 pips, -0.24% implied move, franc stronger); our expected 0.9120 is 56 pips below the forward",
+   "forward_3m": "0.91309 (-67.6 pips, -0.73% implied move)",
+   "forward_6m": "0.90633 (-135.2 pips, -1.47% implied move)",
+   "expected_rate_3m": "0.9060",
+   "expected_rate_6m": "0.9000",
+   "edge_3m": "-71 pips (our expected rate below the forward); about 81 pips on policy-rate-only forward points. Largest in pips at three months, where the 17-18 December cluster and the February-March leadership change fall.",
+   "edge_6m": "-63 pips (our expected rate below the forward); about 84 pips on policy-rate-only forward points. Smallest relative to risk, because the forward has already absorbed 135 pips of the 198.5-pip base-case move."
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2026-12-02",
+   "event": "Swiss CPI (November)",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "October's 1.5% headline, with core at only 0.5%, lifted SNB hike pricing for 10 December. A softer print on lower fuel prices would trim franc-side hike pricing and favour the pair. A print at or above 1.5% with rising core would make the SNB assessment live and favour the franc.",
+   "priced_in": "Partially",
+   "citations": [
+    20,
+    22
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "event": "Swiss National Bank quarterly monetary policy assessment",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "About one-third odds of a 25bp hike are priced. We expect a hold with a modestly higher 2027 conditional forecast, a small hawkish disappointment that favours EUR/CHF. A hike, or a forecast showing inflation above 1% in 2028, would instead strengthen the franc against the euro sharply.",
+   "priced_in": "Partially",
+   "citations": [
+    5,
+    8,
+    9,
+    20
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "ECB Governing Council decision with staff projections",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "A hike to 2.75% is about 98% priced. After November's inflation miss and core at 2.4%, we expect projections that do not endorse further 2027 hikes, removing part of the priced euro path a week after an SNB hold. This is the projection round that sets the tone for the euro leg into 2027.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    3,
+    4,
+    12
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "French 2027 finance bill constitutional deadline",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "After this date the government can adopt the budget by ordinance, use Article 49.3 and face a censure motion, or pass a special law. A government collapse would widen French spreads toward their October peak, and that stress flows into the franc against the euro more directly than into most crosses.",
+   "priced_in": "Partially",
+   "citations": [
+    15,
+    17
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "European Council (17-18 December): ECB presidency and Executive Board appointments",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Hernandez de Cos, seen as slightly more dovish than Knot, is reported as the favourite. His appointment would support a shorter ECB cycle than priced and weigh on the euro against the franc. A Knot appointment would reverse that and could trigger a cover of the crowded euro short.",
+   "priced_in": "Partially",
+   "citations": [
+    13,
+    14
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "event": "Euro-area HICP final release (November)",
+   "expected_impact": "Neutral",
+   "which_leg_affected": "Base",
+   "rationale": "This confirms or revises the 3.7% headline and 2.4% core flash. A revision to core would change the read of the same-day ECB projections. A confirmation adds nothing to the cross beyond what the flash already delivered.",
+   "priced_in": "Fully",
+   "citations": [
+    1
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "event": "SNB foreign-exchange intervention data for the third quarter of 2026 (listed in the report as week 5 of December)",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Second-quarter purchases were CHF 1.4bn after CHF 3.9bn in the first quarter. A figure near zero would confirm the passive SNB that Factor 6 strategically depends on and would leave EUR/CHF downside unprotected. Large purchases would revive an informal floor near 0.90-0.91 and weaken the strategic short.",
+   "priced_in": "Not priced",
+   "citations": [
+    28,
+    38
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "event": "EU ban on remaining long-term Russian LNG imports takes effect",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "The ban removes a winter supply source while storage is at a record low for the date. It raises the risk of a gas spike that would hit the euro's terms of trade with no comparable effect on Switzerland, pushing EUR/CHF lower.",
+   "priced_in": "Partially",
+   "citations": [
+    25,
+    26
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "event": "Isabel Schnabel leaves the ECB Executive Board",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "The board's most prominent hawk departs and a French successor is reported. That tilts the board toward a shorter tightening cycle, which is not reflected in euro rate pricing, while the SNB's path is unaffected.",
+   "priced_in": "Not priced",
+   "citations": [
+    13,
+    14
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "event": "Euro-area HICP flash (December)",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "Energy base effects should pull headline inflation lower. Core will show whether euro underlying inflation is easing toward 2.4% or rebounding, which decides how much 2027 ECB tightening survives relative to the SNB path.",
+   "priced_in": "Not priced",
+   "citations": [
+    1
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "event": "Lagarde leaves; new ECB president takes office",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "The new president's first communications set the 2027 reaction function. A dovish successor would challenge the priced euro hikes while the SNB weighs its first hike, narrowing the expected policy gap against the euro.",
+   "priced_in": "Partially",
+   "citations": [
+    13
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "Swiss National Bank quarterly monetary policy assessment",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "About 28bp of SNB tightening is priced by this meeting. A hike would strengthen the franc against the euro, especially with a softer ECB leadership in place. A hold would remove most of the priced move and help the euro leg recover some ground.",
+   "priced_in": "Partially",
+   "citations": [
+    5,
+    6,
+    20,
+    21
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "event": "French presidential election, first round",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "This is the largest scheduled euro-area political event near the horizon, and its premium builds in the preceding weeks. A result pointing to a government hostile to EU fiscal rules would widen French spreads sharply, and the franc is the main European beneficiary.",
+   "priced_in": "Partially",
+   "citations": [
+    16,
+    17
+   ]
+  },
+  {
+   "date": "2027-05-02",
+   "event": "French presidential election, second round",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "A mainstream winner would release the French premium and is the main route to the strategic euro-recovery scenario near 0.9400. A disruptive winner would extend the euro-stress scenario below 0.8800. Haven flows into the franc come disproportionately from European stress because the bulk of safe-haven flows originate from European investors, so this cross is more exposed to the result than EUR/USD.",
+   "priced_in": "Partially",
+   "citations": [
+    16,
+    42
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "ECB 17 December projections show 2027 inflation at or above 3.0% and the press conference endorses further hikes, lifting June 2027 deposit-rate pricing above 3.40%.",
+   "new_stance": "Neutral (tactical)",
+   "mechanism": "An endorsed euro path breaks the euro-inflation-miss channel in Factor 2 and gives the 142,710-contract euro short a reason to cover into a cross where the franc leg offers no offsetting crowding.",
+   "monitor_indicator": "ECB staff projections and market-implied June 2027 deposit rate",
+   "monitor_frequency": "Per meeting, then daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "Klaas Knot rather than Pablo Hernandez de Cos is appointed ECB president at or after the 17-18 December European Council.",
+   "new_stance": "Weakens toward Neutral (strategic)",
+   "mechanism": "The Guidance factor's Bearish reading rests on a softer euro reaction function arriving just as the SNB steps back from protecting EUR/CHF, and a hawkish president removes the euro half of that asymmetry.",
+   "monitor_indicator": "European Council conclusions",
+   "monitor_frequency": "Event",
+   "probability_pct": 30
+  },
+  {
+   "condition": "The SNB on 10 December restores heightened-intervention language, or domestic sight deposits rise by more than CHF 10bn over four weeks.",
+   "new_stance": "Neutral (strategic)",
+   "mechanism": "Renewed franc selling would recreate an informal floor in EUR/CHF near 0.90-0.91, which matters far more for this cross than for USD/CHF, because the SNB targets the euro leg.",
+   "monitor_indicator": "SNB assessment statement and weekly domestic sight deposits (currently CHF 425.3bn)",
+   "monitor_frequency": "Weekly",
+   "probability_pct": 15
+  },
+  {
+   "condition": "EUR/CHF records two daily closes above 0.9320, above the 11-touch band at 0.92242-0.93087 and the 100-day average of 0.93129.",
+   "new_stance": "Close tactical position; review stance toward Neutral",
+   "mechanism": "A sustained break of the pair's most-touched band would mean the crowded euro short is covering (the Factor 4 risk realised) and that the risk-off premium in Factor 3 has unwound.",
+   "monitor_indicator": "EUR/CHF daily close",
+   "monitor_frequency": "Daily",
+   "probability_pct": 20
+  },
+  {
+   "condition": "The VIX closes below 18 for a week while the French-German 10-year spread falls below 120bp.",
+   "new_stance": "Neutral (tactical)",
+   "mechanism": "Both haven channels unique to this pair, global risk aversion and euro-area sovereign stress, would be switched off together, leaving 250-295bp of carry as the dominant force in favour of the euro.",
+   "monitor_indicator": "VIX close and French-German 10-year spread",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "TTF front-month gas falls below EUR 70/MWh for ten sessions on a Middle East de-escalation or a mild winter.",
+   "new_stance": "Weakens toward Neutral (both horizons)",
+   "mechanism": "The gas channel is by far the largest term in the pair's net commodity exposure, and its reversal would remove the euro-only terms-of-trade loss behind Factor 5.",
+   "monitor_indicator": "TTF settlement and EU storage fill",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "EUR/CHF against its 11-touch resistance band",
+   "current_level": "0.91985 (1 December close); band 0.92242-0.93087; 50-day 0.92623, 200-day 0.92422, 100-day 0.93129",
+   "confirms_if": "Rallies fail below 0.9275 and the pair closes below 0.9070",
+   "invalidates_if": "Two daily closes above 0.9320",
+   "bilateral_importance": "The band combines the pair's most-touched swing level with all three daily averages, so it is where euro-short covering and carry-driven buying would show first. EUR/USD and USD/CHF have no equivalent confluence.",
+   "source": "https://tradingeconomics.com/switzerland/currency",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Relative 2027 tightening pricing (SNB March vs ECB June)",
+   "current_level": "SNB about 28bp priced by March 2027 (26 November); ECB deposit rate about 3.25% priced for June 2027",
+   "confirms_if": "SNB March pricing at or above 35bp while ECB June 2027 pricing falls to 3.00% or below",
+   "invalidates_if": "SNB March pricing below 10bp while ECB June 2027 pricing rises above 3.40%",
+   "bilateral_importance": "Policy and Rates is scored Neutral because both paths look equally over-priced. Any asymmetric repricing is the one route by which the heaviest factor could turn, in either direction.",
+   "source": "https://tradingeconomics.com/switzerland/implied-rates",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "French-German 10-year spread",
+   "current_level": "147bp (26 November); 178bp peak in late October",
+   "confirms_if": "Above 165bp after the 17 December deadline, or above 180bp before April",
+   "invalidates_if": "Below 120bp for 10 sessions",
+   "bilateral_importance": "French sovereign stress drives three of the four strategic Bearish factors (Event Risk, Fiscal, Guidance via ECB backstop conditionality), and the franc, not the dollar, is the European refuge for it.",
+   "source": "https://tradingeconomics.com/france/government-bond-yield/news/601557",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "TTF gas and EU storage fill",
+   "current_level": "TTF about EUR 85-87/MWh; storage 66% (27 November) vs five-year average near 86%",
+   "confirms_if": "TTF above EUR 100/MWh or storage below 55% by 1 January",
+   "invalidates_if": "TTF below EUR 70/MWh for two weeks",
+   "bilateral_importance": "Gas hits the euro's terms of trade with almost no Swiss exposure, making it the cleanest single commodity driver of this cross.",
+   "source": "https://tradingeconomics.com/commodity/eu-natural-gas/news/601857",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "SNB domestic sight deposits",
+   "current_level": "CHF 425.3bn (week to 13 November); total sight deposits +CHF 0.6bn in the week to 20 November",
+   "confirms_if": "Weekly changes within ±CHF 5bn, showing no franc-selling intervention",
+   "invalidates_if": "A rise of more than CHF 10bn over four weeks",
+   "bilateral_importance": "The SNB intervenes against franc strength mainly through the euro leg, so any return of intervention would show up in EUR/CHF before USD/CHF.",
+   "source": "https://snbchf.com/snb/interventions-sight-deposits-speculative-positions-CHF/",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "CFTC legacy non-commercial euro net position",
+   "current_level": "-142,710 contracts (17 November)",
+   "confirms_if": "Short held beyond -120,000 with EUR/CHF below 0.9200",
+   "invalidates_if": "Short cut below -100,000 with EUR/CHF above 0.9275",
+   "bilateral_importance": "The pair-level crowding sits almost entirely in the euro leg. A euro cover is the main tactical threat to the short, while the franc leg is near flat in aggregate.",
+   "source": "https://research.titanfx.com/cftc/cot-eur",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "VIX",
+   "current_level": "23.81 (27 November); 26.8 on 26 November",
+   "confirms_if": "Holds above 25 into the December cluster",
+   "invalidates_if": "Below 18 for a week with EUR/CHF above 0.9260",
+   "bilateral_importance": "Risk Appetite carries a raised 0.13 tactical weight because this pair sets the leading European haven against a currency carrying a regional premium. Recent moves have tracked equity stress more closely than euro data.",
+   "source": "https://fred.stlouisfed.org/series/VIXCLS",
+   "frequency": "Daily"
+  }
+ ],
+ "assumptions": [
+  "Price data: the analysis uses daily closing prices for EUR/CHF over 130 weekday sessions from 2026-06-03 to 2026-12-01. Spot is 0.91985 at the 1 December 2026 close, which is the same date as the valuation date, so there is no gap between the price data and the analysis date. Every level, pip distance, percentage move and forward outright is measured against that close. Weekend rows were excluded, so every window counts trading days only.",
+  "Averages and zones: the moving averages, the 200-week average and its slope, and the support and resistance bands are computed over the full available history: 4,942 weekday sessions from 2007-12-24 to 2026-12-01, equivalent to 1,015 weekly and 503 monthly bars. Averages are simple averages of trading-day closes. The 200-week slope (-0.000327 a week) is measured on weekly closes. Realised volatility is annualised on 252 trading days. ATR(14) is 47 pips.",
+  "Data-quality notes: only seven resistance bands and one support band met the two-touch threshold. The support list is therefore supplemented with the 25 November swing low (0.90726), the 0.9000 round number and the 52-week intraday low (0.89814), each identified as a non-computed level. Band distances are measured from spot to the touch-weighted centre of each band, and edge distances are given separately where they matter for execution.",
+  "Factor scoring: no measure of the pair's own recent trading (returns, averages, ranges or levels) was used to set any factor stance. Price data sets entries, targets, stops, sizing, scenarios and invalidator levels only. Factor 9 is scored on the volatility landscape alone.",
+  "Rates: policy rates are the ECB deposit rate of 2.50% and the SNB policy rate of 0.00%, both as of 24 November 2026. The 10-year yields (Germany 3.42%, Switzerland 0.51%) are monthly readings as of 1 October 2026 and are not live levels.",
+  "Implied volatility: three-month implied volatility of 5.547% (96-day tenor, observed 29 November) is an estimate derived from listed euro and franc options using a realised correlation of 0.663, because no EUR/CHF option is listed. The method understated directly quoted EUR/CHF volatility by about 18% in August, so it is treated as a floor, and true implied volatility is probably 6.5-6.8%. No risk-reversal or implied-volatility percentile exists for the cross, so iv_percentile is null.",
+  "Forwards and carry: the roughly 295bp annualised futures calendar-spread premium (observed 29 November) equals the interest differential plus any cross-currency basis, and the two cannot be separated. It is not reported as the policy differential. Forward outrights apply that rate to spot over 30, 91 and 182 days on a 365-day basis. The structured annualised_carry_bps field uses the 250bp policy-rate figure (positive for a long-euro position), with the futures roll recorded in the carry assessment text.",
+  "Rate-path pricing: pricing comes from a 26 November overnight index swap snapshot reported in market commentary and from late-November press reports. Sources differ on how much post-December ECB tightening is priced, so a range is used. The verified schedule of policy decisions through 31 March 2027 lists the SNB on 10 December and 18 March and the ECB on 17 December (with projections). It lists no further ECB decision in that window, so no first-quarter ECB move is dated.",
+  "Positioning: speculative positioning is CFTC data for the week to 17 November 2026. The report for the week to 24 November had not been published by 1 December. The implied EUR/CHF position is inferred from the two legs against the dollar.",
+  "Bilateral trade: bilateral goods trade is IMF data for 2024 as reported by each side. Euro-reported figures show exports of USD 195.8bn and imports of USD 139.5bn, a USD 56.3bn surplus. Swiss-reported figures show exports to the euro area of USD 167.0bn against imports of USD 179.7bn, a small Swiss deficit. The two sides disagree in sign, a mirror asymmetry typical of gold and pharmaceutical transit, so the bilateral balance is not used as a directional driver.",
+  "Valuation: PPP uses World Bank 2021 conversion factors with Germany as the euro proxy. Real effective rates are BIS September 2026 readings, with percentiles measured on 33 monthly observations.",
+  "Scenarios and timing: scenario probabilities, targets and the 0.5% risk budget used for sizing are judgements, not market-implied. Factor stances reflect the euro-area November flash inflation release of 1 December. Swiss November CPI (due 2 December) had not been published. The SNB Q3 intervention-data catalyst was listed in the report only as week 5 of December, so it is dated 2026-12-28 (start of that week) for formatting.",
+  "Weights: weight adjustments are as tabled: Risk Appetite +0.03 tactical; Event Risk +0.01 tactical and +0.02 strategic; Fiscal +0.02 strategic; USD Liquidity -0.04 at both horizons. Both horizons sum to 1.00. The 52-week range fields use the closing range (0.90152-0.94701, 40th percentile); the intraday range is 0.89814-0.94884 (43rd percentile)."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "Euro area annual inflation down to 3.7% (flash estimate, November 2026)",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 2,
+   "title": "Euro Inflation Falls to 3.7%, but ECB Still Faces a Rate Test",
+   "publisher": "Factrail",
+   "url": "https://factrail.ai/news/euro-inflation-november-2026-ecb-december-rate-test",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 3,
+   "title": "Euro Area Inflation Slows to 3.7% in November in Eurostat Flash Estimate",
+   "publisher": "Edge Consultancy",
+   "url": "https://edgeconsultancykw.com/euro-area-flash-inflation-november-2026/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 4,
+   "title": "Eurozone Inflation Slows to 3.7% in November as Energy Eases",
+   "publisher": "Trading and Investment News",
+   "url": "https://www.tradingandinvestmentnews.co.uk/eurozone-inflation-3-7-november/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 5,
+   "title": "EUR/CHF Breakdown as Safe-Haven Demand Outweighs ECB-SNB Rate Repricing",
+   "publisher": "ActionForex",
+   "url": "https://www.actionforex.com/action-insight/market-overview/662227-eur-chf-breakdown-as-safe-haven-demand-outweighs-ecb-snb-rate-repricing/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 6,
+   "title": "EUR/CHF Faces Downward Pressure as Commerzbank Eyes March Record Lows",
+   "publisher": "FinScans",
+   "url": "https://finscans.com/news/2026/11/30/eurchf-faces-downward-pressure-as-commerzbank-eyes-march",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 7,
+   "title": "SNB Eases Threat of Franc Intervention as Rate Held at Zero",
+   "publisher": "SWI swissinfo.ch (Bloomberg)",
+   "url": "https://www.swissinfo.ch/eng/snb-eases-threat-of-franc-intervention-as-rate-held-at-zero/92111719",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 8,
+   "title": "SNB's Schlegel Says Franc Ensures Rate Impact on Growth",
+   "publisher": "SWI swissinfo.ch (Bloomberg)",
+   "url": "https://www.swissinfo.ch/eng/snbs-schlegel-says-franc-ensures-rate-impact-on-growth/92342854",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 9,
+   "title": "Swiss Franc currency news (late November 2026)",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/switzerland/currency",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 10,
+   "title": "SNB's Schlegel says will not hesitate to modify policy if price stability is endangered",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/snbs-schlegel-says-will-not-hesitate-to-modify-policy-if-price-stability-is-endangered-202611042340",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 11,
+   "title": "SNB Sight Deposits weekly intervention watch (update 25 November 2026)",
+   "publisher": "snbchf.com",
+   "url": "https://snbchf.com/snb/interventions-sight-deposits-speculative-positions-CHF/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 12,
+   "title": "Markets still pricing in two more ECB rate hikes",
+   "publisher": "The Irish Times",
+   "url": "https://www.irishtimes.com/business/2026/11/15/markets-still-pricing-in-two-more-ecb-rate-hikes/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 13,
+   "title": "Eurozone ministers weigh two-horse race to succeed Lagarde at the ECB",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/11/eurozone-ministers-weigh-two-horse-race-to-succeed-lagarde-at-the-ecb/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 14,
+   "title": "Paris and Berlin near ECB carve-up that would hand Hernandez de Cos the top job",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/11/paris-and-berlin-near-ecb-carve-up-that-would-hand-hernandez-de-cos-the-top-job/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 15,
+   "title": "Budget 2027 rejete: quelles sont les prochaines etapes au Parlement?",
+   "publisher": "LCP Assemblee nationale",
+   "url": "https://lcp.fr/actualites/budget-2027-rejete-quelles-sont-les-prochaines-etapes-au-parlement-444753",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 16,
+   "title": "France heads for post-Macron era on April 18 and May 2",
+   "publisher": "Brussels Signal",
+   "url": "https://brusselssignal.eu/2026/07/france-heads-for-post-macron-era-on-april-18-and-may-2/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 17,
+   "title": "French bond risk falls the most since 2020",
+   "publisher": "The Star (Bloomberg)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/10/28/frenchbond-risk-falls-the-most-since-2020",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 18,
+   "title": "CFTC Commitments of Traders: euro non-commercial positions",
+   "publisher": "Titan FX Research",
+   "url": "https://research.titanfx.com/cftc/cot-eur",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 19,
+   "title": "CFTC Commitments of Traders: Swiss franc non-commercial positions",
+   "publisher": "Titan FX Research",
+   "url": "https://research.titanfx.com/cftc/cot-chf",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 20,
+   "title": "Switzerland implied interest rates",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/switzerland/implied-rates",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 21,
+   "title": "Swiss companies are planning only modest pay rises for 2027",
+   "publisher": "SWI swissinfo.ch",
+   "url": "https://www.swissinfo.ch/eng/various/swiss-companies-are-planning-only-modest-pay-rises-for-2027/92319179",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 22,
+   "title": "Swiss Inflation Climbs More Than Expected",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/switzerland/inflation-cpi/news/597575",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 23,
+   "title": "Euro Area Current Account",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/euro-area/current-account",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 24,
+   "title": "Switzerland Current Account Surplus Hits 1-Year High",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/switzerland/current-account/news/585546",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 25,
+   "title": "Is Europe's gas storage really 75% full? It is lower, and a record low for the date",
+   "publisher": "OilPriceAPI",
+   "url": "https://www.oilpriceapi.com/blog/europe-gas-storage-record-low-fact-check-november-2026",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 26,
+   "title": "European Natural Gas Prices Rebound on Tuesday",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas/news/601857",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 27,
+   "title": "Morningstar DBRS confirms Swiss Confederation at AAA, stable trend",
+   "publisher": "Morningstar DBRS",
+   "url": "https://dbrs.morningstar.com/research/459094",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 28,
+   "title": "SNB continued franc sales in second quarter, stemming flows",
+   "publisher": "SWI swissinfo.ch",
+   "url": "https://www.swissinfo.ch/eng/snb-continued-franc-sales-in-second-quarter%2c-stemming-flows/92142317",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 29,
+   "title": "Swiss-US trade relations",
+   "publisher": "State Secretariat for Economic Affairs (SECO)",
+   "url": "https://www.seco.admin.ch/en/swiss-us-trade-relations",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 30,
+   "title": "French OAT Yields Climb Amid ECB Rate Hike Bets",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/france/government-bond-yield/news/601557",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 31,
+   "title": "Factors Affecting Reserve Balances (H.4.1), 12 November 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/releases/h41/20261112/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 32,
+   "title": "United States implied rates: markets price December Fed hike",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/implied-rates/news/602003",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 33,
+   "title": "ECB wage tracker press release, 4 November 2026",
+   "publisher": "European Central Bank",
+   "url": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261104~caf181d7ac.en.html",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 34,
+   "title": "Switzerland's economy unexpectedly grows thanks to industry",
+   "publisher": "SWI swissinfo.ch",
+   "url": "https://www.swissinfo.ch/eng/switzerlands-economy-unexpectedly-grows-thanks-to-industry/92386812",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 35,
+   "title": "Direction of Trade Statistics: euro area and Switzerland bilateral goods trade, 2024",
+   "publisher": "International Monetary Fund",
+   "url": "https://data.imf.org/",
+   "date_accessed": "2026-12-01"
+  },
+  {
+   "id": 36,
+   "title": "Swiss Franc: Further gains against Euro seen possible - Commerzbank",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/swiss-franc-further-gains-against-euro-seen-possible-commerzbank-202611301132",
+   "date_accessed": "2026-12-02"
+  },
+  {
+   "id": 37,
+   "title": "Euro To Swiss Franc Forecast: French Risks Weigh As Euro Growth Concerns Rise",
+   "publisher": "Exchange Rates UK",
+   "url": "https://www.exchangerates.org.uk/news/47526/2026-10-20-euro-to-swiss-franc-forecast-french-risks-weigh-as-euro-growth-concerns-rise.html",
+   "date_accessed": "2026-12-02"
+  },
+  {
+   "id": 38,
+   "title": "Swiss Franc Recovery Tests SNB Tolerance Against Euro",
+   "publisher": "Tradingpedia",
+   "url": "https://www.tradingpedia.com/2026/10/20/swiss-franc-recovery-tests-snb-tolerance-against-euro/",
+   "date_accessed": "2026-12-02"
+  },
+  {
+   "id": 39,
+   "title": "Euro to Swiss Franc Forecast: EUR/CHF Expected to Reach 0.91850",
+   "publisher": "Exchange Rates UK",
+   "url": "https://www.exchangerates.org.uk/currency-forecasts/euro-to-swiss-franc-forecast",
+   "date_accessed": "2026-12-02"
+  },
+  {
+   "id": 40,
+   "title": "UBS raises EUR/CHF forecast for 2026 on European growth outlook",
+   "publisher": "Investing.com",
+   "url": "https://www.investing.com/news/forex-news/ubs-raises-eurchf-forecast-for-2026-on-european-growth-outlook-93CH-4372324",
+   "date_accessed": "2026-12-02"
+  },
+  {
+   "id": 41,
+   "title": "Swiss Franc: Further gains against Euro seen possible - Commerzbank (syndicated text)",
+   "publisher": "FXStreet via Twaslnews",
+   "url": "https://twaslnews1.twaslnews.com/8538970/",
+   "date_accessed": "2026-12-02"
+  },
+  {
+   "id": 42,
+   "title": "CHF as Safe Haven: When and Why It Rallies",
+   "publisher": "FXMacroData",
+   "url": "https://fxmacrodata.com/articles/chf-safe-haven-dynamics",
+   "date_accessed": "2026-12-02"
+  },
+  {
+   "id": 43,
+   "title": "What is EUR/CHF? The Frankenshock pair explained",
+   "publisher": "LHFX",
+   "url": "https://lhfx.com/learn/what-is-eurchf",
+   "date_accessed": "2026-12-02"
+  }
+ ]
+}

@@ -1,0 +1,1844 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "GBPAUD",
+  "base_currency": "GBP",
+  "quote_currency": "AUD",
+  "valuation_date": "2027-01-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "2027-01-01",
+  "quote_dossier_date": "2027-01-01"
+ },
+ "pair_convention": {
+  "spot_reference": "GBP/AUD 1.9571",
+  "spot_explanation": "GBP/AUD at 1.9571 (31 December 2026 close) means 1 GBP = 1.9571 AUD. Rising = GBP strengthening vs AUD; falling = AUD strengthening vs GBP.",
+  "bullish_means": "pair RISES (GBP strengthens vs AUD)",
+  "bearish_means": "pair FALLS (GBP weakens vs AUD)",
+  "base_dossier_tactical_stance": "Bearish against the US dollar, conviction 3, score -0.3426",
+  "quote_dossier_tactical_stance": "Bearish against the US dollar, conviction 3, score -0.3539"
+ },
+ "executive_summary": "We are Neutral on GBP/AUD at both horizons: conviction 2 with a slight downward lean over four weeks, and conviction 1 over six months. We offer no position on either. The pair closed 2026 at 1.9571 (Australian dollars per pound), down 0.12% over one month, up 3.17% over three months and up 1.30% over six. It touched 2.0001 on 16 December and has since fallen 2% from that day's close, to its lowest close since 16 November. Our standalone views are Bearish on both currencies against the US dollar at the same conviction, so most of that weakness cancels in the cross. What is left is a conflict. Markets price the 85bp policy gap shrinking to about 22bp by June and we expect 60bp, which argues for a lower pair, while Australia's record external deficit, falling terms of trade and contracting activity argue for a higher one. We expect 1.9500 by 29 January and 1.9550 by 30 June, both well inside what options imply. The caveat is that the tactical score of -0.0846 sits close to the Bearish threshold, so a soft UK CPI on 20 January followed by a firm Australian trimmed mean on 27 January would be enough to change the call.",
+ "market_context": {
+  "spot": 1.9571,
+  "performance_1m": "-0.12%",
+  "performance_3m": "+3.17%",
+  "performance_6m": "+1.30%",
+  "performance_1y": "-2.67%",
+  "range_52w_low": 1.85611,
+  "range_52w_high": 2.01657,
+  "range_52w_percentile": 63,
+  "valuation_assessment": "On OECD purchasing power parity, fair value is 2.0660, which leaves sterling 5.3% cheap against the Australian dollar. That gap is small by the standards of this measure and gives no timing signal. The trade-weighted readings do not separate the two currencies either. The BIS real effective rate was 113.35 for the UK in November, its highest since June 2025, and 115.36 for Australia in October, near the top of its range since January 2024. The Australian figure is two months old and predates a fall in the trade-weighted index to 61.0 on 31 December, so the Australian dollar is now less expensive than it suggests. The current level mainly reflects a finished RBA cycle and a BoE that hikes again in February.",
+  "positioning": {
+   "base_cftc_net": "-8,437 contracts (non-commercial net short in GBP, 28 December 2026; about US$0.7bn)",
+   "base_cftc_percentile": 53,
+   "quote_cftc_net": "-99,802 contracts (non-commercial net short in AUD, 28 December 2026; about US$6.5bn)",
+   "quote_cftc_percentile": 9,
+   "net_pair_implication": "CFTC data for 28 December show a non-commercial net short of 99,802 contracts in Australian dollars and 8,437 in sterling. At year-end prices that is about US$6.5bn against US$0.7bn, equivalent to an implied long in GBP/AUD of roughly US$5.8bn. This is an inference from two separate US dollar positions, not a reported cross position. The Australian short is in the 9th percentile of three years and has almost halved from its 24 November record of 184,828. The sterling percentile (53rd over three years) is for asset managers and leveraged funds combined. Long-term investment flows lean modestly the other way, towards sterling. IFM Investors puts Australian pension money in the UK at £41bn in mid-2025 and projects more than £99bn over the following decade [60]. That averages close to £6bn a year, which is too slow and too often hedged to drive a six-month view.",
+   "crowding_assessment": "The trade is one-sided but no longer extreme. One well-known version of it has already run its course. A UBS recommendation from mid-November to buy the pair carried an objective of 1.995 [58], a level the 16 December close of 1.99635 exceeded before the pair turned lower. The bank's 2027 outlook still ranks the pound first among G10 carry choices, with fiscal credibility as the chief hazard [59], but that logic applies to low-yielding counterparts. Against the Australian dollar, a sterling buyer pays carry."
+  },
+  "pair_technicals": {
+   "trend_regime": "transitioning",
+   "support_levels": [
+    1.9376,
+    1.9224,
+    1.8957,
+    1.8707
+   ],
+   "resistance_levels": [
+    1.9623,
+    1.9981,
+    2.0161,
+    2.0924
+   ],
+   "key_moving_averages": "Simple averages of trading-day closes: 50-day 1.95537 (spot 17 pips above, +0.09%); 200-week 1.95223 (spot 49 pips above, +0.25%); 100-day 1.92511 (spot 320 pips above, +1.66%); 200-day 1.91296 (spot 441 pips above, +2.31%). The daily averages are stacked bullishly, but the advance has lost its structure. The 200-week average matters most here. Spot has been above it on a weekly basis for about seven weeks, and the average is rising by roughly 9 pips a week. If spot does not move, the two meet in about five weeks, in the first week of February, just as the BoE and RBA publish new forecasts. A rising average supports a pair that holds above it, but it also means that standing still becomes a break.",
+   "chart_pattern": "The high of 16 December exceeded that of 25 November, yet the 31 December session then broke the 3 December low, both intraday (1.95327 against 1.95485) and on the close (1.9571 against 1.95776). Analysts at FOREX.com identified a completed inverted head-and-shoulders pattern in early December, with a projection to 2.030 [61]. That projection has not been reached. A normal day, measured by the 14-day average true range, is 104 pips. Zones ranked by touches (listed levels are zone midpoints): 1.8904-1.9009 support, 9 touches (614 pips, -3.14%); 1.9131-1.9317 support, 7 touches (347 pips, -1.77%); 1.9544-1.9702 resistance with spot inside it, 6 touches (52 pips, +0.26%); 1.8640-1.8774 support, 6 touches (864 pips, -4.41%); 1.9329-1.9423 support, 5 touches (195 pips, -1.00%); 1.9883-2.0078 resistance, 3 touches (410 pips, +2.09%); 2.0842-2.1006 resistance, 3 touches (1,353 pips, +6.91%); 2.0096-2.0226 resistance, 2 touches (590 pips, +3.01%). Support is better established than resistance. The nine-touch band near 1.90 and the seven-touch band near 1.92 are in a different class from the two- and three-touch bands above 1.98. The round number at 2.0000 sits inside the 1.9883-2.0078 band and turned the pair back on 16 December.",
+   "psychological_levels": [
+    2.0
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": 7.0,
+   "iv_3m": 6.914,
+   "iv_percentile": null,
+   "rv_1m": 5.23,
+   "rv_vs_iv": "The implied estimate is about 1.8 points above 20-day realised volatility (5.23%) at one month, and 0.7 points above 60-day realised (6.25%) at three months. Implied volatility is estimated from the two US dollar pairs using their realised correlation of 0.62; the method tends to run low, and the figures are best read as a floor.",
+   "risk_reversals": "A risk reversal for the pair itself is not available. In the component pairs, one-month puts are favoured by 1.20 vols in the Australian dollar and 0.94 in sterling.",
+   "vol_term_structure": "The curve is flat, with no visible premium for the February meetings: estimated implied volatility on 30 December was 7.00% at 37 days, 6.91% at 100 days and 7.05% at 191 days.",
+   "vol_regime": "Implied volatility estimated at about 7% with a flat curve, above 20-day realised of 5.23% and 60-day realised of 6.25%; no implied volatility percentile is available for the pair"
+  },
+  "recent_regime": "From October to mid-December the pair traded on diverging policy expectations: an RBA that had finished hiking against a BoE that had not. The BoE's 5-4 hold on 17 December weakened the sterling half of that story, and the pair fell 126 pips that day. It kept falling through the holidays even though the implied probability of a February hike recovered to 82%. The market enters January without a dominant narrative, and the next releases bear on both legs. The pair rose from a closing low of 1.87548 on 22 September to a closing high of 1.99635 on 16 December, a gain of 1,209 pips or 6.4%. It has since given back 393 pips, about a third of that advance, in eleven sessions. On an intraday basis the 52-week range is 1.85392-2.02008, with spot at the 62nd percentile.",
+  "citations": [
+   "https://www.poundsterlinglive.com/aud/23880-pound-to-australian-dollar-week-ahead-forecast-uk-inflation-australian-jobs",
+   "https://www.ubs.com/us/en/wealth-management/insights/market-news/article/_jcr_content.503631324.file/PS9jb250ZW50L2RhbS9pbXBvcnRlZC9jaW9yZXNlYXJjaC9wZGYvNDAvMjUvMjcvNS80MDI1Mjc1L2VuLzQwMjUyNzUucGRm/4025275.pdf",
+   "https://www.pensions-expert.com/defined-contribution/uk-government-launches-supers-unit-to-attract-australian-pension-investment/70222.article",
+   "https://www.forex.com/en-us/news-and-analysis/australian-gdp-slows-despite-ai-boom-gbp-aud-and-eur-aud-eye-upside/"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 4.0,
+  "quote_policy_rate": 4.85,
+  "rate_differential_bps": -85,
+  "annualised_carry_bps": -85,
+  "pair_3m_iv": 6.914,
+  "pair_3m_iv_source": "Triangle estimate from exchange-listed options on the two US dollar pairs (GBP/USD and AUD/USD), observed 30 December 2026, using their realised correlation of 0.6179. No option is listed on this cross; the method tends to run low, so the figure is best read as a floor.",
+  "carry_to_vol_ratio": -0.12,
+  "carry_regime": "negative carry",
+  "breakeven_move": "On the futures roll the cost is about 139 pips a year, or 11 pips over 30 days; on the policy differential it is about 166 pips a year, or 14 pips over 30 days. The pair must rise by that much for a long position to break even.",
+  "forward_points": {
+   "1m": "+11 pips (outright 1.9582)",
+   "3m": "+35 pips (outright 1.9606)",
+   "6m": "+69 pips (outright 1.9640)"
+  },
+  "carry_assessment": "Carry works against a long position. Annualised carry for a long is -85bp on policy rates (4.00% against 4.85%), or -71.1bp on the futures roll observed 30 December. A buyer of the pair pays 85bp a year on policy rates, or 71.1bp on the futures roll, which also contains a funding component that cannot be separated. At about 0.12 of estimated implied volatility the cost is a mild headwind and not a driver. The carry-to-volatility ratio of -0.12 uses estimated three-month implied volatility of 6.914%. Forwards sit above spot because Australian rates are higher. Short positions therefore earn carry, but a full month of it is worth about a tenth of one average day's range. Forward points are derived from the futures roll."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.24,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.24,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Bank Rate is 4.00% and the RBA cash rate is 4.85%, so sterling starts 85bp behind. The market expects that gap to shrink from both ends: SONIA swaps put a 4 February hike at 82% on 31 December, while Australian futures on 1 January leaned towards a cut rather than a hike for 9 February. That convergence is widely known and is not a reason to buy the pair. What matters is where pricing looks stretched, and it looks stretched against sterling on both legs. We put the February hike at 65%, and we expect no RBA cut before August although about 15bp of easing is priced by June. Neither bank decides within the next four weeks, so the repricing has to come from data: UK pay and CPI on 19 and 20 January, and Australian CPI on 6 and 27 January. A soft UK print has more hike pricing to remove than a firm one has to add. The transmission runs through two-year yields, where gilts already pay slightly more than Australian bonds despite the lower policy rate.",
+    "key_bilateral_metrics": [
+     "Policy rates on 30 December 2026: Bank Rate 4.00%, RBA cash rate 4.85%, differential -85bp",
+     "4 February BoE hike: 82% priced on 31 December against our 65%",
+     "9 February RBA decision: 76% hold, 14% cut, 9% hike on futures pricing read on 1 January; a separate swap-based reading for 31 December had the cut at 6.8%",
+     "Two-year yields: gilt 4.72% on 31 December, Australia 4.583% on 23 December, about +14bp for sterling on mismatched dates",
+     "Cost of holding the pair long: 71.1bp a year on the futures roll observed 30 December"
+    ],
+    "what_is_priced": "The market already prices most of a February BoE hike and a finished RBA cycle that leans towards cuts. The unpriced part is a BoE that hesitates again or an RBA that stays put for longer, and both would lower the pair.",
+    "citations": [
+     1,
+     4,
+     10,
+     11,
+     12,
+     14,
+     15
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 52,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Market paths take the 85bp policy gap to about 22bp by June: roughly 4.48% for Bank Rate on the Bank of England's 17 December forward curve against 4.70% for the cash rate on 1 January futures. Our path is 4.25% against 4.85%, a gap of 60bp, which leaves about 38bp of relative tightening in the price that we do not expect to be delivered. Forecasters lean the same way on both legs. Crédit Agricole and MUFG see Bank Rate peaking at 4.25%, although Bank of America and Nomura look for 4.50%. On the Australian side, the economists Reuters polled before the December meeting mostly placed the first cut in the third quarter. The decisions that test this are 4 February, 18 March and 29 April for the BoE, and 9 February and 23 March for the RBA. The main threat is Australian activity: NAB now expects four cuts starting in May, and one weak labour report could bring the market to that view. That risk keeps confidence close to even.",
+    "key_bilateral_metrics": [
+     "Market-implied gap by June 2027: about -22bp (4.48% against 4.70%)",
+     "Our expected gap by June 2027: -60bp (4.25% against 4.85%)",
+     "Relative mispricing: about 38bp against the pair, 23bp from the UK leg and 15bp from the Australian leg",
+     "End-2027 cash rate forecasts: NAB 3.85%; CBA, Westpac and ANZ 4.35%",
+     "10-year yields at year-end: gilt 5.14%, Australia 4.87%, +27bp for sterling"
+    ],
+    "what_is_priced": "Most of the convergence between the two policy rates is in the curves. We expect about 38bp less of it by June, which argues for a lower pair, but early RBA easing would erase the Australian share of that gap.",
+    "citations": [
+     1,
+     2,
+     5,
+     10,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish for the same reason: relative pricing runs ahead of what either central bank has signalled. Confidence is slightly lower over the longer horizon because two Australian labour reports and the 3 March national accounts could validate the cuts already priced.",
+   "carry_analysis": {
+    "reference": "The carry arithmetic for the pair is set out in the bilateral_carry_analysis section.",
+    "note": "A long position pays 85bp a year on policy rates, or 71.1bp on the futures roll observed 30 December, which also contains a funding component that cannot be separated."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Growth favours sterling and inflation favours the Australian dollar. UK output rose 0.6% in the third quarter against 0.3% in Australia, and the December flash composite PMIs were 50.5 and 42.4. Australian inflation is far hotter, at 4.9% headline and 3.8% trimmed mean in October, against 3.6% and 2.8% core in the UK in November. The surprises differ too: UK inflation and activity both undershot in December, while Australian inflation beat and activity missed. Over the next four weeks the calendar leans towards prices, which is the half of the mix that helps the Australian dollar. We expect UK CPI of 3.4-3.6% on 20 January and an Australian quarterly trimmed mean of 0.9-1.0% on 27 January, against Westpac's 0.9%. Markets, however, have been giving more weight to weak Australian activity than to sticky prices, and the 21 January labour report could reinforce that. The two forces are close enough in size to leave no tactical direction.",
+    "key_bilateral_metrics": [
+     "Third-quarter GDP: UK +0.6% q/q and +1.8% y/y; Australia +0.3% q/q and +1.9% y/y",
+     "December flash composite PMI: UK 50.5, Australia 42.4",
+     "Headline inflation: UK 3.6% (November), Australia 4.9% (October)",
+     "Core inflation: UK 2.8% (November), Australian trimmed mean 3.8% (October)",
+     "Unemployment: UK 4.7% (August-October), Australia 4.8% (November)"
+    ],
+    "what_is_priced": "Weak Australian activity and sticky Australian prices are both well known. The reference for the December-quarter trimmed mean is 0.9%, and our range of 0.9-1.0% is too close to it to support a directional call.",
+    "citations": [
+     20,
+     21,
+     22,
+     23,
+     25,
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "strategic": {
+    "stance": "Bullish",
+    "confidence": 54,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Over one to six months the growth gap should matter more than the inflation gap. Westpac puts a contraction in Australia's December quarter at 60%, and the national accounts on 3 March will settle it. House prices are 8.5% below their peak, business surveys are at levels rarely seen outside the pandemic, and Treasury expects unemployment of 5% by June. The UK is slowing as well, with independent forecasters averaging 1.3% growth for 2027 and unemployment reaching 5.0% by the fourth quarter, but its surveys describe stagnation, not contraction. Australia's high inflation gives its currency little help because the RBA is not raising rates against it, so the real return erodes. The UK faces a milder version of the same problem, with the January rise in the energy price cap set to lift CPI towards 4%. A negative Australian quarter is not the consensus, so it would be news for the pair. The risk is a trimmed mean high enough to put an RBA hike back in play.",
+    "key_bilateral_metrics": [
+     "Westpac's estimate of a negative Australian December quarter: 60% probability, central case -0.1% q/q",
+     "2027 UK growth: 1.3% average of independent forecasters; Australian growth 1.5% in 2026-27 on Treasury's December forecast",
+     "Unemployment forecasts: Australia 5% by June 2027, UK 5.0% by the fourth quarter of 2027",
+     "RBA trimmed mean forecast: 3.5% in June 2027, back below 3% only in December 2027",
+     "Bank of England staff: CPI peaking near 4% in mid-2027, revised down from about 5%"
+    ],
+    "what_is_priced": "Forecasters broadly expect slow growth without recession in both countries. We think an Australian contraction is more likely than not, and that outcome is only partly reflected in the 15bp of RBA easing priced by June.",
+    "citations": [
+     1,
+     9,
+     24,
+     30,
+     42
+    ]
+   },
+   "horizon_split": "The stance moves from Neutral to Bullish because January's releases are weighted towards inflation, where Australia can surprise on the high side, while the growth gap becomes visible only with the March national accounts and successive labour reports.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "This pair leans against risk appetite because the Australian dollar is the more sensitive leg. StoneX measured correlations of 0.86 to 1.00 between AUD/USD and the S&P 500, Chinese equities and the offshore yuan in early December, whereas sterling's 60-day beta to the S&P 500 is only 0.03. A sell-off should therefore lift GBP/AUD and a rally should lower it. The signals conflict at present. The VIX closed at 16.82 on 30 December, less than half its November peak, which favours the Australian dollar. Equities nonetheless fell for four sessions into year-end, and US high-yield spreads were still 356bp on 30 December. Oil jumped on 31 December on reports that new strikes on Iran were being weighed, and President Trump then played down an immediate attack. Without a lead on whether calm or stress comes first, the factor does not score. The skew is modestly in the pair's favour because investors hold little cash to absorb a shock.",
+    "key_bilateral_metrics": [
+     "VIX 16.82 on 30 December 2026, against 35.89 on 20 November",
+     "AUD/USD five-day correlation with global risk assets: 0.86 to 1.00 in the week to 4 December",
+     "GBP/USD 60-day beta to the S&P 500: 0.03",
+     "US high-yield spread 356bp on 30 December, 92nd percentile of the past year"
+    ],
+    "what_is_priced": "Equity volatility prices a calm January while credit spreads stay wide. The Australian dollar is priced for neither a strong rally in risk assets nor a renewed sell-off, so there is no clear mispricing to lean on.",
+    "citations": [
+     44,
+     45,
+     46,
+     56,
+     57
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Over six months the outcome depends on whether the global tightening cycle ends before something breaks. In the December BofA survey 59% of fund managers expected the Fed to finish in the first quarter and a similar share expected a soft landing. If they are right, risk appetite improves and the Australian dollar gains more than sterling, which lowers the pair. The same survey shows cash at 3.5% and equity allocations well above normal, so a disappointment over AI spending or energy would force selling from a crowded position. In that case the Australian dollar would suffer more and the pair would rise. Superannuation funds add to that sensitivity because falling global equities lead them to sell Australian dollars as hedges are resized. Sterling's exposure to a credit event through London's financial sector offsets part of the difference. The probabilities are close to even, and neither outcome has a scheduled date, so the factor stays Neutral.",
+    "key_bilateral_metrics": [
+     "59% of fund managers expect the Fed's hiking cycle to end in the first quarter of 2027",
+     "Fund manager cash at 3.5% in December 2026, a level treated as a contrarian sell signal",
+     "Top tail risks: an AI bubble (35%) and an AI-related credit event (34%)",
+     "US high-yield spread 356bp on 30 December, against 281bp at the end of 2025"
+    ],
+    "what_is_priced": "A soft landing is the consensus and is well reflected in equity allocations. The tails are wider than that positioning suggests, but they move this pair in opposite directions and we have no edge on the order.",
+    "citations": [
+     47,
+     57
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is slightly lower over six months because the range of outcomes is wider and includes both a relief rally that would lower the pair and a disorderly sell-off that would raise it.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.06,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Speculators are short both currencies against the US dollar, but far more so the Australian dollar. On the 28 December CFTC report the non-commercial net was -99,802 contracts in Australian dollars and -8,437 in sterling. Asset managers show the same gap at -83,602 and -23,517. Read together, the market holds an implied long position in GBP/AUD, which leaves the pair exposed if Australian shorts are covered. Two facts weaken that signal. Leveraged funds point the other way, with a net long of 22,614 Australian dollar contracts and a net short of 4,347 in sterling. Asset managers also bought back about 112,800 Australian contracts between mid-November and early December without turning the currency. The short is being rebuilt slowly from a smaller base, so there is neither capitulation nor an obvious squeeze. Banks have promoted the same trade: UBS recommended buying this pair in November, and a J.P. Morgan strategist planned to sell the Australian dollar on the crosses before year-end.",
+    "key_bilateral_metrics": [
+     "Non-commercial net, 28 December 2026: AUD -99,802 contracts, GBP -8,437",
+     "Asset managers, 28 December: AUD -83,602, GBP -23,517",
+     "Leveraged funds, 28 December: AUD +22,614, GBP -4,347",
+     "Percentile of the speculative net: AUD 9th over three years; GBP asset managers and leveraged funds combined 53rd over three years"
+    ],
+    "what_is_priced": "Bearish views on the Australian dollar are widely held and partly in the price. The remaining short can slow a rise in the pair, but it has halved since November and is too small to force a reversal unaided.",
+    "citations": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Over six months structural flows matter more than futures, and they roughly cancel. Both countries run current account deficits that need foreign money. In the September quarter Australia drew A$56.7bn of net debt inflow while A$18.3bn of equity capital left, so its funding depends on demand for its bonds. In the same quarter the UK leaned on bank flows, and non-residents cut their holdings of UK portfolio assets by £6.8bn. Foreign investors own about a third of the gilt market, which makes sterling sensitive to UK yields and fiscal news. Australia's AAA rating supports steadier official demand, although its yield advantage at ten years has gone. Futures add little: the sterling short has largely closed and the Australian short has halved since November. A Fed pause would probably bring cover in both currencies, with more to cover in the Australian dollar. That is a modest risk to the pair, not a stance.",
+    "key_bilateral_metrics": [
+     "Australia, September quarter 2026: net debt inflow A$56.7bn, net equity outflow A$18.3bn",
+     "UK, third quarter 2026: non-residents reduced portfolio liabilities by £6.8bn",
+     "Asset-manager short in sterling cut from 145,735 contracts on 13 October to 23,517 on 28 December",
+     "Asset-manager short in Australian dollars cut from 182,725 contracts on 17 November to 83,602 on 28 December"
+    ],
+    "what_is_priced": "Neither external funding position carries a visible premium in bond markets. Positioning has normalised enough in both currencies that it offers no lasting signal for the cross.",
+    "citations": [
+     31,
+     33,
+     38,
+     39
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. The tactical reading leans slightly against the pair because the remaining Australian short is the larger one, while over six months the funding flows of two deficit countries offset each other.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Implied long GBP/AUD through a large Australian dollar short and a small sterling short. It is one-sided but not extreme, and leveraged funds hold the opposite mix.",
+     "unwind_trigger": "An Australian December-quarter trimmed mean of 1.0% or more on 27 January, especially if it follows a soft UK CPI print on 20 January.",
+     "historical_analogue": "The closest recent case is the cover of about 112,800 Australian dollar contracts between 17 November and 8 December 2026, which met fresh selling. We have no dated analogue specific to this cross.",
+     "contrarian_case": "The crowd sees an RBA that has finished and a BoE that has not. The case against it is that the RBA has left a hike open with core inflation at 3.8%, while four BoE votes for a hike were not enough in December and UK data have softened since. If both curves correct, the implied long in this pair loses on both legs."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Mildly long GBP/AUD by implication. The Australian short is well below its November record and the sterling short has almost closed.",
+     "unwind_trigger": "A Fed pause by March combined with RBA forecasts on 9 February that reject the cuts priced for 2027.",
+     "historical_analogue": "Asset managers closed most of their sterling short between October and December 2026 without a lasting rise in the currency, which suggests hedges were being lifted and not that views had changed.",
+     "contrarian_case": "Three of four banks with recent published or implied forecasts see this pair higher by the end of 2027, and two have recommended trades in that direction. Widely shared reasoning on rates is already in the curves. If Australian inflation delays the first cut beyond August, the consensus position has to be justified by growth and trade alone."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.09,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.19,
+   "weight_adjustment_reason": "Raised by 0.03 at both horizons. The pair sets a bulk-commodity exporter against a net energy importer, so commodity prices act on the two legs in opposite directions.",
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 50,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Both external accounts worsened in the third quarter, but the near-term pressure is greater on Australia. Its current account deficit reached a record A$37.7bn, and the monthly goods surplus shrank to A$1.5bn in October. Iron ore futures then settled at US$83.60 a tonne on 30 December, 7.7% below the end of November. The UK deficit of £14.2bn, or 1.8% of GDP, was driven by fuel costs that have since eased: wholesale gas fell 22% in December. Lower gas helps an importer and trims an exporter's energy income, so that move favours sterling on both sides. The 7% jump in Brent on 31 December cuts the other way and limits confidence. Direct trade between the two economies is small, with a UK goods surplus of US$0.5bn on UK figures. The November trade releases, expected about 12 January for Australia and due on 15 January for the UK, are the tests within the window.",
+    "key_bilateral_metrics": [
+     "Current account, third quarter 2026: Australia -A$37.7bn (a record), UK -£14.2bn or -1.8% of GDP",
+     "Australian goods surplus A$1.5bn in October, down from A$2.8bn in September",
+     "Iron ore futures US$83.60 a tonne on 30 December, against US$90.53 on 30 November",
+     "UK wholesale gas 163p a therm on 31 December, 22% lower over the month",
+     "Bilateral goods trade in 2025: UK exports to Australia US$5.3bn, UK imports from Australia US$4.8bn"
+    ],
+    "what_is_priced": "A small Australian surplus is expected for November. We see a reading below A$1bn as possible, and a monthly deficit is not priced, which leaves a modest upside skew for the pair.",
+    "citations": [
+     37,
+     38,
+     39,
+     40,
+     41,
+     43,
+     44
+    ]
+   },
+   "strategic": {
+    "stance": "Bullish",
+    "confidence": 58,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "This is the clearest argument for a higher pair. The RBA itself forecasts a 4.9% fall in Australia's terms of trade over the year to June 2027, and Treasury assumes iron ore at US$60 a tonne by the end of 2027. New supply from Simandou reaches the market while Chinese steel output is contracting. Australia enters that decline with its deficit already at a record and with capital goods imports held up by data-centre investment. The UK is not in good shape either: the OBR expects current account deficits of about 3% of GDP in 2026 and 2027, and the real effective exchange rate in November was the highest since June 2025. The difference lies in direction. UK import costs should fall if energy normalises, whereas Australian export income falls in the same scenario and also loses from iron ore. The adjustment accumulates over quarters, which is why it weighs more here than in the near term. A return to war-level energy prices would reverse much of the argument.",
+    "key_bilateral_metrics": [
+     "RBA terms of trade forecast: -4.9% over the year to June 2027",
+     "Treasury assumptions for end-2027: iron ore US$60 a tonne, LNG US$10 per MMBtu",
+     "OBR current account forecasts for the UK: -3.2% of GDP in 2026, -3.1% in 2027",
+     "Australian current account: -3.67% of GDP in the June quarter of 2026, before the record September-quarter deficit",
+     "UK real effective exchange rate 113.35 in November 2026, the highest since June 2025"
+    ],
+    "what_is_priced": "Lower iron ore prices in 2027 are already in most forecasts. The combination of that fall with a deficit that starts from a record is less widely reflected, as is the relief to UK import costs if gas keeps declining.",
+    "citations": [
+     9,
+     38,
+     39,
+     41,
+     42,
+     43,
+     48,
+     49
+    ]
+   },
+   "horizon_split": "Both horizons are Bullish. Confidence rises from 50 to 58 because the terms-of-trade decline and new iron ore supply build over months, while in the next few weeks a single oil headline can outweigh one trade release.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "The UK is a net energy importer, with net import dependency of 41.0% in the third quarter of 2026. Higher oil and gas prices hurt sterling; lower prices help it.",
+    "quote_commodity_profile": "Australia exports iron ore, coking and thermal coal, LNG and gold, and imports refined fuel. Iron ore matters most, and higher oil is a mild positive through LNG pricing.",
+    "net_effect_calculation": "Iron ore: a fall is clearly negative for the Australian dollar and close to neutral for sterling, so the pair rises. Natural gas: a fall helps sterling and trims Australian LNG income, so the pair rises. Oil: a fall helps sterling and is mildly negative for the Australian dollar, so the pair rises. Current direction: iron ore and gas are down over December while Brent rebounded on 31 December. Two of the three push the pair higher, which gives a net positive reading that energy can quickly dilute.",
+    "scenario_oil_up_10pct": "Mildly negative for the pair on trade grounds, because sterling loses and the Australian dollar gains a little. If the rise comes from military strikes, weaker risk appetite would hurt the Australian dollar and could cancel the effect.",
+    "scenario_oil_down_10pct": "Mildly positive for the pair on trade grounds, because UK import costs fall and Australian energy income softens. A peace-driven fall would also lift risk appetite, which supports the Australian dollar and limits the gain.",
+    "dominant_commodity_driver": "Iron ore, because it moves one leg of the pair strongly and the other hardly at all. UK wholesale gas ranks second."
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.12,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 54,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Both central banks ended 2026 with a hold and a conditional message, and neither is scheduled to say much before February. The BoE voted 5-4 to keep Bank Rate at 4.00% and described a further increase as possible as soon as February. The RBA held unanimously, kept policy restrictive and declined to rule out another hike. Governor Bullock presented the question of whether policy is tight enough as still open. Markets took the hawkish half of the BoE message and the dovish half of the RBA message, which is a tension that could eventually hurt the pair. It needs an occasion to surface, and the next ones are 4 February for the BoE and 9 February for the RBA. Both carry new forecasts, and both fall just outside the four-week window. The BoE goes first, so it sets the tone for the relative story. Until then the guidance is known and the February decisions are largely priced, which leaves this factor without a near-term direction.",
+    "key_bilateral_metrics": [
+     "BoE, 17 December 2026: held at 4.00% by 5 votes to 4, with four members voting for 4.25%",
+     "RBA, 8 December 2026: held at 4.85% by 8 votes to 0, after a 6-3 hike on 3 November",
+     "Next BoE decision: 4 February 2027 with a Monetary Policy Report",
+     "Next RBA decision: 9 February 2027 with a Statement on Monetary Policy"
+    ],
+    "what_is_priced": "Most of a February BoE hike and a February RBA hold are priced. The gap between guidance and pricing lies further along both curves, where no scheduled communication can test it this month.",
+    "citations": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8,
+     11,
+     13
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Within six months both banks must reconcile their messages with their curves, and both adjustments point to a lower pair. The BoE's November report said policy rules called for a looser stance than the market path, and Governor Bailey has described a more conditional approach once a further increase is delivered. New reports on 4 February and 29 April give the majority two chances to repeat that with a lower inflation peak. The RBA has the opposite problem. Its November forecasts assumed a cash rate near 4.9% and still had trimmed mean inflation at 2.9% in December 2027. A lower market path and a weaker exchange rate both raise that inflation track, so the 9 February statement is more likely to resist priced cuts than to endorse them. Credibility is dented at both banks: UK household expectations remain high and the RBA has admitted a large forecast error. The failure case is an RBA that lifts its unemployment forecast and opens the door to easing in May. This factor overlaps with relative rates, and the two should not be counted as fully independent evidence.",
+    "key_bilateral_metrics": [
+     "BoE curve peak about 4.65% on 17 December pricing, against a 4.25% plateau implied by the majority's language",
+     "RBA November assumptions: cash rate 4.9% in mid-2027, against 4.70% priced for June on 1 January",
+     "RBA trimmed mean forecast 2.9% for December 2027",
+     "Australian trade-weighted index 61.0 on 31 December, 6.6% below the RBA's November assumption"
+    ],
+    "what_is_priced": "Markets expect the BoE to go further than its majority describes and the RBA to ease sooner than its Governor has signalled. Pushback from either bank in February is not fully priced.",
+    "citations": [
+     1,
+     2,
+     3,
+     5,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "horizon_split": "The stance moves from Neutral to Bearish because there is no scheduled guidance event within four weeks, while the longer horizon contains two BoE reports and an RBA forecast round that can each correct pricing in the same direction for this pair.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "The main event risk is Iran, and it reaches this pair through two channels that conflict. Higher energy prices hurt the UK as an importer and help Australian LNG and coal earnings, which would lower the pair. The fall in risk appetite that usually follows an escalation hurts the Australian dollar more than sterling, which would raise it. Brent settled at US$90.33 on 31 December after a 7% rise, as reports circulated that Washington was considering further strikes. By 1 January President Trump had signalled that an attack was not about to happen, though he kept the option available. We put renewed strikes within four weeks at 15-20%. Scheduled risk is more balanced: UK data on 19 and 20 January meet Australian data on 6, 21 and 27 January. The Fed decision on 27 January lands within a day of Australia's quarterly CPI, so moves in the two US dollar legs could obscure the signal for the cross.",
+    "key_bilateral_metrics": [
+     "Brent US$90.33 a barrel on 31 December 2026, up 7.1% on the day",
+     "Our probability of renewed US strikes on Iran within four weeks: 15-20%",
+     "Dated releases in the window: Australian CPI on 6 and 27 January, UK labour data and CPI on 19 and 20 January",
+     "Estimated implied volatility for the pair on 30 December: 7.00% at 37 days against 6.91% at 100 days, so almost no event premium"
+    ],
+    "what_is_priced": "Oil carries a premium for renewed conflict, while the estimated volatility curve for this pair is nearly flat. Event risk may be slightly underpriced in size, but its direction for the cross is unclear.",
+    "citations": [
+     44,
+     45,
+     52,
+     55
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 49,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "The six-month calendar holds risks for both legs. On the UK side there is a Spring Forecast in March, with the date not yet announced, and local elections on 6 May that raise the temptation to loosen fiscal policy. The French presidential vote in mid-April supports sterling mainly against the euro and should matter little here. On the Australian side, China's National People's Congress opens on 5 March and is expected to set a growth target near 4.5%. A larger stimulus aimed at construction would lift iron ore and the Australian dollar, while another modest package would not. A federal budget is expected on 11 May from a government that is polling poorly. The US-China trade truce runs until 10 July, just after the horizon. Resolution of the Iran conflict would help UK import costs and also lift risk appetite, which are opposing effects for this cross. With no event likely to hit only one leg, the factor stays Neutral.",
+    "key_bilateral_metrics": [
+     "China's National People's Congress: opens 5 March 2027, growth target expected near 4.5%",
+     "UK Spring Forecast: March 2027, date not announced; local elections 6 May 2027",
+     "Our probability of a UK fiscal credibility episode within six months: 15%",
+     "Our probability of a renewed closure of the Strait of Hormuz within six months: about 15%"
+    ],
+    "what_is_priced": "Modest Chinese support is expected and no UK fiscal premium is visible. Large Chinese stimulus and a UK fiscal scare are both unpriced and both would lower the pair, while a global risk shock would raise it.",
+    "citations": [
+     44,
+     49,
+     53
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. The Iran conflict dominates the near term and acts on the pair through opposing channels; over six months UK fiscal and Chinese policy events join it without creating a clear tilt.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 60,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Australia has much the stronger sovereign balance sheet, but the difference is not moving the pair. Its gross debt is about 33% of GDP and all three major agencies rate it AAA. UK public sector net debt is 95.8% of GDP and the ratings sit in the AA range. The two debt measures are defined differently, so the comparison shows scale and not an exact gap. UK fiscal news has improved at the margin, with borrowing for April to November £8.5bn below the official profile and recent gilt auctions well covered. The next UK fiscal release, on 22 January, covers December and is unlikely to change the picture. Australia has no fiscal event in the window beyond the restart of bond tenders. Sterling trades on fiscal risk only when gilt yields rise while the currency falls, and that pattern has been absent since October. The factor is not currently material to the pair.",
+    "key_bilateral_metrics": [
+     "Gross debt, Australia: 33.2% of GDP at the end of 2026-27",
+     "Public sector net debt, UK: 95.8% of GDP at the end of November 2026",
+     "Deficits for 2026-27: Australia 0.8% of GDP, UK 4.2% of GDP",
+     "Ratings: Australia AAA from all three major agencies; UK AA, Aa3 and AA-"
+    ],
+    "what_is_priced": "Bond markets show no acute stress in either country, and the structural gap in debt levels has been known for years. Nothing scheduled within four weeks should change that assessment.",
+    "citations": [
+     42,
+     49,
+     50
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 53,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Fiscal risk is asymmetric over six months, with most of it on the sterling side, yet the evidence does not justify a stance. The UK meets its main fiscal rule with £14.5bn to spare and a 56% estimated chance of success. January tax receipts, published on 19 February, include £9.5bn from reforms whose yield the OBR regards as highly uncertain. A shortfall ahead of the Spring Forecast would weaken sterling against a AAA-rated counterpart. Lower gilt yields since the October Budget work in the other direction by easing debt costs. Australia's deficits also widen, to 1.4% of GDP by 2028-29, and its government has reasons to spend before the next election. That would bear on the currency mainly through the RBA and not through credit risk. We put a UK fiscal episode at 15% over six months. That is a tail risk against the pair, worth monitoring, and too small to score.",
+    "key_bilateral_metrics": [
+     "UK margin against the fiscal mandate: £14.5bn, with a 56% estimated probability of being met",
+     "UK receipts from non-domicile reforms due in January: £9.5bn, published 19 February 2027",
+     "Australian underlying deficit: 0.8% of GDP in 2026-27, rising to 1.4% in 2028-29",
+     "Our probability of a UK fiscal credibility episode within six months: 15%"
+    ],
+    "what_is_priced": "Gilts carry no visible fiscal premium and Australia's AAA status is taken as permanent. The unpriced risk is a UK shortfall in February or March, which would lower the pair but is not our central case.",
+    "citations": [
+     42,
+     49,
+     50
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence falls from 60 to 53 because the UK's January receipts and the Spring Forecast lie beyond four weeks but inside six months.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "This factor is assessed on options evidence alone; price levels and the chart are covered in the trade plan below. No option is listed on GBP/AUD, so its volatility has to be estimated from the two US dollar pairs. That estimate was 7.00% at 37 days and 6.91% at 100 days on 30 December, a flat curve that assigns no special weight to the February central bank meetings. The method tends to understate, so true volatility is probably somewhat higher. Skew in the component pairs gives only a faint signal. One-month risk reversals favour puts in both currencies, by 1.20 vols for the Australian dollar and 0.94 vols for sterling. Hedgers therefore pay slightly more for protection against a weaker Australian dollar, which is a marginal plus for the pair. A gap of about a quarter of a vol, drawn from two separate markets, is too small to support a stance. Liquidity was thin over the holidays and should normalise in the first half of January.",
+    "key_bilateral_metrics": [
+     "Estimated implied volatility, 30 December 2026: 7.00% at 37 days, 6.91% at 100 days",
+     "Correlation used in the estimate: 0.6179, realised and not implied",
+     "AUD/USD one-month 25-delta risk reversal: -1.20 vols on 30 December",
+     "GBP/USD one-month 25-delta risk reversal: -0.94 vols on 30 December"
+    ],
+    "what_is_priced": "The options market implies a quiet period with almost no premium for the 27 January data or the February decisions. The small skew in favour of Australian dollar puts is not enough to signal direction for the cross.",
+    "citations": []
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "At longer tenors the options evidence remains balanced. Estimated implied volatility for the pair was 7.05% at 191 days on 30 December, barely above the shorter tenors, so the market does not single out a date at which the relative story should resolve. Six-month risk reversals were -1.23 vols for the Australian dollar and -0.97 vols for sterling, which again favours the pair only slightly. The flat curve looks generous given what lies ahead: both central banks publish new forecasts in February, and Australia reports December-quarter GDP on 3 March. If those events push the two curves in opposite directions, realised moves could exceed what is implied. That is a view on the size of the move and not on its direction. The estimate also relies on realised correlation, which could fall if the two currencies stop trading mainly as US dollar counterparts. Nothing in this evidence supports a directional stance over six months.",
+    "key_bilateral_metrics": [
+     "Estimated implied volatility, 30 December 2026: 7.05% at 191 days",
+     "AUD/USD six-month 25-delta risk reversal: -1.23 vols on 30 December",
+     "GBP/USD six-month 25-delta risk reversal: -0.97 vols on 30 December",
+     "Slope of the estimated curve: about +0.04 vols between 37 and 191 days"
+    ],
+    "what_is_priced": "Options imply roughly 7% annualised volatility with no event premium. We think the February forecast rounds could produce larger moves than that, but the evidence does not say in which direction.",
+    "citations": []
+   },
+   "horizon_split": "Both horizons are Neutral with similar confidence. Options skew gives the pair a marginal plus at every tenor, but the difference between the two legs is too small to score.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "Implied volatility is estimated at about 7% and the curve is flat. The figure is a floor because the method runs low, so options should not be called cheap on this evidence.",
+    "directional_expression": "With a Neutral verdict at both horizons there is no fundamental case for a standing directional position. A reader who must hold exposure should keep it small and use spot or forwards, noting that a long position pays about 71bp a year on the futures roll.",
+    "event_timing_consideration": "The informative dates are 20 January (UK CPI), 27 January (Australian quarterly CPI), 4 February (BoE) and 9 February (RBA). A view formed after those four will rest on much better evidence than one formed now.",
+    "liquidity_note": "GBP/AUD is a liquid cross but is usually priced through the two US dollar pairs, so spreads widen when either leg is thin. Early January and the hours around Australian releases carry more gap risk."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.08,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.09,
+   "weight_adjustment_reason": "Reduced by 0.03 at both horizons. Neither leg is the US dollar, so dollar strength largely cancels in the cross and only the difference in sensitivity remains.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 54,
+    "evidence_type": [
+     "rates",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Dollar conditions weigh on both currencies and so matter less for the cross than for either leg alone. Funding markets are calm: SOFR was 4.20% on 30 December, 5bp above the rate the Fed pays on reserves, and the year-end turn passed without strain. A Fed hike on 27 January is about 85% priced and would narrow the policy advantage of both the UK and Australia against the US. Both currencies enter January with two-year yields below US levels, so neither is clearly better protected. The Australian dollar is usually the more sensitive to tight dollar conditions because it also trades on global risk, which would favour the pair in a squeeze. There is no squeeze to speak of, however. No December quote for the cross-currency basis of either currency was available, so relative funding costs can only be inferred from futures. On that evidence a hedged or rolled position in the pair reflects the rate gap and not funding stress.",
+    "key_bilateral_metrics": [
+     "SOFR 4.20% on 30 December 2026, 5bp above the interest rate on reserves",
+     "27 January Fed hike: about 85% priced at the end of December",
+     "Two-year yields relative to the US: UK about -28bp on 31 December, Australia -27.7bp on 23 December",
+     "GBP/AUD futures roll 71.1bp annualised on 30 December, against an 85bp policy gap"
+    ],
+    "what_is_priced": "The January Fed hike is largely priced and funding stress is absent. Neither creates a relative advantage for sterling or the Australian dollar that the market has missed.",
+    "citations": [
+     14,
+     15,
+     44,
+     51
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "rates",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Over six months the dollar could turn, and the two legs would not respond equally. Long US dollar was the most crowded trade in the December BofA survey, and most respondents expect the Fed to stop within months. If a pause comes, both currencies should recover, and the Australian dollar would probably lead because more speculative shorts remain to be covered and because it benefits from better risk appetite. That would lower the pair. If US inflation keeps the Fed hiking past June, or if risk assets break, the dollar would rise and the Australian dollar would probably lag, which would raise the pair. Dollar supply is not the constraint, since the Fed has ended balance-sheet reduction and is buying bills to keep reserves ample. The two scenarios are close to equally likely on current evidence. We therefore treat the dollar as a source of volatility for the cross and not as a source of direction.",
+    "key_bilateral_metrics": [
+     "Long US dollar: the most crowded trade in the December 2026 BofA survey",
+     "59% of respondents expect the Fed cycle to end in the first quarter of 2027",
+     "Speculative shorts left to cover, 28 December: AUD 99,802 contracts net, GBP 8,437",
+     "Fed median projection for the end of 2027: 4.6%"
+    ],
+    "what_is_priced": "Markets price a Fed peak around mid-year followed by a stable dollar. A faster turn would favour the Australian dollar over sterling and a later one the reverse, with no clear edge between them.",
+    "citations": [
+     32,
+     34,
+     47
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. In the near term dollar strength weighs on both legs about equally; further out a dollar turn would probably help the Australian dollar more, but its timing is uncertain.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "default_weight": 0.06,
+     "applied_weight": 0.09,
+     "reason": "Tactical: A bulk-commodity exporter is paired with a net energy importer, so commodity prices act on the two legs in opposite directions."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.11,
+     "applied_weight": 0.08,
+     "reason": "Tactical: Neither leg is the US dollar, so most dollar effects cancel in the cross."
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "default_weight": 0.16,
+     "applied_weight": 0.19,
+     "reason": "Strategic: Same reason as tactical (a bulk-commodity exporter is paired with a net energy importer), with a larger effect because trade flows accumulate over quarters."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.12,
+     "applied_weight": 0.09,
+     "reason": "Strategic: Same reason as tactical (neither leg is the US dollar); only the difference in dollar sensitivity between the two legs remains."
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Neutral",
+   "conviction": 2,
+   "overall_confidence": 52,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.24,
+     "weighted_contribution": -0.1296
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.18,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 1,
+     "confidence": 50,
+     "conf_adj_score": 0.5,
+     "weight": 0.09,
+     "weighted_contribution": 0.045
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 0,
+     "confidence": 54,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 60,
+     "conf_adj_score": 0.0,
+     "weight": 0.04,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 54,
+     "conf_adj_score": 0.0,
+     "weight": 0.08,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": -0.0846,
+   "score_interpretation": "A score of -0.0846 is Neutral with a downward lean. It rests on two factors: relative rates point to a lower pair and the external accounts to a higher one. Eight factors do not score. The result is close to the -0.10 threshold, and confidence of 61 instead of 54 on relative rates would have made it Bearish.",
+   "rationale": "Relative rates carry the largest weight, at 0.24, and supply the only negative contribution. External balance, raised to 0.09, supplies the only positive one. The net score of -0.0846 falls short of a directional call. Our standalone views are Bearish on both currencies against the US dollar at the same conviction, so they largely cancel in the cross. The two forecast paths taken together imply a move of less than 1% in the pair at one, three and six months. What tilts the score lower is pricing. The market gave a 4 February BoE hike an 82% chance on 31 December, against our 65%, and it leans towards RBA cuts that we do not expect before August. A correction on either leg would lower the pair. Trade and commodities pull the other way, because iron ore ended December weaker while UK gas costs fell. Growth and inflation do not break the tie: Australian activity is much weaker than the UK's, but its inflation is higher and two price releases fall in the window. The path of least resistance is sideways with a slight downward bias until the data arrive. The dates that matter are 6 January (Australian monthly CPI), 19 and 20 January (UK labour data and CPI) and 27 January (Australian quarterly CPI and the Fed). The BoE on 4 February and the RBA on 9 February fall just outside the window but will shape trading ahead of them. Conviction is 2 and not 1 because the rate mispricing is identifiable and has dated tests. It is not higher because one factor carries the lean and because weak Australian jobs data on 21 January could justify the cuts already priced.",
+   "g10_relative_ranking": "GBP/AUD ranks low in the opportunity set. Our standalone work finds cleaner expressions in short GBP/USD and short AUD/USD, where every scoring factor points the same way, and in short AUD/NZD for a pure view on relative policy. Among sterling crosses it ranks behind short EUR/GBP, which earns carry where this pair costs it.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "GBP/AUD 1.9500",
+     "timeframe": "By 2027-01-29 (four weeks)",
+     "conditions": [
+      "UK CPI at 3.4-3.6% on 20 January",
+      "An Australian quarterly trimmed mean of 0.8-1.0% on 27 January",
+      "Australian unemployment at 4.7-4.9% on 21 January",
+      "No US strike on Iran"
+     ],
+     "path": "A move of -71 pips (-0.36%) from spot. The pair trades between 1.9329 and 1.9883. Two consecutive daily closes above 1.9883, or two consecutive daily closes below 1.9329, would break the range."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/AUD 1.9980",
+     "conditions": [
+      "Australian unemployment at 5.0% or more on 21 January",
+      "A quarterly trimmed mean of 0.7% or less on 27 January",
+      "Or a risk sell-off that takes the VIX above 25"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/AUD 1.9220",
+     "conditions": [
+      "UK CPI at 3.3% or less with private pay growth below 3.0%",
+      "An Australian quarterly trimmed mean of 1.1% or more",
+      "The implied probability of a February BoE hike below 50%"
+     ]
+    }
+   },
+   "path_expectation": "We expect a slow drift lower inside the range, in steps set by the data. The first days of January should be thin, with spot holding around the lower half of the 1.9544-1.9702 zone unless the 6 January Australian CPI surprises. The UK releases on 19 and 20 January are the likeliest cause of a test of the 200-week average, at 1.9522 and rising, and then of the 1.9329-1.9423 support band. The Australian labour report on 21 January could reverse part of that within a day. The 27 January CPI decides whether the pair settles near 1.9500 or leaves the range. Because the long-term average will be close to 1.9560 by then, our base case has spot slipping slightly below it. We would not treat that alone as a trend change.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3, as a Bearish call, if: UK CPI prints 3.4% or less on 20 January and the Australian trimmed mean prints 1.0% or more on 27 January; or the implied probability of a February BoE hike falls below 60% while the June cash rate implied by futures rises above 4.80%",
+     "Increase to 4, as a Bearish call, if: both of those conditions are met and the pair records two consecutive daily closes below 1.9329",
+     "Increase to 3, as a Bullish call, if: Australian unemployment prints 5.0% or more on 21 January and the trimmed mean prints 0.7% or less on 27 January"
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if the implied probability of a February BoE hike rises above 95%, since this would weaken the rate argument behind the lean",
+     "Decrease to 1 if the June cash rate implied by futures falls below 4.60%, since this would weaken the rate argument behind the lean"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "71 pips (0.36%) to a short position, and a loss of the same size to a long",
+    "downside_case_loss": "Loss in the adverse tail: 409 pips (2.09%) for a short, 351 pips (1.79%) for a long",
+    "risk_reward_ratio": "0.17:1 for a short on the base case against its adverse tail; 1.17:1 for a long comparing tail with tail, with the base case against it",
+    "expected_value": "Base 50% × -71 pips = -35.5 pips; upside 25% × +409 pips = +102.3 pips; downside 25% × -351 pips = -87.8 pips; expected move -21 pips. After carry: about +32 pips for a short and -32 pips for a long.",
+    "asymmetry_assessment": "The asymmetry is negligible. The lean favours a lower pair, but the tails are close to equal and the upside tail is slightly longer. Trade plan: No position. An expected gain of 32 pips is less than a third of one average day's range (104 pips) and does not pay for the event risk. There is therefore no entry, target or stop. The levels to act on are the two range breaks above, and only alongside the data that would justify them. Sizing for readers with unavoidable exposure: a two-day adverse move of average size is 208 pips, or 1.1% of notional. Options imply a one-standard-deviation range of about 380 pips either side of spot over four weeks."
+   }
+  },
+  "strategic": {
+   "net_stance": "Neutral",
+   "conviction": 1,
+   "overall_confidence": 51,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": -1,
+     "confidence": 52,
+     "conf_adj_score": -0.52,
+     "weight": 0.24,
+     "weighted_contribution": -0.1248
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 1,
+     "confidence": 54,
+     "conf_adj_score": 0.54,
+     "weight": 0.1,
+     "weighted_contribution": 0.054
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.06,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 1,
+     "confidence": 58,
+     "conf_adj_score": 0.58,
+     "weight": 0.19,
+     "weighted_contribution": 0.1102
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.12,
+     "weighted_contribution": -0.0648
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 49,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 53,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0.0,
+     "weight": 0.03,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.09,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": -0.0254,
+   "score_interpretation": "A score of -0.0254 is Neutral and close to zero. It reflects a genuine conflict and not a lack of evidence: rates and guidance contribute -0.1896, while trade and growth contribute +0.1642.",
+   "rationale": "Four factors score over six months and they split evenly. Relative rates (0.24) and guidance (0.12) argue for a lower pair, while external balance (0.19) and growth (0.10) argue for a higher one, leaving a net score of -0.0254. The rate argument is about pricing. Market paths shrink the 85bp policy gap to about 22bp by June, and we expect 60bp, because the BoE majority describes one further hike and the RBA has given no signal of early cuts. The economic argument runs the other way. Australia faces a forecast fall in its terms of trade from a record current account deficit, and Westpac sees a contraction in the December quarter as more likely than not. Our standalone views are mildly Bearish on both currencies, and both rest partly on external deficits, so they offset each other in the cross. The two sides are also linked. If Australian growth fails as badly as the surveys suggest, the RBA will ease sooner and the rate argument will weaken with it. If inflation holds the RBA back, the growth argument loses its main route into the currency. The path of least resistance is a range, with the balance tipping after the February forecasts and the 3 March national accounts. The dated tests are 4 February (BoE report), 9 February (RBA statement), 3 March (Australian GDP), 18 March (BoE), 23 March (RBA) and 29 April (BoE report). Most of the bank forecasts we found place the pair higher by the end of 2027, and our growth and trade readings agree with that reasoning. We differ because the relative rate path they rely on is already priced. Conviction is 1 because modest changes in confidence on any of the four scoring factors would alter the sign.",
+   "g10_relative_ranking": "GBP/AUD ranks near the bottom of the strategic opportunity set because it pairs two currencies with external deficits and slow growth. Our currency rankings place sterling seventh and the Australian dollar ninth of eleven, a narrow gap. Short AUD/USD, short AUD/NOK and short EUR/GBP before the French vote each offer a clearer fundamental contrast.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "GBP/AUD 1.9550",
+     "timeframe": "By 2027-06-30 (about six months)",
+     "conditions": [
+      "Bank Rate at 4.25% with guidance that points to a plateau",
+      "The RBA on hold at 4.85% through 22 June",
+      "Australian growth near zero without a deep contraction",
+      "Iron ore between US$75 and US$95 a tonne"
+     ],
+     "path": "A move of -21 pips (-0.11%) from spot. The pair trades between 1.8904 and 2.0226. Two consecutive weekly closes above 2.0226, or two consecutive weekly closes below 1.8904, would break the range."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/AUD 2.0630",
+     "conditions": [
+      "A negative Australian December quarter on 3 March followed by an RBA cut on 4 May",
+      "Bank Rate at 4.50% by 29 April",
+      "Iron ore below US$75 a tonne"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/AUD 1.8700",
+     "conditions": [
+      "A BoE hold on 4 February and no hike by April",
+      "RBA forecasts that reject priced cuts, with the June cash rate implied by futures back at 4.85%",
+      "Or a UK fiscal credibility episode around the Spring Forecast"
+     ]
+    }
+   },
+   "path_expectation": "We expect a lower first quarter and a recovery in the second. The February forecast rounds are the main occasions for both rate curves to correct, and our estimate for the end of March is 1.9450. The 3 March national accounts mark the turn: a contraction would shift attention from what the RBA says to what it will have to do. From April the decline in Australia's terms of trade has more time to show in trade data, which should bring the pair back towards 1.9550. The support bands at 1.9131-1.9317 and 1.8904-1.9009 should slow declines, while the area from 1.9883 to 2.0226 should cap rallies. Volatility is likely to rise around February and March from a low starting point.",
+   "conviction_ladder": {
+    "current": 1,
+    "increase_conditions": [
+     "Increase to 2, as a Bearish call, if: the BoE holds on 4 February, or hikes while projecting inflation at or below 2% two years ahead, and the RBA on 9 February keeps its December 2027 trimmed mean forecast at 2.9% or higher",
+     "Increase to 2, as a Bullish call, if: Australian GDP is negative on 3 March and unemployment reaches 5.1% or more",
+     "Increase to 3, in either direction, if: the matching data condition is met and the pair records two consecutive weekly closes above 2.0226 or two consecutive weekly closes below 1.8904"
+    ],
+    "decrease_conditions": [
+     "No lower level applies: conviction is already at its minimum of 1",
+     "If neither set of conditions is met by 23 March, we would keep the Neutral view and narrow the range"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "21 pips (0.11%), effectively zero",
+    "downside_case_loss": "Loss in the adverse tail: 871 pips (4.45%) for a long, 1,059 pips (5.41%) for a short",
+    "risk_reward_ratio": "1.22:1 for a long comparing tail with tail; the base case adds nothing for either side",
+    "expected_value": "Base 50% × -21 pips = -10.5 pips; upside 25% × +1,059 pips = +264.8 pips; downside 25% × -871 pips = -217.8 pips; expected move +37 pips. After carry: holding to 30 June costs a long about 69 pips, which turns +37 pips into about -33 pips. A short nets about +33 pips.",
+    "asymmetry_assessment": "The asymmetry in spot terms slightly favours a higher pair, and the cost of carry removes it. Trade plan: No position, and therefore no entry, target or stop. The expected value of either side is under a third of one average day's range over a six-month holding period."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "No surveyed consensus for GBP/AUD was found. Four named banks give a range for the end of 2027: Bank of America about 2.15 and Crédit Agricole about 2.03 (both implied by their US dollar forecasts), UBS 2.07 (published for the pair) and Westpac about 1.92 (from its AUD/GBP forecast) [54]. Two further forecasts sit below spot. HSBC's year-ahead figure for the cross is 1.95, reported in the last days of December [62]. Commonwealth Bank's October round had 1.8551 for the close of 2027 [63], which is older and predates both December policy decisions. On this wider set of six the split is even, three above the 31 December close and three below. The majority for a higher pair mentioned in the strategic rationale holds only among the first four.",
+   "bank_consensus_forecast_source": "Bank of America, Crédit Agricole, UBS and Westpac, as named in an Exchange Rates UK report of 27 December 2026 [54]; HSBC [62] and Commonwealth Bank of Australia [63], as reported by Pound Sterling Live. The figures were not confirmed against the banks' own publications.",
+   "our_tactical_view": "Neutral with a slight downward lean over four weeks",
+   "our_strategic_view": "Neutral over one to six months, with opposing forces of similar size",
+   "divergence_direction": "Below most of the first four bank forecasts, three of which sit above the 31 December close, and closer in direction to Westpac; above Commonwealth Bank's October forecast for the end of June",
+   "divergence_magnitude": "In rate terms we expect about 38bp less convergence between the two policy rates by June than the market prices. In price terms: end of March, our 1.9450 against about 1.98 implied by Bank of America [54], about -350 pips; end of June, our 1.9550 against roughly 2.09 implied by Crédit Agricole [54], about -1,350 pips; end of June, our 1.9550 against 1.8507 from Commonwealth Bank in October [63], about +1,040 pips.",
+   "why_we_differ": "The case for a higher pair rests heavily on diverging policy: a BoE that keeps hiking and an RBA that cuts. We give more weight to how much of that is already in the two curves. The BoE majority describes one further increase, and the RBA has not ruled out a hike of its own. We agree with the banks on Australian growth and commodity income, which is why the verdict is Neutral and not Bearish. Other forecasters are divided on the same question. Rabobank, writing on 17 December, set its own 4.25% peak for Bank Rate against a market peak of 4.55% [64], which matches our reading of the UK leg. Against us on the Australian leg, Société Générale has the RBA easing as early as May and again in August [65].",
+   "payoff_if_right": "A reader who avoids a long position saves a carry cost of about 71bp a year on the futures roll and is not exposed if the February meetings disappoint the policy-divergence view.",
+   "risk_if_wrong": "If Australia contracts and the RBA cuts in May while the BoE reaches 4.50%, the pair would rise and a Neutral stance would miss the move. The 21 January labour report and the 3 March national accounts would be the early warnings. Our upside scenario puts the size of that missed move at about 1,060 pips."
+  },
+  "cross_horizon_consistency": {
+   "aligned": true,
+   "tactical_stance": "Neutral",
+   "strategic_stance": "Neutral",
+   "explanation": "Both horizons are Neutral, but for different reasons. Over four weeks few factors score, and the lean comes from rate pricing that January data can correct. Over six months four factors score and cancel, with rates and guidance set against trade and growth. The downward lean fades with time because Australia's external and growth problems build slowly.",
+   "inflection_point": "The period from 4 February to 3 March 2027, which contains the BoE report, the RBA forecasts and Australia's December-quarter national accounts.",
+   "trading_implication": "There is no fundamental case for a large position in either direction before February. Reassess after the 9 February RBA statement: resistance to priced cuts would favour a lower pair, while an opening to easing would bring the growth and trade case to the front."
+  },
+  "forward_vs_spot": {
+   "current_spot": 1.9571,
+   "forward_1m": "1.9582 (+11 pips, +0.06%); our expected rate 1.9500, edge against the forward -82 pips",
+   "forward_3m": "1.9606 (+35 pips, +0.18%)",
+   "forward_6m": "1.9640 (+69 pips, +0.35%)",
+   "expected_rate_3m": "1.9450",
+   "expected_rate_6m": "1.9550",
+   "edge_3m": "-156 pips. This is the widest gap, and is less than a quarter of the move that implied volatility treats as normal over that period (about 670 pips). That is consistent with a lean and not with a directional call.",
+   "edge_6m": "-90 pips. Our estimates sit below the forward at each tenor. Forwards imply that the pound appreciates at about 0.71% a year, which is the rate gap and not a forecast. These points are derived from the futures roll and are not dealer quotes."
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-06",
+   "event": "Australian monthly CPI, November",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Westpac looks for headline inflation of 4.4% and an unchanged trimmed mean of 3.8%. A trimmed mean of 4.0% or more would revive talk of a February RBA hike and lower the pair, while 3.6% or less would strengthen cut pricing and raise it.",
+   "priced_in": "Partially",
+   "citations": [
+    29
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "event": "Australian goods trade balance, November (expected date, not confirmed)",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "October's surplus was only A$1.5bn and iron ore prices weakened again afterwards. A surplus below A$1bn or an outright deficit would underline the gap between falling Australian export income and easing UK energy costs, which favours a higher pair.",
+   "priced_in": "Partially",
+   "citations": [
+    40,
+    41
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "event": "UK labour market data, September to November",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Private-sector regular pay growth had slowed to 3.0% and unemployment stood at 4.7% in the last release. Another soft pay figure would reduce the probability of a 4 February hike, which was 82% on 31 December, and lower the pair through UK short-dated yields.",
+   "priced_in": "Partially",
+   "citations": [
+    4,
+    21,
+    52
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "event": "UK CPI, December",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "We expect 3.4-3.6% after 3.6% in November, before the January rise in the energy price cap reaches the data. With most of a February hike priced, a soft print has more room to move sterling than a firm one, so the skew is towards a lower pair.",
+   "priced_in": "Partially",
+   "citations": [
+    4,
+    20,
+    52
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "event": "Australian labour force survey, December",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Unemployment was 4.8% in November with full-time jobs falling. A reading of 5.0% would pull RBA cuts forward and is the clearest near-term route to a higher pair. A fall to 4.7% or less would take easing out of the curve and lower it.",
+   "priced_in": "Partially",
+   "citations": [
+    28
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Australian CPI, December quarter",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "This is the most important Australian release before the RBA meets on 9 February. A quarterly trimmed mean of 1.0% or more would make a hike a live option and push the pair lower, while 0.7% or less would bring a March cut into view and lift it. Westpac expects 0.9%.",
+   "priced_in": "Partially",
+   "citations": [
+    11,
+    29
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "US Federal Reserve decision",
+   "expected_impact": "Neutral",
+   "which_leg_affected": "Both",
+   "rationale": "A 25bp hike was about 85% priced at the end of December and would weigh on both currencies. The effect on the cross depends on guidance: a pause signal should help the Australian dollar more because more shorts remain to be covered, while a hawkish message that hurts risk appetite would do the opposite.",
+   "priced_in": "Partially",
+   "citations": [
+    44,
+    55
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "event": "Bank of England decision with Monetary Policy Report",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Four members already favour 4.25%, so one switch would deliver the hike that is largely priced. A hold would lower the pair directly. A hike paired with forecasts that again show inflation below target on the market path would also disappoint, because it would point to a plateau and not a series.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "event": "Reserve Bank of Australia decision with Statement on Monetary Policy",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "A hold is the market's central case, so the forecasts carry the information. A lower exchange rate and a lower assumed rate path both raise the inflation track, which makes pushback against priced cuts more likely than endorsement. That would support the Australian dollar and lower the pair.",
+   "priced_in": "Partially",
+   "citations": [
+    9,
+    11,
+    13
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "event": "Australian GDP, December quarter",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "Growth slowed to 0.3% in the September quarter, and Westpac attaches a 60% probability to a negative result for this one. A contraction would bring the first RBA cut closer to May and widen the growth gap with the UK, which is the main strategic argument for a higher pair.",
+   "priced_in": "Partially",
+   "citations": [
+    27,
+    30
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "event": "China's National People's Congress opens",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Forecasters expect a growth target near 4.5% and measured policy support. A programme large enough to lift steel demand would raise iron ore and the Australian dollar and lower the pair. A repeat of December's incremental tone would leave the terms-of-trade case for a higher pair intact.",
+   "priced_in": "Partially",
+   "citations": [
+    53
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "Bank of England decision",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "There is no new forecast round at this meeting, so the vote and the wording carry the message. We expect Bank Rate at 4.25% at most and guidance that points to a pause, which would take later hikes out of the curve and weigh on the pair five days before the RBA meets.",
+   "priced_in": "Partially",
+   "citations": [
+    5,
+    6
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "event": "Reserve Bank of Australia decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Futures read on 1 January implied 4.81% after this meeting, or about 4bp of easing. It is the first decision after the national accounts, so a contraction on 3 March would make a cut plausible and lift the pair. A firm hold would support our view that easing is priced too early.",
+   "priced_in": "Partially",
+   "citations": [
+    10,
+    13
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "event": "Bank of England decision with Monetary Policy Report",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Bank of America and Nomura expect a second hike to 4.50% at this meeting, while Crédit Agricole and MUFG see 4.25% as the peak. We side with the lower path. A report that formalises a plateau would close much of the gap between the curve and the majority's language and lower the pair.",
+   "priced_in": "Partially",
+   "citations": [
+    5,
+    6,
+    19
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "UK CPI prints 3.4% or less on 20 January and the Australian quarterly trimmed mean prints 1.0% or more on 27 January",
+   "new_stance": "Bearish (tactical)",
+   "mechanism": "Both rate curves would correct against the pair within a week, removing BoE hikes and RBA cuts together.",
+   "monitor_indicator": "ONS and Australian Bureau of Statistics CPI releases",
+   "monitor_frequency": "Once each, in January",
+   "probability_pct": 10
+  },
+  {
+   "condition": "Australian unemployment reaches 5.0% or more on 21 January and the quarterly trimmed mean prints 0.7% or less on 27 January",
+   "new_stance": "Bullish (tactical)",
+   "mechanism": "The RBA easing we regard as premature would become justified, which removes the Australian share of the rate argument.",
+   "monitor_indicator": "Labour force survey and quarterly CPI",
+   "monitor_frequency": "Monthly and quarterly",
+   "probability_pct": 5
+  },
+  {
+   "condition": "The BoE holds on 4 February and the RBA on 9 February keeps its December 2027 trimmed mean forecast at 2.9% or higher",
+   "new_stance": "Bearish (strategic)",
+   "mechanism": "Both central banks would have rejected the convergence that markets price.",
+   "monitor_indicator": "The two decisions and forecast rounds",
+   "monitor_frequency": "Per meeting",
+   "probability_pct": 20
+  },
+  {
+   "condition": "Australian GDP contracts on 3 March and the June cash rate implied by futures falls below 4.50%",
+   "new_stance": "Bullish (strategic)",
+   "mechanism": "Growth and policy would then push the pair the same way instead of offsetting each other.",
+   "monitor_indicator": "National accounts and interbank futures",
+   "monitor_frequency": "Quarterly and daily",
+   "probability_pct": 25
+  },
+  {
+   "condition": "The market-implied policy gap for June widens from about -22bp to -45bp or beyond while the pair stays above 1.9329",
+   "new_stance": "Bullish (strategic)",
+   "mechanism": "The rate mispricing would have closed without lowering the pair, leaving the trade and growth factors (+0.1642) largely unopposed.",
+   "monitor_indicator": "BoE forward curve against Australian interbank futures",
+   "monitor_frequency": "Weekly",
+   "probability_pct": 15
+  },
+  {
+   "condition": "Iron ore trades below US$75 a tonne for ten sessions and UK wholesale gas falls below 130p a therm",
+   "new_stance": "Bullish (strategic)",
+   "mechanism": "Export income would fall on one leg while import costs eased on the other.",
+   "monitor_indicator": "Singapore front-month futures and UK day-ahead gas",
+   "monitor_frequency": "Daily",
+   "probability_pct": 10
+  },
+  {
+   "condition": "The pair records two consecutive daily closes above 1.9883 or two consecutive daily closes below 1.9329 (probability stated is for each side)",
+   "new_stance": "End of the tactical range view; the new stance would follow from which curve moved, not from the price break itself",
+   "mechanism": "A move of that size implies that one of the two rate curves has been repriced beyond our base case.",
+   "monitor_indicator": "GBP/AUD daily close",
+   "monitor_frequency": "Daily",
+   "probability_pct": 20
+  },
+  {
+   "condition": "The pair records two consecutive weekly closes above 2.0226 or two consecutive weekly closes below 1.8904 (probability stated is for each side)",
+   "new_stance": "End of the strategic range view",
+   "mechanism": "Either level lies outside the band that held our base case.",
+   "monitor_indicator": "GBP/AUD weekly close",
+   "monitor_frequency": "Weekly",
+   "probability_pct": 20
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "Implied probability of a BoE hike on 4 February",
+   "current_level": "82% (31 December)",
+   "confirms_if": "It stays between 60% and 95%",
+   "invalidates_if": "It falls below 50% (lower pair) or rises above 95% (removes the downward lean)",
+   "bilateral_importance": "The BoE meets five days before the RBA, so this sets the starting point for the relative story. Against the US dollar it competes with Fed pricing; here it acts almost alone on the sterling leg.",
+   "source": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-england-interest-rate-forecast",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "RBA cash rate implied after the 22 June meeting",
+   "current_level": "4.70% (1 January). For February alone, the exchange's own tracker showed just a 9% chance of a cut at the 29 December close [66]",
+   "confirms_if": "It stays between 4.60% and 4.80%",
+   "invalidates_if": "It falls below 4.50% (higher pair) or rises above 4.85% (lower pair)",
+   "bilateral_importance": "Australia is the only G10 market where the next move is priced as a cut, so this measure captures what separates the Australian dollar from sterling.",
+   "source": "https://rbaratewatch.com/outlook/2027/",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Two-year gilt yield minus two-year Australian yield",
+   "current_level": "About +14bp (gilt 4.72% on 31 December; Australia 4.583% on 23 December, an old reading)",
+   "confirms_if": "It holds between 0bp and +30bp",
+   "invalidates_if": "It falls below -10bp (lower pair) or rises above +40bp (higher pair)",
+   "bilateral_importance": "It is the market's net view of both central banks in one number, which neither currency's spread to the US provides.",
+   "source": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Australian quarterly trimmed mean",
+   "current_level": "1.0% q/q (September quarter; next release 27 January)",
+   "confirms_if": "It prints 0.8-1.0%",
+   "invalidates_if": "It prints 1.1% or more (lower pair) or 0.7% or less (higher pair)",
+   "bilateral_importance": "The release lands eight days before the BoE and thirteen before the RBA. It can move the Australian curve when the UK curve has no news to offset it.",
+   "source": "https://www.westpaciq.com.au/economics/2026/12/cpi-monthly-preview-15-december-2026",
+   "frequency": "Quarterly"
+  },
+  {
+   "indicator": "Iron ore, Singapore front-month futures",
+   "current_level": "US$83.60 a tonne (30 December)",
+   "confirms_if": "It trades between US$75 and US$95",
+   "invalidates_if": "It spends ten sessions below US$75 (higher pair) or above US$95 (lower pair)",
+   "bilateral_importance": "It moves Australian export income strongly and the UK hardly at all, so it passes into the cross without an offset.",
+   "source": "https://tradingeconomics.com/commodity/iron-ore",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "CFTC non-commercial net position in Australian dollars, relative to sterling",
+   "current_level": "-99,802 contracts in AUD against -8,437 in GBP (28 December)",
+   "confirms_if": "The Australian short stays between 70,000 and 130,000 contracts",
+   "invalidates_if": "It shrinks below 50,000 (the implied long in the pair is being closed) or grows beyond 150,000 (the trade is crowded again)",
+   "bilateral_importance": "The gap between the two shorts is the implied long in GBP/AUD. Either currency's position viewed alone would hide it.",
+   "source": "https://www.cftc.gov/dea/futures/deacmesf.htm",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "GBP/AUD daily close",
+   "current_level": "1.9571 (31 December), with the 200-week average at 1.9522",
+   "confirms_if": "Closes stay between 1.9329 and 1.9883",
+   "invalidates_if": "There are two consecutive daily closes above 1.9883 or two consecutive daily closes below 1.9329",
+   "bilateral_importance": "The cross has no listed options and no reported positioning of its own, so its closing price is the only direct evidence of demand for the pair.",
+   "source": "Daily closing prices used in this report",
+   "frequency": "Daily"
+  }
+ ],
+ "assumptions": [
+  "Price data: The report uses 130 weekday sessions of daily prices from 2026-07-03 to 2026-12-31. Spot is 1.9571 at the 31 December 2026 close, one calendar day before the valuation date, which is a public holiday. Moving averages and support and resistance zones are calculated over the full history of 4,963 weekday sessions from 2007-12-24 to 2026-12-31, equal to 1,019 weekly and 504 monthly observations. No weekend prices are included. Every level, distance and percentage is measured from that spot.",
+  "Zones: Support and resistance bands group past weekly and monthly turning points, and the touch count is the number of turning points in each. Distances run to the middle of the band.",
+  "Stances: The ten factors were judged on rates, data, policy communication, positioning and options evidence, without using the pair's recent trading or chart. The stance follows mechanically from the weighted score: Bullish at +0.10 or above, Bearish at -0.10 or below, and Neutral in between.",
+  "Pair chart reference: The pair's moving averages, support and resistance zones and recent structure inform the levels in this report and not the stance.",
+  "Factor 9 sources: No numbered citations; options figures are from exchange-listed contracts observed 30 December.",
+  "200-week average: The estimate that it meets spot in about five weeks assumes spot is unchanged and the average keeps rising at its current pace. The statement that spot has been above it for about seven weeks uses the same constant pace to work backwards, and is approximate.",
+  "BoE expectations: These combine swap-implied probabilities for 31 December with the Bank of England's forward curve of 17 December, the latest we had. The implied February probability rose after that date, so the curve may understate current pricing for June.",
+  "RBA expectations: These come from a model based on interbank futures, read on 1 January 2027. Other readings show a smaller chance of a February cut (6.8% on swaps for 31 December and 9% on the exchange's tracker for 29 December, against 14%), which indicates the uncertainty in these figures.",
+  "Bond yields: Year-end 10-year yields are indicative quotes. The two-year spread mixes a 31 December gilt yield with a 23 December Australian yield. Monthly average 10-year yields for November were available but are too old to describe current conditions and are not used.",
+  "Implied volatility: The three-month figure of 6.914% is an estimate, because no option is listed on this cross. It uses realised correlation in place of an implied one and tends to run low. The carry-to-volatility ratio of -0.12 inherits that uncertainty. No implied volatility percentile, risk reversal or option barrier level was found for the pair.",
+  "Forwards: Forward points are derived from the futures roll of 71.1bp, which combines the interest differential with a funding component that cannot be separated. It is not the policy-rate differential.",
+  "Bilateral trade: Figures are IMF goods data for 2025, and the two countries' records differ widely. Australia reports US$14.0bn of exports to the UK, while the UK reports US$4.8bn of imports from Australia. Differing treatment of gold shipped through London is a likely reason, but we have not confirmed it.",
+  "Australian data: The Australian Bureau of Statistics website was offline until 4 January 2027, so several figures are taken from bank research and news reports and not from the original releases.",
+  "Bank forecasts: Forecasts for the pair come from news reports naming each bank and were not checked against the banks' own publications. Two of the six are implied from US dollar forecasts. One comparison site also averages four providers it does not name on the page to reach 1.8942 for March [67]; we do not use that figure because its inputs cannot be checked.",
+  "Overlap: Relative rates and central bank guidance overlap as evidence. Counting both gives the downward argument more weight over six months than fully independent factors would.",
+  "Judgements: Probabilities for scenarios, invalidators, strikes, fiscal stress and rate decisions described as ours are judgements and are not market-implied. Dates for the UK Spring Forecast and the Australian federal budget are not confirmed.",
+  "Invalidators: None of the invalidator conditions had been met as of 31 December 2026.",
+  "Signposts: For a Neutral view, a reading inside the stated band confirms the thesis and a reading outside it points to a direction.",
+  "Formatting note: The report does not state the dates of the two base currency dossiers; the metadata dossier dates are set to the valuation date."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "Monetary Policy Summary and Minutes, December 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 2,
+   "title": "The Governor's interview transcript, 17 December 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 3,
+   "title": "Monetary Policy Report, November 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-report/2026/november/monetary-policy-report-november-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 4,
+   "title": "The Bank of England interest rate forecast (SONIA OIS-implied probabilities)",
+   "publisher": "BlueGamma",
+   "url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-england-interest-rate-forecast",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 5,
+   "title": "Yield curves: latest OIS and gilt yield curve data",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "Upcoming Monetary Policy Committee dates",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 7,
+   "title": "Minutes of the Monetary Policy Meeting of the Monetary Policy Board, 7-8 December 2026",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 8,
+   "title": "Media Conference, Monetary Policy Decision, 8 December 2026",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/speeches/2026/mc-gov-2026-12-08.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 9,
+   "title": "Statement on Monetary Policy, November 2026",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/publications/smp/2026/nov/pdf/statement-on-monetary-policy-2026-11.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 10,
+   "title": "RBA cash rate outlook 2027: expected rate after each meeting",
+   "publisher": "RBA Rate Watch",
+   "url": "https://rbaratewatch.com/outlook/2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 11,
+   "title": "RBA meeting February 2027: implied probabilities from ASX interbank futures",
+   "publisher": "RBA Rate Watch",
+   "url": "https://rbaratewatch.com/rba-meeting/february-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 12,
+   "title": "RBA Rate Odds: Meeting-by-Meeting Probabilities (Cash Rate Target)",
+   "publisher": "Rate Probability",
+   "url": "https://rateprobability.com/rba",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 13,
+   "title": "Monetary Policy Board meeting schedule 2027",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 14,
+   "title": "Statistical Table F2: Capital Market Yields, Government Bonds, daily",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 15,
+   "title": "United Kingdom 10-Year Government Bond Yield",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 16,
+   "title": "Australia 10-Year Government Bond Yield",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/australia/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "title": "All 35 economists see the RBA holding at 4.85% this week, with two cuts expected in 2027 (Reuters poll)",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/central-banks/all-35-economists-see-the-rba-holding-at-4-85-this-week-with-two-cuts-expected-in-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 18,
+   "title": "NAB tips 4 cuts in 2027, starting in May",
+   "publisher": "The Adviser",
+   "url": "https://www.theadviser.com.au/borrower/49400-nab-tips-4-cuts-in-2027-starting-in-may",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 19,
+   "title": "Bank Of England Forecast 2027: Will Rates Stop At 4.25%?",
+   "publisher": "Exchange Rates UK",
+   "url": "https://www.exchangerates.org.uk/news/48054/2026-12-27-bank-of-england-forecast-2027-will-rates-stop-at-4-25.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 20,
+   "title": "Consumer price inflation, UK: November 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 21,
+   "title": "Labour market overview, UK: December 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 22,
+   "title": "GDP quarterly national accounts, UK: July to September 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 23,
+   "title": "UK December flash services PMI 50.5 vs 52.9 expected",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/news/uk-december-flash-services-pmi-50-5-vs-52-9-expected/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 24,
+   "title": "Forecasts for the UK economy: a comparison of independent forecasts, December 2026",
+   "publisher": "HM Treasury",
+   "url": "https://assets.publishing.service.gov.uk/media/6b224f25963d6bb841d0c88b/Forecasts_for_the_UK_Economy_-_December_2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 25,
+   "title": "October 2026 CPI: inflation and fuel prices",
+   "publisher": "Commonwealth Bank of Australia",
+   "url": "https://www.commbank.com.au/articles/newsroom/2026/11/october-2026-cpi-inflation-fuel-prices.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 26,
+   "title": "Australian business activity falls at fastest pace since May 2020 as flash PMI hits 42.4",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/news/australian-business-activity-falls-at-fastest-pace-since-may-2020-as-flash-pmi-hits-42-4/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 27,
+   "title": "Australia's economy grows 0.3% in September quarter",
+   "publisher": "Bernama / Xinhua",
+   "url": "https://www.bernama.com/en/news.php?id=2642517",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 28,
+   "title": "Australia jobs data: unemployment rate 4.8%, expected 4.9%, prior 4.9%",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 29,
+   "title": "CPI monthly preview, 15 December 2026",
+   "publisher": "Westpac IQ",
+   "url": "https://www.westpaciq.com.au/economics/2026/12/cpi-monthly-preview-15-december-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 30,
+   "title": "Australia's economy losing momentum as Westpac tips negative GDP growth in December quarter",
+   "publisher": "The Nightly",
+   "url": "https://thenightly.com.au/business/australias-economy-losing-momentum-as-westpac-tips-negative-gdp-growth-in-december-quarter-c-23317371",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 31,
+   "title": "Traders in Financial Futures, futures only: Chicago Mercantile Exchange",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 32,
+   "title": "Commitments of Traders, futures only: Chicago Mercantile Exchange (legacy report)",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/deacmesf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 33,
+   "title": "Traders in Financial Futures, Australian dollar (CME), futures only",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?cftc_contract_market_code=232741&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=3",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 34,
+   "title": "Commitments of Traders legacy report, Australian dollar (CME), futures only",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?cftc_contract_market_code=232741&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=3&$select=report_date_as_yyyy_mm_dd,open_interest_all,noncomm_positions_long_all,noncomm_positions_short_all,comm_positions_long_all,comm_positions_short_all,change_in_noncomm_long_all,change_in_noncomm_short_all",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 35,
+   "title": "Australian Dollar Faces Weaker 2027 as Jobs Market Turns say Analysts",
+   "publisher": "Pound Sterling Live",
+   "url": "https://www.poundsterlinglive.com/aud/23904-australian-dollar-forecast-2027-labour-market-turning-point-pound-to-aud",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 36,
+   "title": "Australian Dollar Has Further to Fall Says J.P. Morgan",
+   "publisher": "Pound Sterling Live",
+   "url": "https://www.poundsterlinglive.com/aud/24034-australian-dollar-forecast-jp-morgan-bearish-rba-policy-mistake-pound-to-aud",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 37,
+   "title": "Direction of Trade Statistics: United Kingdom and Australia, goods, 2025",
+   "publisher": "International Monetary Fund",
+   "url": "https://data.imf.org/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 38,
+   "title": "Balance of payments, UK: July to September 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 39,
+   "title": "Australia's current account deficit widens to $37.7 billion in September quarter 2026",
+   "publisher": "IndexBox",
+   "url": "https://www.indexbox.io/blog/australias-current-account-deficit-widens-to-377-billion-in-september-quarter-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 40,
+   "title": "Australia's trade in goods account, October",
+   "publisher": "Westpac IQ",
+   "url": "https://www.westpaciq.com.au/economics/2026/12/australias-trade-in-goods-account-october/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 41,
+   "title": "Iron ore's four-year low prices a surplus worth under 1% of supply",
+   "publisher": "Crux Investor",
+   "url": "https://www.cruxinvestor.com/posts/iron-ores-four-year-low-prices-a-surplus-worth-under-1-of-supply",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 42,
+   "title": "Mid-Year Economic and Fiscal Outlook 2026-27",
+   "publisher": "Australian Treasury",
+   "url": "https://budget.gov.au/content/myefo/download/myefo-2026-27.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 43,
+   "title": "UK Natural Gas price",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/uk-natural-gas",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 44,
+   "title": "U.S. stocks sink as oil surges on reports of possible strikes on Iran",
+   "publisher": "Xinhua via The Star",
+   "url": "https://www.thestar.com.my/news/world/2027/01/01/us-stocks-sink-as-oil-surges-on-reports-of-possible-strikes-on-iran",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 45,
+   "title": "Trump says fresh strikes on Iran are not imminent but keeps military option open",
+   "publisher": "The Week",
+   "url": "https://www.theweek.in/news/middle-east/2027/01/01/trump-says-fresh-strikes-on-iran-are-not-imminent-but-keeps-military-option-open.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 46,
+   "title": "CBOE Volatility Index: VIX (VIXCLS)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2025-12-20",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 47,
+   "title": "Global investors stay bullish in December despite AI fears: BofA survey",
+   "publisher": "Reuters via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 48,
+   "title": "Real broad effective exchange rate for the United Kingdom (BIS series)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/data/RBGBBIS.txt",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 49,
+   "title": "Economic and fiscal outlook, October 2026",
+   "publisher": "Office for Budget Responsibility",
+   "url": "https://assets.publishing.service.gov.uk/media/6ae4a7a9ec36e258a1998484/economic-and-fiscal-outlook-october-2026-web-accessible.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 50,
+   "title": "Another ratings agency affirms Australia's AAA credit rating",
+   "publisher": "Treasurer of Australia",
+   "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/another-ratings-agency-affirms-australias-aaa-credit",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 51,
+   "title": "Secured Overnight Financing Rate data",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/8.json",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 52,
+   "title": "Release calendar",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/releasecalendar",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 53,
+   "title": "China: further policy support expected in 2027 - ABN AMRO",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/china-further-policy-support-expected-in-2027-abn-amro-202612171448",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 54,
+   "title": "Pound To Australian Dollar Outlook 2027: China Slowdown Tests 2.00 Forecasts",
+   "publisher": "Exchange Rates UK",
+   "url": "https://www.exchangerates.org.uk/news/48053/2026-12-27-pound-to-australian-dollar-outlook-2027-china-slowdown-tests-2-00-forecasts.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 55,
+   "title": "FOMC meeting calendars",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 56,
+   "title": "Australian Dollar Outlook: RBA, Fed and US CPI raise the stakes for AUD/USD",
+   "publisher": "StoneX",
+   "url": "https://www.stonex.com/en-gb/news-and-analysis/australian-dollar-outlook-rba-fed-and-us-cpi-raise-the-stakes-for-aud-usd-2026-12-06/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 57,
+   "title": "ICE BofA US High Yield Index Option-Adjusted Spread (BAMLH0A0HYM2)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2025-12-20",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 58,
+   "title": "GBP/AUD Week Ahead Forecast: Sterling Keeps the Edge (reporting UBS)",
+   "publisher": "Pound Sterling Live",
+   "url": "https://www.poundsterlinglive.com/aud/23880-pound-to-australian-dollar-week-ahead-forecast-uk-inflation-australian-jobs",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 59,
+   "title": "Year Ahead 2027",
+   "publisher": "UBS",
+   "url": "https://www.ubs.com/us/en/wealth-management/insights/market-news/article/_jcr_content.503631324.file/PS9jb250ZW50L2RhbS9pbXBvcnRlZC9jaW9yZXNlYXJjaC9wZGYvNDAvMjUvMjcvNS80MDI1Mjc1L2VuLzQwMjUyNzUucGRm/4025275.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 60,
+   "title": "UK government launches Supers Unit to attract Australian pension investment",
+   "publisher": "Pensions Expert",
+   "url": "https://www.pensions-expert.com/defined-contribution/uk-government-launches-supers-unit-to-attract-australian-pension-investment/70222.article",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 61,
+   "title": "Australian GDP Slows Despite AI Boom, GBP/AUD and EUR/AUD Eye Upside",
+   "publisher": "FOREX.com",
+   "url": "https://www.forex.com/en-us/news-and-analysis/australian-gdp-slows-despite-ai-boom-gbp-aud-and-eur-aud-eye-upside/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 62,
+   "title": "Australian Dollar: HSBC Warns on \"Stagflationary Scenario\"",
+   "publisher": "Pound Sterling Live",
+   "url": "https://www.poundsterlinglive.com/aud/24097-australian-dollar-forecast-2027-hsbc-stagflation-rba-rate-cuts-pound-to-aud",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 63,
+   "title": "Australian Dollar Forecasts Raised at CBA",
+   "publisher": "Pound Sterling Live",
+   "url": "https://www.poundsterlinglive.com/aud/23723-australian-dollar-forecasts-raised-at-cba-pound-to-aud-upside-limited",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 64,
+   "title": "Bank of England: Final rate hike expected in February - Rabobank",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/bank-of-england-final-rate-hike-expected-in-february-rabobank-202612171908",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 65,
+   "title": "Australian Dollar: What RBA cuts and Fed hikes in 2027 could mean for the Aussie",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/aud-usd-price-annual-forecast-australias-fading-yield-advantage-threatens-further-losses-in-2027-202612171703",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 66,
+   "title": "RBA Rate Tracker",
+   "publisher": "ASX",
+   "url": "https://www.asx.com.au/markets/trade-our-derivatives-market/futures-market/rba-rate-tracker",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 67,
+   "title": "Pound to Australian Dollar Forecast",
+   "publisher": "Exchange Rates UK",
+   "url": "https://www.exchangerates.org.uk/currency-forecasts/pound-to-australian-dollar-forecast",
+   "date_accessed": "2027-01-01"
+  }
+ ]
+}

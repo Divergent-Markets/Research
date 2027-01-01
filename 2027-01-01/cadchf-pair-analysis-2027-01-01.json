@@ -1,0 +1,1645 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "CADCHF",
+  "base_currency": "CAD",
+  "quote_currency": "CHF",
+  "valuation_date": "2027-01-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "2027-01-01",
+  "quote_dossier_date": "2027-01-01"
+ },
+ "pair_convention": {
+  "spot_reference": "CAD/CHF 0.60451",
+  "spot_explanation": "CAD/CHF at 0.60451 (close of 31 December 2026) means 1 CAD = 0.60451 CHF. Rising = CAD strengthening vs CHF. Falling = CAD weakening vs CHF. One pip is 0.0001.",
+  "bullish_means": "pair RISES (CAD strengthens vs CHF)",
+  "bearish_means": "pair FALLS (CAD weakens vs CHF)",
+  "base_dossier_tactical_stance": "Bearish CAD, conviction 3 (standalone score -0.2703)",
+  "quote_dossier_tactical_stance": "Bearish CHF, conviction 2 (standalone score -0.2368)"
+ },
+ "executive_summary": "CAD/CHF closed 2026 at 0.60451 francs per Canadian dollar, its highest close in 52 weeks, after gains of 1.30% over one month, 3.77% over three months and 5.97% over six months. The tactical stance is Neutral, conviction 1: we expect the pair near 0.6030 on 29 January, which is where the forward already sits, and we offer no four-week position. The strategic stance is Bearish, conviction 2, with a target of 0.5950 by 31 March. The dominant story has been carry, with the Bank of Canada at 2.75%, the SNB at 0% and a 275bp gap that pays holders of the pair. Each currency looks weak against its peers, but over the longer window the two views stop cancelling: Switzerland runs a surplus of about 6.7% of GDP against roughly 0.5% for Canada, and the SNB has reasons to tighten while the Bank of Canada appears finished. The chart disagrees with that view, since the pair sits above its 50-, 100- and 200-day averages, so we want to sell a rally to 0.6070-0.6100 after Canadian inflation on 18 January and not the year-end close. A short pays about 43 pips of carry over three months, which takes almost half of the 95-pip base-case decline from spot. A signed US-Canada tariff agreement is the main threat, and two consecutive daily closes above 0.6150 end the bearish view.",
+ "market_context": {
+  "spot": 0.60451,
+  "performance_1m": "+1.30%",
+  "performance_3m": "+3.77%",
+  "performance_6m": "+5.97%",
+  "performance_1y": "+4.84%",
+  "range_52w_low": 0.56016,
+  "range_52w_high": 0.60556,
+  "range_52w_percentile": 98,
+  "valuation_assessment": "The Canadian dollar is cheap against the franc on purchasing power parity. OECD 2025 parities imply fair value of 0.7978, so spot is 24% below it, or equivalently the franc is about 32% expensive. That gap has persisted for years and gives no timing signal. Real effective rates are less extreme: Canada's BIS index was 95.03 in October 2026, its lowest monthly reading since at least January 2024, while Switzerland's was 99.30 in November, at the 53rd percentile of ten years. The current level prices steady carry, a Canadian rate that still drifts up to 2.90% after 3 March and no franc demand from Swiss savings returning home.",
+  "positioning": {
+   "base_cftc_net": "Non-commercial net short 141,473 CAD contracts on 28 December 2026 (72% of the record short; about 44% of open interest)",
+   "base_cftc_percentile": 18,
+   "quote_cftc_net": "Non-commercial net short 20,361 CHF contracts on 28 December 2026 (41% of the record short; about 21% of open interest; smaller than 85% of the past year's readings)",
+   "quote_cftc_percentile": 85,
+   "net_pair_implication": "Speculators are short both legs. As a share of open interest the shorts are about 44% and 21%, so the implied position in the cross is modestly short CAD/CHF. Fund managers do not agree on which of the two currencies to borrow. The franc was the choice of Russell Investments and Allianz Global Investors in September, whereas the Canadian dollar made JPMorgan's list beside the krona [50]. Official holdings add little: Canadian dollars were 3% of SNB reserves at the end of September [40], or roughly CHF 23bn on November's reserve total, so SNB foreign currency sales would reach this pair mainly through a stronger franc and not through direct selling of Canadian assets. Direct investment is small too, with a Swiss stock in Canada of just under CHF 17bn at the end of 2024 [46].",
+   "crowding_assessment": "The pair is not crowded as a pair; the crowding is in the Canadian dollar leg."
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_up",
+   "support_levels": [
+    0.56404,
+    0.58846,
+    0.58022,
+    0.57392
+   ],
+   "resistance_levels": [
+    0.65099,
+    0.61965,
+    0.63253,
+    0.6382
+   ],
+   "key_moving_averages": "All averages are simple averages of trading-day closes, and the daily ones are stacked in rising order beneath spot: the 50-day at 0.59306 (spot 114 pips or 1.9% above), the 100-day at 0.58895 (156 pips or 2.6% above) and the 200-day at 0.58083 (237 pips or 4.1% above). The 200-week average is the main structural obstacle. It stands at 0.61716, 126 pips above spot, and the pair has not closed above it for 216 weeks. It is also falling by about 5.4 pips a week, so it would reach the current spot in about 24 weeks, around mid-June, without any move in price. On that slope it will be near 0.6150 at the end of January and 0.6102 at the end of March. A rally therefore meets this line sooner each week, which favours selling strength over selling the current level.",
+   "chart_pattern": "The trend is up. The chart shows a breakout above the September and October highs near 0.5915-0.5930 followed by a narrow pause between 17 and 30 December. The structure shows higher lows (0.57893 on 2 October, 0.57943 on 10 November, 0.59545 on 10 December) and higher highs (0.59152 on 17 September, 0.59295 on 29 October, 0.60556 on 31 December). Resistance zones ranked by touches, with distance measured to the middle of each band: 0.64798-0.65400 (6 touches, 465 pips, +7.69%); 0.61820-0.62110 (4 touches, 151 pips, +2.50%); 0.62955-0.63550 (4 touches, 280 pips, +4.63%); 0.63680-0.63960 (2 touches, 337 pips, +5.57%). Support zones ranked the same way: 0.56198-0.56610 (6 touches, 405 pips, -6.69%); 0.58684-0.59008 (4 touches, 161 pips, -2.66%); 0.57811-0.58232 (4 touches, 243 pips, -4.02%); 0.57167-0.57617 (3 touches, 306 pips, -5.06%). The six-touch bands at 0.5620-0.5661 and 0.6480-0.6540 mark the outer limits of the past three years and are a different class of level from the rest. Within reach over three months, the four-touch bands at 0.6182-0.6211 and 0.5868-0.5901 matter most. The two-touch band at 0.6368-0.6396 is weak evidence. The round number 0.6000 held on every close from 10 December. A normal day is 27 pips on the 14-day average true range.",
+   "psychological_levels": [
+    0.6,
+    0.61
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": 5.93,
+   "iv_3m": 5.77,
+   "iv_percentile": null,
+   "rv_1m": 4.8,
+   "rv_vs_iv": "Realised volatility is 4.80% over 20 days and 5.32% over 60 days. Implied exceeds 20-day realised by at least 1.1 points and the three-month figure exceeds 60-day realised by at least 0.4 points, which is a modest premium ahead of the January events. Implied volatility has to be estimated, because no option is listed on the cross: CME options on the two currencies are combined with their realised correlation. Such estimates tend to run low, so each is a floor.",
+   "risk_reversals": "Risk reversals exist only for the two dollar pairs: -0.71 for USD/CHF, favouring franc calls, and -0.02 for Canadian dollar futures at about 37 days on 30 December. No implied volatility percentile, option barrier or dealer quote for the cross was available.",
+   "vol_term_structure": "The term structure is almost flat: estimated implied volatility is 5.93% at about 37 days, 5.77% at about 100 days and 5.72% at about 190 days, observed 30 December.",
+   "vol_regime": "Low volatility with a steady trend"
+  },
+  "recent_regime": "CAD/CHF has risen because the franc fell faster than the Canadian dollar, not because the Canadian dollar was strong. In December the US dollar gained 1.62% against the Canadian dollar and 2.94% against the franc. The Bank of Canada raised its rate to 2.75% on 9 December and the SNB held at 0% a day later, which widened the carry on offer. From 17 to 30 December the pair closed between 0.6004 and 0.6028, then added 24 pips on the final day of the year in holiday trading. The 52-week intraday range is 0.56016 to 0.60556, and the high was set on the last day of the year. Spot is at the 100th percentile of the 52-week closing range and the 98th percentile on an intraday basis. Measured from the 30 November close of 0.58943, the December gain was 2.56%, and almost half of it came in the first two sessions of the month.",
+  "citations": [
+   "https://www.thestar.com.my/business/business-news/2026/09/17/carry-traders-eye-franc-and-krona-as-yens-funding-appeal-ebbs",
+   "https://www.snb.ch/en/the-snb/mandates-goals/investment-assets/reserves-bonds",
+   "https://www.eda.admin.ch/en/bilateral-relations-switzerland-canada"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 2.75,
+  "quote_policy_rate": 0.0,
+  "rate_differential_bps": 275,
+  "annualised_carry_bps": 285.8,
+  "pair_3m_iv": 5.765,
+  "pair_3m_iv_source": "Triangle estimate derived from CME options on CAD and CHF futures at 99.7 days, observed 30 December 2026, using a realised correlation of 0.68 between the two legs because no option is listed on CAD/CHF. This method tends to understate volatility, so the figure is a floor.",
+  "carry_to_vol_ratio": 0.48,
+  "carry_regime": "carry working",
+  "breakeven_move": "The breakeven for a long is a fall of 13 pips over four weeks, 43 pips over three months and 86 pips over six months. A short needs a decline larger than those figures before it earns anything.",
+  "forward_points": {
+   "1m": "-14.4 pips (outright 0.6031; carry 0.24% of spot)",
+   "3m": "-43.2 pips (outright 0.6002; carry 0.71% of spot)",
+   "6m": "-86.4 pips (outright 0.5959; carry 1.43% of spot)"
+  },
+  "carry_assessment": "The policy gap is 275bp in favour of long CAD/CHF. The futures roll, which is what a rolled position actually earns or pays, was 285.8bp a year on 30 December; it includes any cross-currency basis and is not the same thing as the policy gap. Against estimated three-month implied volatility of 5.765% the carry-to-volatility ratio is 0.48 (0.477 unrounded, which corresponds to the 275bp policy gap), and because the volatility figure is a floor the ratio is a ceiling. Daily yields for 30 December give a two-year gap of 295bp (3.23% against 0.284%) and a ten-year gap of 313bp (3.72% against 0.593%). The forwards are derived from the futures roll and are not dealer quotes. Carry is working: a long position gained 4.84% in spot over the year and was paid to hold."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.27,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.27,
+   "weight_adjustment_reason": "Adjusted from 0.24 on both horizons. Raised by 0.03 on both horizons because the 275bp policy gap is above the 200bp mark at which carry becomes a main driver of a pair, and the franc is the lowest-yielding currency in the G10.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 55,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Canada's policy rate of 2.75% sits 275bp above the Swiss rate of 0%, so a holder of the pair is paid to wait. That gap does not change inside four weeks on our view: we expect a Bank of Canada hold on 27 January, and the SNB has no decision until 18 March. The unpriced part leans slightly the other way. Futures observed on 30 and 31 December put the Canadian rate at 2.90% after 3 March and about 12.5bp of Swiss tightening after 18 March, an implied gap near 277.5bp. We expect no Canadian hike and give the SNB a 35% chance of moving, which is a gap near 266bp. A shortfall of about 11bp is too small to outweigh steady carry, and steady carry is already known to everyone, so the two cancel.",
+    "key_bilateral_metrics": [
+     "Policy rates: Bank of Canada 2.75%, SNB 0.00%; gap 275bp (late December 2026)",
+     "Implied Canadian rate 2.81% after 27 January and 2.90% after 3 March (observed 31 December)",
+     "Implied SNB tightening of 12.5bp, a 50% chance of a hike, for 18 March (observed 30 December)",
+     "10-year yields, November 2026 monthly average: Canada 3.72%, Switzerland 0.58%; gap 314bp",
+     "Futures roll premium of 285.8bp a year, which includes any cross-currency basis (observed 30 December)"
+    ],
+    "what_is_priced": "A January hold in Canada and the current carry are fully priced. The roughly 15bp of Canadian tightening still priced by 3 March looks too high, and the coin-toss odds of a March SNB hike look about 4bp too high.",
+    "citations": [
+     1,
+     3,
+     20,
+     21,
+     31
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Over one to three months the direction of the gap turns against the pair while its level still supports it. Canada has probably finished: 2.75% is the middle of the Bank's neutral range and core inflation is at or below target. Switzerland has not started, and futures observed on 30 December imply a rate of 0.385% after its 24 June assessment. On our path the gap is still 275bp after 18 March and narrows to 250bp by late June, with one Swiss hike and none in Canada. Most of that narrowing is already in Swiss pricing, and we expect less from the SNB than the market does. Our lower Canadian path and our lower Swiss path therefore largely offset each other. The dates that settle it are 3 March for Canada and 18 March for Switzerland.",
+    "key_bilateral_metrics": [
+     "Our gap path: 275bp now, 275bp after 18 March, 250bp after 24 June",
+     "Implied SNB rate 0.385% after 24 June (observed 30 December); our base case is 0.25%",
+     "Bank of Canada neutral range 2.25-3.25%, midpoint 2.75%",
+     "Forecasts for the Canadian rate by mid-2027 span 2.75% to 3.50%"
+    ],
+    "what_is_priced": "The start of Swiss tightening by June is more than fully priced, and one to two further Canadian hikes are priced over two years. We expect less than the market from both banks, which leaves little net mispricing in the gap.",
+    "citations": [
+     1,
+     2,
+     3,
+     16,
+     20,
+     21
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is five points lower strategically because decisions on 3 March, 18 March and 28 April can each move the gap, whereas only the Bank of Canada decides inside four weeks.",
+   "carry_analysis": {
+    "reference": "See bilateral_carry_analysis. Annualised carry is 275bp on policy rates and 285.8bp on the futures roll. The three-month implied volatility of 5.765% is an estimate derived from CME options on CAD and CHF futures at 99.7 days, observed 30 December 2026. The carry-to-volatility ratio is 0.477. Carry favours long CAD/CHF.",
+    "note": "The volatility estimate uses a realised correlation of 0.68 between the two legs because no option is listed on CAD/CHF. This method tends to understate volatility, so treat the figure as a floor; the ratio of 0.48 is therefore a ceiling. The regime depends on calm markets and on the SNB staying at zero. On the futures roll, carry covers a fall in the pair of about 0.22% over four weeks, 0.71% over three months and 1.43% over six months. A bearish view has to beat those figures before it earns anything."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 48,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The two economies are surprising in opposite directions. Canadian inflation dropped to 2.4% in November, 0.2 points under consensus, with CPI-trim at 1.7%. Fourth-quarter growth is tracking 0-0.5% annualised, below the 0.8% the Bank of Canada projected. Swiss output was 2.5% higher than a year earlier in the third quarter, and activity releases have beaten forecasts, while core inflation of 0.6% remains low. The transmission runs mainly through Canadian front-end yields. The labour report on 8 January and the CPI report on 18 January come before the 27 January decision, and we expect 6.5% unemployment and 2.3% inflation. Swiss CPI on 5 January should land near 1.3-1.4%, in line with expectations, so the surprise risk sits with Canada.",
+    "key_bilateral_metrics": [
+     "Headline CPI, November 2026: Canada 2.4% (3.1% in October), Switzerland 1.4% (1.5% in October)",
+     "Core CPI, November 2026: Canada CPI-trim 1.7%, Switzerland 0.6%",
+     "GDP year on year, third quarter 2026: Canada 1.6%, Switzerland 2.5% adjusted for sport events",
+     "Canadian GDP flash for November: -0.1% after +0.2% in October",
+     "Unemployment, November 2026: Canada 6.4%, Switzerland 3.1% on the registered measure"
+    ],
+    "what_is_priced": "The November inflation miss is in the price. A second soft print on 18 January is not: about 15bp of Canadian tightening was still priced by 3 March on 31 December, and a 2.3% reading would remove much of it.",
+    "citations": [
+     4,
+     5,
+     6,
+     7,
+     32,
+     36
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 44,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Canada enters 2027 with spare capacity and a weak hand-off from the fourth quarter. We expect growth of 1.2-1.5% this year, short of the Bank of Canada's 2.0% projection, as housing turns down and the tariff burden rises. Swiss growth of about 1.5-1.7% is steadier, and manufacturing is expanding outside pharmaceuticals. The offset is Swiss inflation, which the SNB expects to fall to 0.8% by the third quarter, limiting how far Swiss rates can rise. The growth gap therefore favours the franc while the inflation path caps the benefit. The next formal test is the Bank of Canada's 28 April report, which brings the second forecast revision since October. Confidence is modest because higher producer prices could still feed into Canadian core inflation.",
+    "key_bilateral_metrics": [
+     "2027 growth projections: Bank of Canada 2.0% for Canada, SNB about 1.5% for Switzerland; our Canadian view is 1.2-1.5%",
+     "Bank of Canada output gap estimate for the third quarter: -1.25% to -0.25%",
+     "SNB inflation forecast: 1.3% in the first quarter of 2027, 0.8% from the third",
+     "Bank of Canada 2027 inflation projection from October: 3.1%"
+    ],
+    "what_is_priced": "Canadian yields still allow for one to two hikes over two years, which does not fit growth below the official projection. Swiss pricing of about two hikes by December 2027 is broadly consistent with the data.",
+    "citations": [
+     3,
+     5,
+     6,
+     16,
+     36
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish. Confidence slips from 48 to 44 because a longer window gives cost pass-through time to lift Canadian core inflation and gives falling Swiss inflation time to weaken the case for SNB hikes.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.12,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": "Adjusted from 0.10 and 0.05. Raised by 0.02 on both horizons because the pair sets a commodity-linked currency against a traditional haven that is also the G10's cheapest funding currency, so a volatility shock reaches it through two routes.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Markets ended the year calm, which normally helps a pair that earns carry against a haven currency. The VIX closed at 16.82 on 30 December, below its 2026 average of 18.70. Credit is less relaxed: the US high-yield spread of 356bp is close to the top of its 2026 range. The usual haven reflex has also weakened, because the 2026 shocks were about oil and interest rates and sent investors to the dollar instead of the franc. A new strike on Iran would lift oil and so help Canada against Switzerland. A credit accident in technology would do the opposite by forcing franc-funded positions to close. With a calm base case and tails pointing in different directions, sentiment gives no four-week signal.",
+    "key_bilateral_metrics": [
+     "VIX 16.82 on 30 December 2026; 2026 closing range 14.21-35.89",
+     "US high-yield spread 356bp on 30 December; 2026 range 260-391bp",
+     "Brent crude $90.33 on 31 December, up 7% on the day on Iran reports"
+    ],
+    "what_is_priced": "Equity volatility prices a quiet January, and we agree with that base case. Wider credit spreads show some caution remains, but not enough to establish a direction for the pair.",
+    "citations": [
+     18,
+     23,
+     24
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Over one to three months the risk picture is two-sided for this pair. A soft landing with falling volatility would keep the franc in use as a funding currency and support the pair. A second leg of November's technology sell-off would raise volatility and unwind that funding, which hurts it. Canada has little direct exposure to the technology sector, so a sell-off confined to that sector would damage Canadian assets less than a broad recession scare. The type of shock therefore matters more than its size: oil shocks favour Canada, while growth and credit shocks favour Switzerland. European political stress is a separate haven channel and is counted under event risk, so that it is not scored twice. Nothing in current pricing separates these outcomes clearly enough for a stance.",
+    "key_bilateral_metrics": [
+     "VIX 16.82 on 30 December after a 2026 closing high of 35.89 on 20 November",
+     "US high-yield spread 356bp on 30 December, 35bp inside its 15 December peak",
+     "Estimated CAD/CHF implied volatility at about 100 days: 5.77% (observed 30 December; a floor)"
+    ],
+    "what_is_priced": "Low implied volatility treats November's sell-off as a one-off. We see some risk of a repeat, but its effect on the pair depends on the cause, so we claim no edge.",
+    "citations": [
+     23,
+     24
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is four points lower strategically because a longer window leaves more time for a credit or technology shock, which would turn the factor Bearish.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.06,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 42,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Speculators are short both currencies, but the Canadian short is much the heavier. The non-commercial position of 28 December was short 141,473 Canadian dollar contracts, 72% of its record, against 20,361 franc contracts, 41% of the franc record. As a share of open interest the shorts are about 44% and 21%. The Canadian position was also built quickly, more than doubling during December, and asset managers hold most of the increase. That leaves more covering to come in the Canadian dollar if news improves. The clearest trigger is a US-Canada tariff deal, which would affect only one side of this pair. Securities flows point the same way, with a net C$45.7bn entering Canada in October. Confidence is limited because shorts can persist without a trigger.",
+    "key_bilateral_metrics": [
+     "Non-commercial net, 28 December 2026: CAD -141,473 contracts, CHF -20,361 contracts",
+     "Share of record short: CAD 72%, CHF 41%",
+     "Asset managers, 28 December: CAD -98,647 contracts, CHF -26,131 contracts",
+     "Leveraged funds, 28 December: CAD -58,220 contracts, CHF -15,137 contracts",
+     "Canada net portfolio inflow, October 2026: C$45.7bn"
+    ],
+    "what_is_priced": "Option skew on the Canadian dollar was flat on 30 December, so the market charges nothing extra for a short squeeze. Franc skew already favours franc strength against the dollar, so covering risk is better recognised on that side.",
+    "citations": [
+     8,
+     9,
+     19
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Beyond the next month the positioning advantage fades, because the most likely trigger helps both currencies. An end to Federal Reserve hikes would prompt covering in Canadian dollar and franc shorts together, leaving the cross little changed. Canada has the larger short and strong bond inflows, although currency hedging by its pension funds offsets part of those flows. Switzerland has an official channel that Canada lacks. The SNB dropped its reference to an increased willingness to intervene in September, and its chairman has stressed that it sells foreign currency as well as buying it. That makes official support for the franc more plausible than official resistance to it. We treat these forces as roughly equal over one to three months.",
+    "key_bilateral_metrics": [
+     "Foreign purchases of Canadian securities, January-October 2026: C$210.2bn (C$114.3bn a year earlier)",
+     "SNB currency transactions: net purchases of CHF 3,940m, CHF 1,437m and then net sales of CHF 13m in the first three quarters of 2026",
+     "SNB foreign currency sales in 2022-23: CHF 160bn"
+    ],
+    "what_is_priced": "Markets appear to treat both shorts as safe to hold for carry. A Fed pause would challenge both at once, so the mispricing is in the dollar more than in this cross.",
+    "citations": [
+     8,
+     9,
+     12,
+     19,
+     34
+    ]
+   },
+   "horizon_split": "Tactical is Bullish because the near-term trigger, a tariff deal, would squeeze only Canadian dollar shorts. Strategic is Neutral because the likeliest later trigger, an end to Fed hikes, would squeeze both shorts, and the SNB could add franc demand.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Short both legs, with the Canadian side more crowded. The implied position in the cross is modestly short CAD/CHF and therefore mildly supportive of the pair.",
+     "unwind_trigger": "A signed US-Canada interim agreement that suspends the higher auto duty, or a Bank of Canada on 27 January that keeps the door open to further hikes.",
+     "historical_analogue": "No documented positioning-driven reversal specific to CAD/CHF was found. The nearest reference is the franc carry unwind of August 2024, which followed a record non-commercial franc short of 49,793 contracts.",
+     "contrarian_case": "The crowd is short the Canadian dollar on tariffs and a cautious central bank. Both are well known, the December build was fast, and weekly selling had slowed to 2,789 contracts by 28 December. Good news would meet few remaining sellers and many accounts needing to buy."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Broadly balanced. Both currencies are funded shorts against the dollar and would probably be covered together when US rate expectations peak.",
+     "unwind_trigger": "A Federal Reserve signal that hikes are over, an SNB hike on 18 March, or evidence that the SNB is selling foreign currency.",
+     "historical_analogue": "August 2024 shows that franc shorts can unwind quickly when volatility rises. Today's franc short is less than half the size it was then.",
+     "contrarian_case": "The franc is widely used for funding because its rate is zero. That makes it vulnerable once the SNB starts to move, because Switzerland also runs a large external surplus. A crowd that earns carry steadily can lose several months of it in one week of franc strength."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.16,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Switzerland's external surplus is far larger than Canada's, but surpluses of this kind rarely move a pair within a month. Oil matters more at this horizon, and it is pulling the other way. Brent closed the year at $90.33 after a 7% jump on Iran reports, which helps an exporter such as Canada and costs an importer such as Switzerland. Canada's gain is diluted by the discount on its heavy crude, last assessed at $22.40 below the US benchmark on 11 December. Direct trade gives no usable signal either, because the two countries' figures disagree on which of them runs the surplus. Canada's November trade report on 7 January is expected to show a surplus near C$4bn. The Swiss surplus and the oil bounce leave the factor balanced for four weeks.",
+    "key_bilateral_metrics": [
+     "Current account, third quarter 2026: Canada +C$4.5bn, Switzerland +CHF 20.3bn",
+     "Brent $90.33 and WTI $80.87 at the 31 December settlement",
+     "IMF 2025 goods trade as reported by Canada: exports $1.8bn, imports $8.0bn, balance -$6.2bn",
+     "IMF 2025 goods trade as reported by Switzerland: imports from Canada $9.9bn, exports to Canada $5.4bn"
+    ],
+    "what_is_priced": "The year-end oil jump put a war premium back into crude. We do not expect it to build or vanish decisively within four weeks without a US decision on Iran.",
+    "citations": [
+     10,
+     11,
+     18,
+     35,
+     41
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 56,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "This is the clearest gap between the two currencies. Switzerland's surplus over the last four quarters was CHF 58.7bn, about 6.7% of GDP, while Canada's latest quarterly surplus is worth roughly 0.5%. Swiss residents also hold net foreign assets of CHF 1,162bn, a source of franc demand when overseas returns stop improving. Canada's balance is likely to shrink as oil declines: the US energy agency expects Brent to average $85 this year and $77 by the fourth quarter. Higher US duties on cars add to that pressure, since the United States buys 68% of Canadian exports. The same fall in oil would reduce the Swiss import bill. The constraint is timing, because Swiss savings have been flowing abroad in search of yield.",
+    "key_bilateral_metrics": [
+     "Current account share of GDP: Switzerland about 6.7% over four quarters, Canada about 0.5% in the third quarter (our estimate)",
+     "Swiss net international investment position: CHF 1,162bn at the end of September 2026",
+     "US energy agency Brent forecast, December 2026: $85 average for 2027, $77 in the fourth quarter",
+     "Canadian terms of trade: -0.5% in the third quarter of 2026"
+    ],
+    "what_is_priced": "The size of the Swiss surplus is known, but the market treats it as fully offset by capital outflows. We think that offset shrinks as foreign rate cycles mature and the SNB nears its first hike, and the exchange rate does not yet allow for that.",
+    "citations": [
+     10,
+     11,
+     13,
+     17
+    ]
+   },
+   "horizon_split": "Neutral turns to Bearish as the window lengthens. An oil bounce can offset the Swiss surplus for a few weeks, but over several months the surplus accumulates while the expected oil decline and higher US duties reduce Canada's.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "Canada is a net energy exporter with strong positive exposure to oil. It also exports gold, a smaller influence on the currency.",
+    "quote_commodity_profile": "Switzerland imports its oil and gas, so higher energy prices hurt its terms of trade. The franc has a mild positive link to gold through haven demand.",
+    "net_effect_calculation": "Oil up: strongly positive for CAD and mildly negative for CHF, so both legs push the pair higher. Gold up: mildly positive for CHF through haven demand and partly offset by Canadian gold exports, so the net effect is slightly negative for the pair. European gas up: a negative for Switzerland through its European customers and little direct effect on Canada, so mildly positive for the pair. Oil dominates the total. Why the trade figures conflict: Bullion is the likely cause. Once precious metals are set aside, the 2024 balance ran in Switzerland's favour by CHF 2.75bn on the Swiss government's own count, and adding gold shifts the result considerably [45]. Refinery flows of this kind create little lasting currency demand, so they carry no weight in the stance.",
+    "scenario_oil_up_10pct": "Pair rises. Canada's export income improves while Switzerland's import bill grows. The gain is smaller than usual if the discount on Canadian heavy crude stays above $20.",
+    "scenario_oil_down_10pct": "Pair falls. Canada loses export income and further reason to raise rates, while Swiss import costs ease.",
+    "dominant_commodity_driver": "Crude oil, including the discount on Canadian heavy crude."
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.12,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "The two central banks changed tone in opposite directions in December. Ottawa raised its rate but removed October's hint that more might be needed, and its later account described members as willing to wait for data. Zurich left its rate at zero but added a warning about broader inflation and said it would act if required. The next step for Canada is the 27 January decision, which comes with a new Monetary Policy Report. October's projection of 3.4% inflation for the fourth quarter is about 0.8 points above where the data are tracking, so a downgrade is likely. On the Swiss side the 7 January account of the December discussion could reveal debate about a hike. Chairman Schlegel's caution about moving early is the main reason confidence is only 50.",
+    "key_bilateral_metrics": [
+     "Bank of Canada, 9 December: hike to 2.75%, with the reference to possible further increases removed",
+     "SNB, 10 December: hold at 0%, with new language on initial signs of broader inflation dynamics",
+     "Bank of Canada fourth-quarter inflation projection 3.4%, against tracking near 2.6%",
+     "SNB account of its December discussion due 7 January; Bank of Canada report due 27 January"
+    ],
+    "what_is_priced": "A Canadian hold on 27 January is priced. The size of the inflation downgrade is not, and about 15bp of tightening priced by 3 March on 31 December leaves room for a softer message to register.",
+    "citations": [
+     1,
+     2,
+     3,
+     16,
+     38,
+     42
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 46,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Over one to three months the SNB has more reason to tighten conditions than the Bank of Canada does. It judges policy by interest rates and the exchange rate together, and in September it recorded that franc depreciation had loosened conditions. It can respond on 18 March by raising the rate or at any time by selling foreign currency. Canada's message is likely to settle into an extended hold through 3 March and 28 April. Governor Macklem leaves on 2 June, and the choice of successor could shift expectations in either direction. Forecasters are divided on Switzerland: Bantleon has rates leaving zero in March, while ING sees no hike ahead. That split, and the chance that the SNB simply waits, keeps confidence below 50.",
+    "key_bilateral_metrics": [
+     "SNB assessment on 18 March; Bank of Canada decisions on 3 March and 28 April, the latter with a new report",
+     "SNB September discussion: franc down about 3% in trade-weighted terms since June, easing conditions",
+     "SNB foreign currency sales in 2022-23: CHF 160bn",
+     "Bank of Canada governor's term ends 2 June 2027"
+    ],
+    "what_is_priced": "The market prices Swiss tightening through the interest rate. It does not appear to price tightening through the currency, which is the SNB option that would hurt this pair most directly.",
+    "citations": [
+     2,
+     3,
+     12,
+     20,
+     33,
+     34,
+     43
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish. The tactical case rests on the Bank of Canada's 27 January report; the strategic case rests on the SNB's choices from 18 March. Confidence is lower strategically because forecasters disagree on whether the SNB will act.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "Canadian car makers face a US duty ten points higher, at 35%, within a week of a Commerce Department notice that had not been dated at year-end. We put a 55% chance on the duty taking effect in January without a deal, 25% on a deal that suspends it and 20% on delay. A deal would move the Canadian dollar roughly twice as far as implementation, so the expected effect is close to zero even though the likelier outcome is negative. President Trump has described an agreement as close, which keeps the positive tail alive. Switzerland has its own trade hearing in Washington on 25 January, where a 20% ceiling is the adverse alternative to the proposed 15%. A US strike on Iran would favour Canada through oil. Taken together the risks balance.",
+    "key_bilateral_metrics": [
+     "US duty on Canadian cars and core parts: 25% rising to 35%; only non-US content is taxed on goods that qualify under the trade agreement",
+     "Our January probabilities: duty in force without a deal 55%, deal 25%, delay 20%",
+     "Proposed US tariff ceiling on Swiss goods: 15%, alternative 20%; hearing 25 January"
+    ],
+    "what_is_priced": "The 35% order was public before the year-end close, so most of the no-deal outcome is in the price. Neither a signed deal nor broad Canadian retaliation appears to be.",
+    "citations": [
+     13,
+     14,
+     18,
+     22
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 42,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "From March the calendar shifts towards Europe, where the franc still works as a haven. France votes for a president on 18 April with a runoff on 2 May, and its bonds already trade at a wide premium to Germany's. Stress there usually reaches the franc first against the euro, but broad franc demand would also lower this pair. Canada's main event is less one-sided: we give a tariff agreement a 45% chance by June, and one would lift the Canadian dollar. That possibility is why confidence is only 42. Without a deal the higher auto duty and possible retaliation weigh on Canadian growth through the spring. The dated risk is therefore modestly tilted towards the franc.",
+    "key_bilateral_metrics": [
+     "French presidential election: first round 18 April, runoff 2 May 2027",
+     "French-German 10-year spread: 125bp on 9 December 2026",
+     "Our probability of a US-Canada agreement by June: 45%"
+    ],
+    "what_is_priced": "French spreads had narrowed from their October peak by 9 December, and estimated volatility for this pair is low. We think an election premium returns from March and is not yet reflected in the franc.",
+    "citations": [
+     13,
+     14,
+     25,
+     39
+    ]
+   },
+   "horizon_split": "Tactical is Neutral because a tariff deal is less likely than implementation but would move the pair further. Strategic is Bearish because the French election adds a franc-positive event that has no equivalent in the next four weeks.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 58,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Switzerland has the stronger public finances, but neither government is under pressure. Swiss general government debt was 24.1% of GDP in 2024, and the 2027 budget is reported to comply with the debt brake. Canada's federal debt is 39.9% of GDP, with a deficit of 1.8% this fiscal year. S&P reaffirmed Canada's top rating on 14 December, so the quality gap does not force investors to choose between the two. No budget, rating review or debt event in either country falls inside four weeks. Foreign investors bought C$24.6bn of Canadian federal bonds in October, which shows no reluctance to fund Ottawa. The difference is real but inactive, and it gives no four-week signal.",
+    "key_bilateral_metrics": [
+     "Debt: Swiss general government 24.1% of GDP (2024), Canadian federal 39.9% of GDP (2026-27); the two measures differ in coverage",
+     "Canadian federal deficit 2026-27: C$62.3bn, 1.8% of GDP",
+     "S&P rating for Canada: AAA, reaffirmed 14 December 2026"
+    ],
+    "what_is_priced": "Both sovereigns are priced as high-quality borrowers. We see no fiscal mispricing that would move the pair in the next four weeks.",
+    "citations": [
+     19,
+     26,
+     27,
+     28
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 55,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The fiscal gap stays in Switzerland's favour over the coming months without becoming a driver. Canada plans another deficit of about C$62.5bn in 2027-28 and heavier bond issuance at short maturities. Its debt ratio is nonetheless stable near 40%, and the next full budget is expected in the autumn. Swiss net bond supply is close to zero, which keeps its safe assets scarce. That scarcity tends to matter when euro-area governments come under strain, and the channel is already counted under event risk. S&P did warn that Canada's rating could fall within two years if the economy or budget worsened unexpectedly. Weaker growth from tariffs would test the budget's assumptions, but not within this window.",
+    "key_bilateral_metrics": [
+     "Canadian federal deficit projected for 2027-28: C$62.5bn",
+     "Canadian federal debt: about 40% of GDP through 2030-31",
+     "Swiss net federal debt: 16.1% of GDP (2025)"
+    ],
+    "what_is_priced": "Canada's top rating and stable debt ratio are fully reflected in its bond market. Swiss fiscal strength is equally well known, so no edge is claimed.",
+    "citations": [
+     26,
+     27,
+     28
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is three points lower strategically because a tariff-driven slowdown has more time to affect Canada's deficit.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "We score this factor on option pricing alone and take no view from the pair's recent trading. Implied volatility for CAD/CHF is estimated at 5.93% for about 37 days, a period that includes the 27 January Bank of Canada decision. That is only slightly above the 5.77% estimated for about 100 days, so the market charges little for January's events. Skew differs between the two legs. Franc calls cost about 0.7 volatility points more than franc puts against the dollar, while Canadian dollar options show no skew. Combined, this suggests somewhat more demand for protection against a fall in the pair than against a rise. No option is listed on the cross to confirm it, so the evidence does not justify a stance.",
+    "key_bilateral_metrics": [
+     "Estimated CAD/CHF implied volatility: 5.93% at 36.8 days (observed 30 December; a floor)",
+     "Estimated CAD/CHF implied volatility: 5.77% at 99.7 days (observed 30 December; a floor)",
+     "USD/CHF 25-delta risk reversal at 36.8 days: -0.71, favouring franc calls (30 December)",
+     "CAD futures 25-delta risk reversal at 36.8 days: -0.02, no skew (30 December)"
+    ],
+    "what_is_priced": "The estimate implies a one-standard-deviation move of about 1.9% over 37 days. That looks modest for a period containing a tariff notice and a Bank of Canada report, but it says nothing about direction.",
+    "citations": []
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "The volatility curve is almost flat further out. Estimated implied volatility is 5.77% at about 100 days and 5.72% at about 190 days, so no build-up is priced for the March decisions or the French election. Franc calls against the dollar keep a premium near 0.7 points out to six months, while Canadian dollar skew stays close to zero. This is consistent with a market that sees sudden franc strength as the main tail risk but does not expect it. The reading is indirect because it combines two dollar pairs using a realised correlation. Such estimates usually come out below true market levels. We therefore use them to judge how to express a view and not to form one.",
+    "key_bilateral_metrics": [
+     "Estimated CAD/CHF implied volatility: 5.72% at 190.7 days (observed 30 December; a floor)",
+     "USD/CHF 25-delta risk reversal: -0.72 at 99.7 days and -0.70 at 190.7 days (30 December)",
+     "CAD futures 25-delta risk reversal: +0.13 at 99.7 days and -0.01 at 190.7 days (30 December)"
+    ],
+    "what_is_priced": "A flat curve prices no event premium for 18 March or the French vote. Volatility looks cheap against that calendar, but cheap volatility is not a directional signal.",
+    "citations": []
+   },
+   "horizon_split": "Both horizons are Neutral because option pricing gives information about cost and tail demand, not about direction. Confidence is slightly lower strategically because the estimate becomes less reliable over longer periods.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "Estimated implied volatility is low, between 5.7% and 5.9%, and nearly flat across maturities. The true level is probably higher because the estimation method tends to understate it.",
+    "directional_expression": "There is no four-week directional position to express. The one-to-three-month bearish view suits limited-loss structures better than an outright short, because an outright short pays carry of about 0.71% over three months. Pair chart (used for levels, not for the stance): Spot at 0.60451 is above the 50-day (0.59306), 100-day (0.58895) and 200-day (0.58083) averages and below a falling 200-week average (0.61716). The nearest four-touch zones are 0.6182-0.6211 above and 0.5868-0.5901 below.",
+    "event_timing_consideration": "Canadian CPI on 18 January and the Bank of Canada report on 27 January are the natural points to build the strategic view. The 18 March SNB assessment is the event any longer structure should cover.",
+    "liquidity_note": "CAD/CHF is a secondary cross usually priced through the two dollar pairs. Expect wider spreads than in the majors, particularly outside European and North American hours and around the 27 January decisions. Price levels are set in the trade plan."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": "Adjusted from 0.11 and 0.12. Cut by 0.05 on both horizons because neither leg is the dollar. Dollar funding reaches the cross only indirectly, and both currencies respond to it in the same direction.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Dollar funding passed the year-end without strain. The secured overnight rate was 4.20% on 30 December, 5bp above what the Federal Reserve pays on reserves. That removes one possible source of forced position-cutting in January. A further Fed hike on 27 January, 84% priced on 30 December, would weigh on the Canadian dollar and the franc alike. Both are funding currencies against the dollar, so the effect on the cross should be small. Orderly funding does help carry positions survive, which is a mild support for the pair, but that benefit is already counted under rates. No public quote for a cross-currency basis in either currency was available to show a relative funding advantage. The factor gives no direction over four weeks.",
+    "key_bilateral_metrics": [
+     "Secured overnight financing rate 4.20% on 30 December 2026; rate paid on reserves 4.15%",
+     "Chance of a Fed hike on 27 January: 84% (30 December)",
+     "US policy midpoint of 4.125% exceeds Canada's rate by 137.5bp and Switzerland's by 412.5bp"
+    ],
+    "what_is_priced": "Markets price a Fed hike and calm funding conditions, and we agree with both. Neither separates the two currencies enough to support a directional stance.",
+    "citations": [
+     29,
+     30
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Dollar liquidity should ease slightly in the spring as the Federal Reserve adds reserves and the US Treasury spends down its cash balance. Easier funding normally supports carry positions, and the franc is the preferred currency to borrow. The approach of the Fed's final hike works the other way, because it would invite investors to close dollar longs held against both currencies. The franc has the wider gap to US rates, so it could gain more from a peak in those rates. Canada trades far more with the United States, so it could gain more from continued US growth. These influences offset each other. We keep the factor Neutral and its weight low because this is a cross without a dollar leg.",
+    "key_bilateral_metrics": [
+     "Futures-implied Fed rate: 4.54% after 17 March and 4.72% after 9 June (30 December)",
+     "Fed median projection for the end of 2027: 4.6% (December 2026)",
+     "Overnight rate spread to reserves: +5bp on 30 December"
+    ],
+    "what_is_priced": "About 60bp of further Fed tightening is priced by June with no funding stress. A Fed that stops early would matter for both legs, with no clear net effect on the cross.",
+    "citations": [
+     29,
+     30,
+     44
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is two points lower strategically because the timing of the Fed's final hike is uncertain and could affect the two currencies unevenly.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "default_weight": 0.24,
+     "applied_weight": 0.27,
+     "reason": "Both horizons: The 275bp policy gap makes carry a main driver of this pair."
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "default_weight": 0.1,
+     "applied_weight": 0.12,
+     "reason": "Tactical: A commodity-linked currency against a haven and funding currency is sensitive to volatility shocks."
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "default_weight": 0.05,
+     "applied_weight": 0.07,
+     "reason": "Strategic: Same reason as the tactical adjustment. A commodity-linked currency against a haven and funding currency is sensitive to volatility shocks."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.11,
+     "applied_weight": 0.06,
+     "reason": "Tactical: The pair has no dollar leg, so dollar funding acts only indirectly."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.12,
+     "applied_weight": 0.07,
+     "reason": "Strategic: Same reason as the tactical adjustment. The pair has no dollar leg, so dollar funding acts only indirectly."
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Neutral",
+   "conviction": 1,
+   "overall_confidence": 50,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 55,
+     "conf_adj_score": 0,
+     "weight": 0.27,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": -1,
+     "confidence": 48,
+     "conf_adj_score": -0.48,
+     "weight": 0.18,
+     "weighted_contribution": -0.0864
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.12,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 1,
+     "confidence": 42,
+     "conf_adj_score": 0.42,
+     "weight": 0.1,
+     "weighted_contribution": 0.042
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.07,
+     "weighted_contribution": -0.035
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 58,
+     "conf_adj_score": 0,
+     "weight": 0.04,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.0794,
+   "score_interpretation": "A score of -0.0794 is inside the Neutral band, with a slight lean towards a lower pair. Only three factors take a side: growth and guidance point down, and positioning points up. Seven are Neutral, so neither breadth nor depth supports a directional call. Scores between -0.10 and +0.10 are Neutral, which corresponds here to conviction 1.",
+   "rationale": "The next four weeks set two weak currencies against each other, and the evidence does not say clearly which is weaker. Rates carry the largest weight at 0.27 and are Neutral: the 275bp gap pays holders of the pair, but it is well known and should not change before 3 March on our view. Growth and inflation make the main negative contribution, -0.0864, because Canadian inflation has undershot and fourth-quarter growth has stalled while Swiss activity has held up. Guidance adds -0.0350, since the Bank of Canada has dropped its tightening hint and the SNB has sharpened its inflation warning. Positioning offsets part of this with +0.0420, because speculators are far shorter the Canadian dollar than the franc relative to past extremes. Taken separately, each currency also scores as weak against its peers, at -0.27 for the Canadian dollar and -0.24 for the franc. The two nearly cancel in the cross. What the market may be missing is a further loss of Canadian rate support: about 15bp of tightening was still priced by 3 March, and we expect none. That edge is small, and carry of about 0.22% over four weeks absorbs part of it. The path of least resistance is therefore sideways, with a soft tone around Canadian data. The dates that matter are Swiss CPI on 5 January, the SNB's discussion account on 7 January, Canadian jobs on 8 January, Canadian CPI on 18 January and the Bank of Canada report on 27 January. The US auto duty could take effect at any point and carries a large positive tail if a deal replaces it. Conviction is 1 because the score is inside the Neutral band. A Canadian inflation print at or below 2.1% would move us towards Bearish, and a signed tariff agreement would move us towards Bullish.",
+   "g10_relative_ranking": "CAD/CHF ranks low among Canadian dollar and franc crosses for a four-week directional view. Short CAD is better expressed against the US dollar, where the rate gap is widening, and short CHF is better expressed in USD/CHF or GBP/CHF for the same reason. CAD/CHF pairs the seventh-ranked currency with the eleventh of eleven, so its appeal is carry and not direction.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "CAD/CHF 0.6030",
+     "timeframe": "By 2027-01-29 (four weeks)",
+     "conditions": [
+      "The Bank of Canada holds at 2.75% on 27 January",
+      "Canadian CPI on 18 January is 2.2-2.4%",
+      "Swiss CPI on 5 January is 1.3-1.4%",
+      "No signed US-Canada agreement"
+     ],
+     "path": "A range of 0.5950-0.6120. Two consecutive daily closes below 0.5930 or two consecutive daily closes above 0.6150 would break it."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "CAD/CHF 0.6150",
+     "conditions": [
+      "A US-Canada agreement suspends the higher auto duty and forces short-covering",
+      "Canadian core inflation surprises higher",
+      "Or Brent moves above $100 on a US strike on Iran"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "CAD/CHF 0.5930",
+     "conditions": [
+      "Canadian CPI at or below 2.1%",
+      "The auto duty takes effect with Canadian retaliation",
+      "Or the SNB account of 7 January shows a serious debate about a hike"
+     ]
+    }
+   },
+   "path_expectation": "We expect two-way trading around 0.6000-0.6100 in the first half of January, with the year-end gain partly given back as normal liquidity returns. Swiss CPI and the SNB account arrive first and can push the pair towards 0.6000 if they revive March hike pricing. The soft patch is most likely between Canadian jobs on 8 January and CPI on 18 January, with December's pullback low at 0.5955 as the first real test. The tariff notice can interrupt this at any time; a deal would bring a fast move and not a grind. Daily ranges should stay near 27 pips outside event days and widen on 18 and 27 January. The pattern is a range that drifts slightly lower, ending close to the forward.",
+   "conviction_ladder": {
+    "current": 1,
+    "increase_conditions": [
+     "Move to 2, Bearish, if: Canadian CPI on 18 January is 2.1% or lower; or the Bank of Canada cuts its 2027 inflation projection from 3.1% to 2.5% or below on 27 January",
+     "Move to 3, Bearish, if: both of those occur and pricing for an SNB hike on 18 March rises above 70%",
+     "Move to 2, Bullish, if: a signed US-Canada agreement suspends the 35% auto duty; or the average of Canada's CPI-trim and CPI-median rises above 2.3%"
+    ],
+    "decrease_conditions": [
+     "The range view ends if: two consecutive daily closes above 0.6150",
+     "The range view ends if: two consecutive daily closes below 0.5930"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "-15 pips (-0.25%) from 0.60451 to 0.6030",
+    "downside_case_loss": "-115 pips (-1.90%)",
+    "risk_reward_ratio": "0.86:1 for a long on the two tails (99 against 115 pips), before carry",
+    "expected_value": "Upside case: +99 pips (+1.64%). Expected value in spot: 0.50 × (-15) + 0.25 × (+99) + 0.25 × (-115) = -12 pips. Carry over four weeks: +13 pips for a long, -13 pips for a short. Net expected value: about +2 pips for a long and -2 pips for a short.",
+    "asymmetry_assessment": "Carry and the slight downward lean cancel almost exactly, so neither side is paid for the risk. That is why there is no four-week trade."
+   }
+  },
+  "strategic": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 47,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.27,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": -1,
+     "confidence": 44,
+     "conf_adj_score": -0.44,
+     "weight": 0.1,
+     "weighted_contribution": -0.044
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 56,
+     "conf_adj_score": -0.56,
+     "weight": 0.16,
+     "weighted_contribution": -0.0896
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 46,
+     "conf_adj_score": -0.46,
+     "weight": 0.12,
+     "weighted_contribution": -0.0552
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 42,
+     "conf_adj_score": -0.42,
+     "weight": 0.05,
+     "weighted_contribution": -0.021
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 55,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0,
+     "weight": 0.03,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.2098,
+   "score_interpretation": "A score of -0.2098 is a modest Bearish reading for the pair. Four factors point down, none points up and six are Neutral. The external balance supplies 43% of the total, and no directional factor has confidence above 56, so this is a lean and not a strong call. Scores at or below -0.10 are Bearish, and the distance from that line supports conviction 2.",
+   "rationale": "Over one to three months the balance of evidence moves towards a stronger franc and a softer Canadian dollar. The external balance leads with a contribution of -0.0896: Switzerland earns a surplus of about 6.7% of GDP, while Canada's is near 0.5% and exposed to falling oil and higher US duties. Guidance adds -0.0552, because the SNB has both a reason and the tools to tighten while the Bank of Canada appears finished at 2.75%. Growth contributes -0.0440 and event risk -0.0210, the latter reflecting the French election on 18 April and 2 May. Rates, the heaviest factor at 0.27, are Neutral: the gap still pays holders of the pair, and most of its expected narrowing is already in Swiss pricing. Viewed separately, the Canadian dollar scores -0.23 over this horizon and the franc +0.14, so here the two currency views reinforce each other instead of cancelling. What is not priced, in our view, is the SNB using the exchange rate to tighten conditions, or Swiss savings returning home as foreign rate cycles mature. The path of least resistance is a slow drift lower that starts after January, not an immediate fall. The dates that test the view are the Bank of Canada on 27 January and 3 March, the SNB on 18 March and the Bank of Canada again on 28 April. Conviction is held at 2 for three reasons. A short position pays about 0.71% in carry over three months, which consumes much of a modest decline. We put a US-Canada tariff deal by June at 45%, and one would lift the Canadian dollar quickly. The SNB may also do nothing on 18 March, which is our base case, leaving the franc as the preferred funding currency for longer. A Swiss hike or confirmed foreign currency sales would raise conviction, and a signed tariff deal would remove the bearish case.",
+   "g10_relative_ranking": "Short CAD/CHF is a mid-table idea over one to three months. Among franc longs it ranks behind short EUR/CHF, which has the same 275bp carry cost but direct exposure to the French election. Among Canadian dollar shorts it ranks behind long USD/CAD, which earns carry instead of paying it. It combines the eighth-ranked currency with the fifth of eleven, and it avoids a direct view on the US dollar.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "CAD/CHF 0.5950",
+     "timeframe": "By 2027-03-31 (about three months)",
+     "conditions": [
+      "The Bank of Canada holds on 27 January and 3 March and lowers its 2027 inflation projection",
+      "The SNB holds on 18 March but keeps its warning on second-round effects",
+      "Brent averages $80-90",
+      "No signed US-Canada agreement"
+     ],
+     "path": "Sideways in January, then lower from February, with an election premium starting to support the franc in March."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "CAD/CHF 0.6200",
+     "conditions": [
+      "A signed US-Canada agreement removes the auto duty increase and speculative shorts are covered",
+      "Or Brent holds above $100",
+      "And the SNB softens its inflation warning on 18 March"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "CAD/CHF 0.5820",
+     "conditions": [
+      "The SNB raises its rate on 18 March or is shown to have sold foreign currency",
+      "Canadian growth contracts and markets begin to price lower Canadian rates",
+      "Or a credit shock unwinds franc-funded positions"
+     ]
+    }
+   },
+   "path_expectation": "January should be range-bound, and a rally towards 0.6070-0.6100 in that period is the better selling opportunity. The falling 200-week average, near 0.6150 at the end of January and 0.6102 at the end of March, should limit rallies. The first leg lower most likely follows the Bank of Canada's 27 January report and takes the pair back towards 0.6000. The second leg, to 0.5950, depends on Canadian rate premium fading after 3 March and on franc demand building before the French vote. A plain SNB hold on 18 March could bring a bounce of 50-80 pips, which we would expect to fade. Volatility should rise from the current 5% realised towards 6-7% in March. The shape is a slow rollover and not a sharp break, unless the SNB acts.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if: the Bank of Canada cuts its 2027 inflation projection to 2.5% or below and the two-year yield gap falls below 275bp; or SNB data due at the end of March show fourth-quarter foreign currency sales above CHF 1bn",
+     "Increase to 4 if: the SNB raises its rate to 0.25% on 18 March and the pair records two consecutive daily closes below 0.5930",
+     "Increase to 5 if: both conditions for 4 are met and the SNB is shown to have sold more than CHF 5bn of foreign currency in a quarter"
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if: the SNB holds on 18 March and the rate priced for after 24 June falls below 0.25%; or the average of CPI-trim and CPI-median rises above 2.3%",
+     "The view ends, and the stance turns Neutral, if: two consecutive daily closes above 0.6150, or a signed US-Canada agreement that suspends the auto duty"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+95 pips (+1.57%) in spot, +52 pips after carry, measured for a short from the 31 December close",
+    "downside_case_loss": "Adverse tail for a short: -155 pips (-2.56%) in spot, -198 pips after carry",
+    "risk_reward_ratio": "After carry: 0.26:1 on the base case against the adverse tail, 0.92:1 on the two tails",
+    "expected_value": "Favourable tail: +225 pips (+3.72%) in spot, +182 pips after carry. Expected value in spot: 0.50 × 95 + 0.25 × 225 - 0.25 × 155 = +65 pips. Expected value after 43 pips of carry: +22 pips.",
+    "asymmetry_assessment": "The expected value is positive but thin, because carry absorbs two thirds of it. Selling at 0.6045 is not attractive; selling a rally is, as the trade plan shows."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "No published bank consensus for CAD/CHF was found. As a single-bank reference, dividing MUFG's dollar forecasts of 1 December 2026 gives an implied CAD/CHF of 0.6000 for the end of March 2027 and 0.5943 for the end of June.",
+   "bank_consensus_forecast_source": "MUFG Research, Monthly Foreign Exchange Outlook, December 2026: USD/CAD 1.4200 and 1.4000, USD/CHF 0.8520 and 0.8320 [15]. The cross rates are our calculation, not MUFG's own CAD/CHF forecast, and they predate the December central bank decisions.",
+   "our_tactical_view": "Neutral: no directional edge over four weeks, with a slight downward lean around Canadian data.",
+   "our_strategic_view": "Bearish: a gradual decline over one to three months, led by the external balance and central bank guidance.",
+   "divergence_direction": "In line with the direction MUFG's forecasts imply over the strategic window; more cautious on timing, because we see no edge in January.",
+   "divergence_magnitude": "MUFG's figures imply declines of about 0.75% by the end of March and 1.7% by the end of June from the 31 December close. Our 0.5950 for the end of March is 50 pips lower, and our 0.5880 for the end of June is about 63 pips lower.",
+   "why_we_differ": "We reach a similar direction by a different route. MUFG's path comes from a weaker dollar in which the franc gains more than the Canadian dollar. Ours does not need the dollar to fall: it rests on the Swiss external surplus, the SNB's concern about imported inflation and a Bank of Canada that has stopped hinting at hikes. We also give more weight to carry, which covers about 0.71% of a decline over three months and is close to the whole move MUFG's figures imply by March. Three published views argue for caution. By 11 December a stop-loss had taken MUFG out of its own short USD/CHF recommendation [47], which shows the cost of buying francs too early. State Street, writing in November, still chose francs to fund carry and was negative beyond the near term, though it allowed for a spell of support from French credit stress [37]. On the Canadian leg, a return to Bank of Canada tightening underpins Scotiabank's case for a much firmer currency in 2027 [48]. We disagree with the last of these because core inflation of 1.7-2.0% gives the Bank little reason to resume.",
+   "payoff_if_right": "A decline larger than the carry cost would reward a short position. A fall that only matches the carry of about 0.71% over three months would leave it flat.",
+   "risk_if_wrong": "A tariff agreement or a further oil rise would lift the Canadian dollar while the short also pays carry. Losses could build quickly because speculative Canadian dollar shorts would be covering at the same time."
+  },
+  "cross_horizon_consistency": {
+   "aligned": false,
+   "tactical_stance": "Neutral",
+   "strategic_stance": "Bearish",
+   "explanation": "The horizons differ in strength more than in direction, since both scores are negative. In January the heavy Canadian dollar short offsets soft data and guidance, and the Swiss surplus is too slow to matter. Later the positioning support fades, the surplus accumulates, and the March SNB assessment and the French election come into range.",
+   "inflection_point": "Between the Bank of Canada decision on 27 January and the SNB assessment on 18 March. The likely catalyst is a lower Canadian inflation projection followed by a clearer SNB signal on tightening.",
+   "trading_implication": "Avoid a directional position ahead of the January events. Look to build the bearish view after Canadian CPI on 18 January or the 27 January report if they confirm softer inflation, and budget for carry. Trade plan: Tactical position: none. Strategic position: short CAD/CHF, opened only after confirmation. Confirmation means Canadian CPI at 2.3% or lower on 18 January, or a Bank of Canada 2027 inflation projection of 2.7% or lower on 27 January. Entry: sell rallies into 0.6070-0.6100, reference 0.6085, between 18 January and 12 March. Target: 0.5950, with an optional second target of 0.5885 in the middle of the four-touch support zone. Stop: two consecutive daily closes above 0.6150. This is also the point at which the bearish view is wrong. A two-close rule can exit beyond 0.6150 in a fast market. Time limit: 31 March 2027. Payoff from 0.6085: 135 pips to target against 65 pips to the stop level, or 2.1:1 before carry. Two months of carry costs about 29 pips, which reduces this to about 1.1:1 (106 against 94 pips). Size: half of a normal position, in keeping with conviction 2. A loss budget of 0.5% of capital against a stop distance of 1.07% allows a notional of about 47% of capital. If no rally comes: use limited-loss options between 0.6000 and 0.6070, and do not sell below 0.6000, where the remaining distance to target no longer covers carry and risk."
+  },
+  "forward_vs_spot": {
+   "current_spot": 0.60451,
+   "forward_1m": "0.6031 (-14.4 pips, -0.24% implied change); our expected rate is 0.6030, an edge of -1 pip, so we have no edge at one month",
+   "forward_3m": "0.6002 (-43.2 pips, -0.71% implied change)",
+   "forward_6m": "0.5959 (-86.4 pips, -1.43% implied change)",
+   "expected_rate_3m": "0.5950",
+   "expected_rate_6m": "0.5880",
+   "edge_3m": "-52 pips (expected minus forward). The forward prices the Canadian dollar to lose 2.86% a year against the franc, which is the interest gap plus any basis. At three and six months we expect the pair to fall further than the forward implies, and a short earns only that difference.",
+   "edge_6m": "-79 pips (expected minus forward). The six-month figure sits inside the 0.5868-0.5901 support zone and depends on the SNB starting to raise rates in June."
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-05",
+   "event": "Swiss CPI for December",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "We expect 1.3-1.4% after 1.4% in November, which would leave SNB pricing unchanged. A reading of 1.5% or more with firmer core inflation would raise the odds of a hike on 18 March and push the pair lower. A reading of 1.2% or less would do the reverse.",
+   "priced_in": "Partially",
+   "citations": [
+    3,
+    7
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "event": "SNB summary of its December policy discussion",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "The account will show whether the board debated raising rates and how it weighs franc depreciation against imported inflation. Evidence of a serious debate would strengthen the franc because the March decision was priced as a coin toss on 30 December. Silence on the subject would matter less.",
+   "priced_in": "Not priced",
+   "citations": [
+    12,
+    38
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "event": "Canadian Labour Force Survey for December",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "November's unemployment rate of 6.4% flattered the labour market because fewer people were looking for work. We expect a rise to 6.5%, which would support an extended Bank of Canada hold and trim the tightening still priced by 3 March. US payrolls arrive the same morning and may blur the reaction.",
+   "priced_in": "Partially",
+   "citations": [
+    32
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "event": "US notice bringing the 35% duty on Canadian vehicles and core parts into force (no date set; mid-January is an estimate)",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "Implementation with Canadian retaliation would weaken the Canadian dollar and lower the pair. A deal that suspends the duty is less likely but would move the currency further, because speculative shorts are large. The duty starts within a week of the notice, so warning time will be short. Washington presents the order as leverage in talks it says are nearing agreement.",
+   "priced_in": "Partially",
+   "citations": [
+    13,
+    14,
+    49
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "event": "Canadian CPI for December",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "We expect inflation near 2.3%, which would leave the Bank of Canada's October projection for the fourth quarter about 0.8 points too high. That would reduce the tightening priced by 3 March and narrow the pair's yield support. Core readings above 2.3% would challenge the view.",
+   "priced_in": "Partially",
+   "citations": [
+    4,
+    16,
+    42
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "event": "US trade hearing on Switzerland under Section 301",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "The proposal would cap tariffs on Swiss goods at 15%, with 20% as the alternative if consultations fail. A move towards 20% would hurt Swiss exporters and weaken the franc at first, lifting the pair. Confirmation of 15% should have little effect because it is the expected outcome.",
+   "priced_in": "Partially",
+   "citations": [
+    22
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Bank of Canada decision with Monetary Policy Report; Federal Reserve decision the same day",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "A hold at 2.75% is expected, so the new inflation projection is the real event. A clear cut to October's 3.1% figure for 2027 would signal an extended pause and weigh on the Canadian dollar. The Fed decision later that day affects both legs in the same direction and should matter less for the cross.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    16,
+    21,
+    29
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "event": "Bank of Canada decision",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Futures observed on 31 December placed the rate at 2.90% after this meeting, while we expect no change from 2.75%. Removing that premium would trim the pair's yield support two weeks before the SNB meets. A hike would widen the gap to 300bp and contradict our view.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    21
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "SNB monetary policy assessment",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "A first hike would narrow the gap to 250bp and challenge the franc's role as a funding currency, lowering the pair. We see a 35% chance against the 50% priced on 30 December, so a plain hold could lift the pair briefly. A hold that clearly points to June would still favour the franc.",
+   "priced_in": "Partially",
+   "citations": [
+    3,
+    20,
+    33
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "event": "French presidential election, first round (runoff 2 May)",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "A contested result would raise demand for a European haven, and the franc is the usual choice. The first reaction would be against the euro, but broad franc buying would also lower this pair. A market-friendly outcome would remove that premium and help carry positions.",
+   "priced_in": "Partially",
+   "citations": [
+    25,
+    39
+   ]
+  },
+  {
+   "date": "2027-04-28",
+   "event": "Bank of Canada decision with Monetary Policy Report",
+   "expected_impact": "Neutral",
+   "which_leg_affected": "Base",
+   "rationale": "This report brings the second forecast revision since October and will show how far tariffs and housing have slowed growth. By then an extended hold should be well understood, so the reaction depends on whether the Bank discusses lower rates. Any such hint would weaken the pair's yield support.",
+   "priced_in": "Not priced",
+   "citations": [
+    16
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "CAD/CHF records two consecutive daily closes above 0.6150 (applies to the strategic Bearish view to 31 March)",
+   "new_stance": "Neutral",
+   "mechanism": "The pair would have cleared the area of its falling 200-week average for the first time in more than four years, showing that carry demand outweighs the Swiss surplus.",
+   "monitor_indicator": "CAD/CHF daily close, 0.60451 on 31 December",
+   "monitor_frequency": "Daily",
+   "probability_pct": 30
+  },
+  {
+   "condition": "The United States and Canada sign an agreement that suspends the 35% auto duty or removes the 50% duties on most covered goods (applies to the strategic Bearish view; probability is by 31 March)",
+   "new_stance": "Neutral",
+   "mechanism": "It lifts only the Canadian leg and forces covering of a 141,473-contract short that has no equal on the franc side.",
+   "monitor_indicator": "White House and Canadian government statements",
+   "monitor_frequency": "Daily in January, then weekly",
+   "probability_pct": 35
+  },
+  {
+   "condition": "The Bank of Canada raises its rate to 3.00% by 3 March (applies to the strategic Bearish view)",
+   "new_stance": "Neutral",
+   "mechanism": "The gap would widen to 300bp while the SNB is still at zero, removing the guidance argument and raising the cost of a short.",
+   "monitor_indicator": "Implied rate after 3 March above 2.95%, from 2.90% on 31 December",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The SNB holds on 18 March, drops its warning on second-round effects and pricing for after 24 June falls below 0.15% (applies to the strategic Bearish view)",
+   "new_stance": "Neutral",
+   "mechanism": "The franc would stay the cheapest G10 currency to borrow and the Swiss surplus would keep flowing abroad.",
+   "monitor_indicator": "SNB statement and SARON futures, 0.385% for June on 30 December",
+   "monitor_frequency": "Daily pricing, quarterly statement",
+   "probability_pct": 25
+  },
+  {
+   "condition": "Brent closes above $100 for four consecutive weeks (applies to the strategic Bearish view)",
+   "new_stance": "Neutral",
+   "mechanism": "Oil improves Canada's trade balance and worsens Switzerland's at the same time, undoing the largest contributor to the bearish score.",
+   "monitor_indicator": "Brent front month, $90.33 on 31 December",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The two-year yield gap between Canada and Switzerland widens above 315bp for five sessions (applies to the strategic Bearish view)",
+   "new_stance": "Neutral",
+   "mechanism": "The market would be pricing renewed Canadian tightening that the SNB is not matching.",
+   "monitor_indicator": "Two-year government yields, gap 295bp on 30 December",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "Canadian CPI on 18 January is 2.1% or lower (applies to the tactical Neutral view)",
+   "new_stance": "Bearish (tactical view)",
+   "mechanism": "The remaining Canadian tightening premium would disappear while Swiss pricing held, narrowing the pair's yield support inside the four-week window.",
+   "monitor_indicator": "Statistics Canada CPI, 2.4% in November",
+   "monitor_frequency": "Monthly",
+   "probability_pct": 20
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "Canada-Switzerland two-year yield gap",
+   "current_level": "295bp on 30 December (3.23% against 0.284%)",
+   "confirms_if": "Below 275bp",
+   "invalidates_if": "Above 315bp for five sessions",
+   "bilateral_importance": "The gap is the price of carry in this pair. Either leg alone can move without changing it, as happened when yields rose together in 2026.",
+   "source": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Implied policy gap after the March decisions",
+   "current_level": "About 277.5bp (Canada 2.90% after 3 March, observed 31 December; 12.5bp of SNB tightening for 18 March, observed 30 December)",
+   "confirms_if": "Below 260bp",
+   "invalidates_if": "Above 295bp",
+   "bilateral_importance": "The two banks decide 15 days apart, so this pair reprices on both while the dollar pairs react mainly to one.",
+   "source": "https://think.ing.com/articles/snb-more-cautious-but-no-rate-hike-in-sight/",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Canadian core inflation minus Swiss core inflation",
+   "current_level": "1.25 points in November (average of CPI-trim and CPI-median 1.85%, Swiss core 0.6%)",
+   "confirms_if": "Below 1.0 point",
+   "invalidates_if": "Above 1.7 points",
+   "bilateral_importance": "It captures the guidance gap directly, because each bank has said core and second-round effects decide its next step.",
+   "source": "https://www150.statcan.gc.ca/n1/dai-quo/index-eng.htm",
+   "frequency": "Monthly (5 January for Switzerland, 18 January for Canada)"
+  },
+  {
+   "indicator": "Speculative shorts in both currencies",
+   "current_level": "CAD -141,473 and CHF -20,361 non-commercial contracts on 28 December",
+   "confirms_if": "The franc short falls below 15,000 while the Canadian short stays above 120,000",
+   "invalidates_if": "The Canadian short falls below 100,000 while the franc short exceeds 30,000",
+   "bilateral_importance": "Only relative covering moves the cross. Covering in both legs together mostly moves the dollar.",
+   "source": "https://www.cftc.gov/dea/futures/deacmesf.htm",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "Brent crude and the Canadian heavy crude discount",
+   "current_level": "Brent $90.33 on 31 December; discount $22.40 on 11 December (an old reading, more than two weeks before the close)",
+   "confirms_if": "Weekly Brent close below $85 with the discount above $20",
+   "invalidates_if": "Brent above $100 for four consecutive weeks",
+   "bilateral_importance": "Canada exports oil and Switzerland imports it, so both legs push the pair the same way.",
+   "source": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "SNB sight deposits",
+   "current_level": "CHF 461.3bn in the week to 25 December; range CHF 444-464bn since September",
+   "confirms_if": "Below CHF 444bn, which would suggest foreign currency sales",
+   "invalidates_if": "Above CHF 470bn, which would suggest franc sales",
+   "bilateral_importance": "Canada has no comparable official channel, so SNB activity is a one-sided influence on this cross.",
+   "source": "https://data.snb.ch/api/cube/snbgwdchfsgw/data/csv/en?fromDate=2026-01",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "US-Canada tariff status",
+   "current_level": "35% auto duty ordered on 31 December; no start date published as of 1 January",
+   "confirms_if": "The duty takes effect and Canada retaliates",
+   "invalidates_if": "A signed agreement suspends the duty",
+   "bilateral_importance": "It moves the Canadian leg alone, which makes it the cleanest source of a sudden rally in this pair.",
+   "source": "https://www.federalregister.gov/",
+   "frequency": "Daily in January, then weekly"
+  }
+ ],
+ "assumptions": [
+  "Price data: Daily prices cover 130 weekday sessions from 2026-07-03 to 2026-12-31. Spot is 0.60451 at the 31 December close, one day before the valuation date of 1 January 2027, and every level, distance and percentage uses it. Averages and support and resistance zones are computed from the longer history of 4,964 weekday sessions from 2007-12-24 to 2026-12-31. That history contains 1,019 weekly and 504 monthly observations as labelled in the source. No weekend sessions are included.",
+  "Zones: Support and resistance bands are clusters of past weekly and monthly turning points. Distances are measured to the middle of each band.",
+  "Basis of the direction view: The direction view rests on fundamentals only and takes no account of how CAD/CHF has recently traded. The chart is used for entry, target, stop and timing.",
+  "Horizons: The tactical horizon is four weeks, to 29 January 2027. The strategic target is set for 31 March 2027, about three months; events to June are included where the rate path depends on them.",
+  "Rates: Policy rates are 2.75% for Canada, as of 30 December, and 0% for Switzerland, as of 25 December. The 10-year yields in Factor 1 are monthly averages for November 2026 and are not current levels; the 30 December daily yields appear in the carry section.",
+  "Implied volatility: CAD/CHF implied volatility is an estimate built from CME options on the two currencies and a realised correlation of 0.68, because no option is listed on the cross. Such estimates usually run low, so the carry-to-volatility ratio is probably overstated. No volatility percentile, barrier or cross risk reversal was available.",
+  "Forwards: Forward points apply the futures roll premium of 285.8bp a year to spot. The premium combines the interest gap with any cross-currency basis, and the two cannot be separated. They are not dealer quotes.",
+  "Market-implied rates: These come from interest-rate futures observed on 30 and 31 December 2026. The sources cited beside them document decisions and guidance, not that pricing.",
+  "Link to the dollar pairs: Dividing our separate central views for USD/CHF and USD/CAD gives 0.6061 at one month, 0.5979 at three months and 0.5862 at six. The targets here differ by 18-31 pips, about one normal day's range, because this report weighs the cross on its own factors.",
+  "Bilateral trade: The IMF figures conflict. Canada's own reporting shows a 2025 goods deficit of $6.2bn with Switzerland, while Swiss reporting implies a Canadian surplus of about $4.5bn. Gold that reaches Swiss refiners through other countries is a likely reason, so the bilateral balance carries no weight in the stance.",
+  "Canada's current account share: About 0.5% of GDP, estimated from the third-quarter surplus. Swiss compliance with the debt brake in the 2027 budget rests on press reports.",
+  "Dates: Central bank dates follow each bank's published schedule. The US auto duty has no confirmed start date. The 18 January Canadian CPI date was not confirmed with the statistics agency, and the French election dates come from a bank outlook.",
+  "Old readings: The French-German spread of 125bp (9 December) and the heavy crude discount (11 December) are more than five trading days older than the closing price.",
+  "Forecasts: No bank consensus for CAD/CHF was found. Automated forecast sites were excluded, and the MUFG cross rates are our own calculation.",
+  "Weights: Three factor weights were changed from default on each horizon, by 0.02 to 0.05, and sum to 1.00.",
+  "Probabilities: Scenario and event probabilities are our judgement. They include a 35% chance of an SNB hike on 18 March, and a US-Canada tariff deal at 25% in January, 35% by the end of March and 45% by June.",
+  "Formatting note: The report does not state the dates of the two currency dossiers, so base_dossier_date and quote_dossier_date are set to the valuation date. Support and resistance levels are the midpoints of the report's bands, in the report's order; the full bands are in chart_pattern."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "Press release: policy rate announcement, 9 December 2026",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 2,
+   "title": "Summary of Governing Council deliberations: fixed announcement date of December 9, 2026",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 3,
+   "title": "Monetary policy assessment of 10 December 2026",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 4,
+   "title": "Consumer Price Index, November 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 5,
+   "title": "Gross domestic product by industry, October 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "Gross domestic product in the 3rd quarter of 2026",
+   "publisher": "State Secretariat for Economic Affairs (SECO)",
+   "url": "https://www.seco.admin.ch/dam/en/sd-web/kEixZkNF5sGe/2026-3-GDP-Switzerland-SECO.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 7,
+   "title": "Swiss Consumer Price Index in November 2026",
+   "publisher": "Federal Statistical Office",
+   "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/37069777/master",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 8,
+   "title": "Traders in Financial Futures, futures only, 28 December 2026",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 9,
+   "title": "Commitments of Traders, Chicago Mercantile Exchange, futures only",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/deacmesf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 10,
+   "title": "Canada's balance of international payments, third quarter 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 11,
+   "title": "Swiss balance of payments and international investment position, Q3 2026",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261222",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 12,
+   "title": "Summary of the monetary policy discussion of September 2026",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/en/publications/communication/summaries/zus_20261022",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 13,
+   "title": "Fact sheet: increasing tariffs on Canadian passenger vehicles and core automobile parts, 31 December 2026",
+   "publisher": "The White House",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 14,
+   "title": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
+   "publisher": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 15,
+   "title": "Monthly Foreign Exchange Outlook, December 2026",
+   "publisher": "MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 16,
+   "title": "Monetary Policy Report, October 2026: Projections",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2026-10-28/projections/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "title": "Short-Term Energy Outlook: Global oil markets, December 2026",
+   "publisher": "US Energy Information Administration",
+   "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 18,
+   "title": "Oil prices at year-end 2026, 31 December 2026",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 19,
+   "title": "Canada's international transactions in securities, October 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261217/dq261217a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 20,
+   "title": "SNB more cautious but no rate hike in sight, 10 December 2026",
+   "publisher": "ING Think",
+   "url": "https://think.ing.com/articles/snb-more-cautious-but-no-rate-hike-in-sight/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 21,
+   "title": "Economists expect Bank of Canada hold as inflation falls to 2.4%",
+   "publisher": "Wealth Professional (citing The Canadian Press and Financial Post)",
+   "url": "https://www.wealthprofessional.ca/news/industry-news/economists-expect-bank-of-canada-hold-as-inflation-falls-to-24/394255",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 22,
+   "title": "Notice of determination and proposed action, Section 301, Switzerland, 3 December 2026",
+   "publisher": "US Federal Register",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24547.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 23,
+   "title": "CBOE Volatility Index (VIXCLS)",
+   "publisher": "Federal Reserve Bank of St. Louis",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 24,
+   "title": "ICE BofA US High Yield Index option-adjusted spread",
+   "publisher": "Federal Reserve Bank of St. Louis",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 25,
+   "title": "French bonds, the 2027 budget and the presidential race, 9 December 2026",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 26,
+   "title": "S&P Global reaffirms Canada's AAA long-term credit rating",
+   "publisher": "CP24 (The Canadian Press)",
+   "url": "https://www.cp24.com/news/canada/2026/12/15/sp-global-reaffirms-canadas-aaa-long-term-credit-rating/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 27,
+   "title": "Taschenstatistik 2025: federal finances and debt",
+   "publisher": "Swiss Federal Finance Administration",
+   "url": "https://www.efv.admin.ch/dam/de/sd-web/bjAPAViEZor6/Taschenstatistik-2025-d-web.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 28,
+   "title": "Canadian Federal Budget 2026",
+   "publisher": "TD Economics",
+   "url": "https://economics.td.com/canadian-federal-budget?linkId=207459581",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 29,
+   "title": "FOMC statement, 9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 30,
+   "title": "Reference rates, latest",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://markets.newyorkfed.org/api/rates/all/latest.json",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 31,
+   "title": "Long-term government bond yields: 10-year, Switzerland (monthly; the Canadian equivalent is series IRLTLT01CAM156N)",
+   "publisher": "Federal Reserve Bank of St. Louis (OECD data)",
+   "url": "https://fred.stlouisfed.org/series/IRLTLT01CHM156N",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 32,
+   "title": "Labour Force Survey, November 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 33,
+   "title": "SNB interest rate rise postponed to 2027",
+   "publisher": "finews.com",
+   "url": "https://www.finews.com/news/english-news/74943-snb-interest-rates-2027",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 34,
+   "title": "Interview with Martin Schlegel in Die Volkswirtschaft, 11 December 2026",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/de/publications/communication/interviews/int_20261211_msl",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 35,
+   "title": "Direction of Trade Statistics: Canada and Switzerland, 2025",
+   "publisher": "International Monetary Fund",
+   "url": "https://data.imf.org/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 36,
+   "title": "Canada: real GDP by industry, 23 December 2026",
+   "publisher": "Desjardins Economic Studies",
+   "url": "https://www.desjardins.com/en/savings-investment/economic-studies/canada-real-gdp-industry-23-december-2026.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 37,
+   "title": "FX markets navigate rising risks: currency market commentary, November 2026",
+   "publisher": "State Street Global Advisors",
+   "url": "https://www.ssga.com/us/en/institutional/insights/currency-market-commentary-november-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 38,
+   "title": "Time schedule of SNB publications and events",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 39,
+   "title": "FX Outlook 2027: seven key calls, 12 November 2026",
+   "publisher": "ING Think",
+   "url": "https://think.ing.com/downloads/pdf/article/fx-outlook-2027-seven-key-calls",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 40,
+   "title": "Foreign exchange reserves: breakdown of investments at the end of Q3 2026",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/en/the-snb/mandates-goals/investment-assets/reserves-bonds",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 41,
+   "title": "Discount on Western Canada Select oil narrows, 11 December 2026",
+   "publisher": "Reuters via BOE Report",
+   "url": "https://boereport.com/2026/12/11/discount-on-western-canada-select-oil-narrows-4/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 42,
+   "title": "Canada: Consumer Price Index, 14 December 2026",
+   "publisher": "Desjardins Economic Studies",
+   "url": "https://www.desjardins.com/en/savings-investment/economic-studies/canada-cpi-14-december-2026.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 43,
+   "title": "Bank of Canada Governor Tiff Macklem to step down in June 2027",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-governor-tiff-macklem-to-step-down-in-june-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 44,
+   "title": "Summary of Economic Projections, 9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 45,
+   "title": "Swiss-based businesses in Canada: a footprint, 2026 edition",
+   "publisher": "Swiss Federal Department of Foreign Affairs",
+   "url": "https://www.schweiz-kanada.eda.admin.ch/dam/en/eda-cms/uIVJWQwtNPTh/The%20Swiss-based%20Business%20Presence%20in%20Canada%20-%202026%20Edition.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 46,
+   "title": "Bilateral relations Switzerland-Canada",
+   "publisher": "Swiss Federal Department of Foreign Affairs",
+   "url": "https://www.eda.admin.ch/en/bilateral-relations-switzerland-canada",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 47,
+   "title": "FX Weekly, 11 December 2026",
+   "publisher": "MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/fx-weekly-11-december-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 48,
+   "title": "Foreign Exchange Outlook, December 2026",
+   "publisher": "Scotiabank Economics",
+   "url": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/foreign-exchange-outlook/fxoutlookDecember2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 49,
+   "title": "US to further raise tariffs on Canadian vehicles, 1 January 2027",
+   "publisher": "RTE",
+   "url": "https://www.rte.ie/news/2027/0101/1604444-canadian-vehicles/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 50,
+   "title": "Carry traders eye franc and krona as yen's funding appeal ebbs, 17 September 2026",
+   "publisher": "The Star",
+   "url": "https://www.thestar.com.my/business/business-news/2026/09/17/carry-traders-eye-franc-and-krona-as-yens-funding-appeal-ebbs",
+   "date_accessed": "2027-01-01"
+  }
+ ]
+}

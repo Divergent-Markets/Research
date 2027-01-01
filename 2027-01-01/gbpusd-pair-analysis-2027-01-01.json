@@ -1,0 +1,1810 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "GBPUSD",
+  "base_currency": "GBP",
+  "quote_currency": "USD",
+  "valuation_date": "2027-01-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "2027-01-01",
+  "quote_dossier_date": "2027-01-01"
+ },
+ "pair_convention": {
+  "spot_reference": "GBP/USD 1.26748",
+  "spot_explanation": "GBP/USD at 1.26748 (31 December 2026 close) means 1 GBP = 1.26748 USD. Rising = GBP strengthening vs USD. Falling = GBP weakening vs USD. One pip is 0.0001.",
+  "bullish_means": "pair RISES (GBP strengthens vs USD)",
+  "bearish_means": "pair FALLS (GBP weakens vs USD)",
+  "base_dossier_tactical_stance": "Bearish, conviction 3 of 5 (score -0.3426)",
+  "quote_dossier_tactical_stance": "Bullish, conviction 2 of 5 (score +0.2347)"
+ },
+ "executive_summary": "GBP/USD closed 2026 at 1.26748 dollars per pound, its lowest close in 52 weeks, after falling 2.62% over one month, 4.15% over three months and 5.34% over six. Our four-week stance is Bearish at conviction 2, and our one-to-three-month stance is Neutral at conviction 1. The bearish case is narrow: swaps price an 82% chance of a Bank of England hike on 4 February, we put it at 65%, and the UK labour and inflation releases of 19-20 January are where that gap can close. Set side by side, the two economies look more alike than the separate currency views suggest, because weak UK activity sits opposite a US growth tracker of 0.8% and near-zero US payroll growth. The ten-year gilt yielded 7bp less than the ten-year Treasury on 31 December, against 23bp more on November monthly averages, while the US runs the larger external and fiscal deficits. We expect 1.2560 by 2027-01-29 and 1.2650 by 2027-03-31. The main caveat is entry: spot sits 29 pips above the first support zone, and US payrolls on 8 January can squeeze a crowded dollar long before any UK data arrive. We would therefore sell a rally to 1.2740, not the year-end low, and leave the trade on one daily close above 1.2854.",
+ "market_context": {
+  "spot": 1.26748,
+  "performance_1m": "-2.62%",
+  "performance_3m": "-4.15%",
+  "performance_6m": "-5.34%",
+  "performance_1y": "-5.66%",
+  "range_52w_low": 1.26613,
+  "range_52w_high": 1.38621,
+  "range_52w_percentile": 0,
+  "valuation_assessment": "Sterling is 14-16% below purchasing power parity with the dollar: fair value is 1.4768 on OECD 2025 rates and 1.5129 on IMF 2026 rates. Both currencies are expensive against their wider trading partners. The BIS real effective index for November was 113.35 for the UK and 109.43 for the US, the latter at the 96.5th percentile since 1994. The bilateral gap is therefore mostly a statement about the dollar. At 1.26748 the market prices a Fed that moves further above Bank Rate by mid-year and a Bank of England that hikes about twice more. Valuation gives no timing signal inside three months.",
+  "positioning": {
+   "base_cftc_net": "Leveraged funds net short 4,347 sterling contracts and asset managers net short 23,517 (28 December); combined net short of 27,864",
+   "base_cftc_percentile": 53,
+   "quote_cftc_net": "Aggregate speculative dollar long about USD 31.5bn on 24 December, against a peak near USD 49bn in August; 25% of fund managers called it the most crowded trade in mid-December",
+   "quote_cftc_percentile": null,
+   "net_pair_implication": "The net implication is a mild upward skew to surprises, since dollar holders have something to cut and sterling holders do not. A bilateral flow signal comes from the US Treasury's custody table, where the UK line reads USD 944.9bn for October against USD 985.8bn in September and a July peak of USD 998.3bn [24][61]. Custody accounting blurs ownership, so this line captures London's role as an intermediary as well as British investors' own choices [67]. We treat it as weak support for the slower-financing argument, not as proof of it.",
+   "crowding_assessment": "The sterling leg is not stretched, with the combined net short at the 53rd percentile of three years. The dollar leg is heavier, with the long US dollar named the most crowded trade by 25% of fund managers."
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_down",
+   "support_levels": [
+    1.2646,
+    1.256,
+    1.2438,
+    1.2318,
+    1.2237,
+    1.2137,
+    1.1923,
+    1.1912
+   ],
+   "resistance_levels": [
+    1.2729,
+    1.2854,
+    1.3099,
+    1.3208,
+    1.323,
+    1.3355,
+    1.3383,
+    1.3414,
+    1.3547,
+    1.3635,
+    1.3693,
+    1.3734
+   ],
+   "key_moving_averages": "All averages are simple averages of trading-day closes. The trend is down and the averages are stacked bearishly, with spot below all four. 50-day 1.3074 (spot -399 pips, -3.1%); 100-day 1.3241 (-566 pips, -4.3%); 200-day 1.3326 (-651 pips, -4.9%); 200-week 1.2972 (-297 pips, -2.3%). The 200-week average is the main structural reference. It is three weeks since the pair last closed a week above it. The average is still rising at about 5.3 pips a week, so it is moving away from spot, not converging on it. At that pace it reaches about 1.2993 in four weeks and 1.3041 by the end of March. Time alone will not resolve this gap; only a rally would.",
+   "chart_pattern": "Two chart patterns are relevant. FXStreet classified the late-December pause as a bear flag [64], and the 30 December close of 1.26992 then fell below the 1.2717 floor of that pause. FXEmpire's monthly chart puts the year-end price on a support line drawn from the September 2022 low of 1.0362, and names 1.2088 as the next objective if a month ends beneath that line [63]. Zones are ranked by touch count, which matters more than proximity, with distances measured to the middle of each zone. Resistance: 1.2729-1.2854 (6 touches, 117 pips, +0.92%; lower edge 54 pips away); 1.3099-1.3208 (6 touches, 479 pips, +3.78%); 1.3230-1.3355 (6 touches, 617 pips, +4.87%); 1.3547-1.3635 (5 touches, 916 pips, +7.23%); 1.3693-1.3734 (4 touches, 1,039 pips, +8.20%); 1.3383-1.3414 (3 touches, 724 pips, +5.71%). Support: 1.2560-1.2646 (4 touches, 72 pips, -0.57%; upper edge 29 pips away); 1.2318-1.2438 (4 touches, 297 pips, -2.34%); 1.2137-1.2237 (3 touches, 488 pips, -3.85%); 1.1912-1.1923 (2 touches, 757 pips, -5.98%). Resistance is better established than support: the nearest zone above has six touches, the nearest below has four. Average true range over 14 days is 69 pips, or 0.54%, which is the size of a normal day, so spot is less than half a day's range from support. These levels inform entries and exits only and do not affect the stance. We found no dated report of option barriers or large expiries in the pair for early January.",
+   "psychological_levels": [
+    1.25,
+    1.3
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": 7.33,
+   "iv_3m": 7.07,
+   "iv_percentile": 99,
+   "rv_1m": 5.77,
+   "rv_vs_iv": "Realised volatility is 5.77% over 20 days and 5.72% over 60. Implied exceeds realised by 1.56 points at the front and 1.35 points at three months, so option buyers are paying for movement that has not yet happened. The one-month implied reading is at the 99th percentile of readings since 20 August 2026; a full-year percentile is not available.",
+   "risk_reversals": "The 25-delta risk reversal is -0.94 vols at 37 days, -0.76 at 100 days and -0.97 at 191 days, with sterling puts costing more than calls throughout.",
+   "vol_term_structure": "At-the-money implied volatility on 30 December was 7.33% at about 37 days, 7.07% at about 100 days and 7.17% at about 191 days. Barchart's calendar has CME sterling options expiring on 8 January and 5 February [65]. The five-week measure therefore spans US payrolls, both inflation releases, the Fed and the Bank of England, which explains the slightly higher front end.",
+   "vol_regime": "A downtrend with implied volatility rising faster than realised"
+  },
+  "recent_regime": "The pair has made lower highs and lower lows since 4 November, when it traded at 1.3502. It held 1.3011 on 23 November, lost 1.30 on a closing basis on 3 December and dropped from 1.3047 to 1.2913 the day after the Fed's hike. It then spent 16-29 December between 1.2717 and 1.2825, including 17 December, when it closed higher on the day despite the Bank of England's surprise hold. The break came on 30-31 December, in thin trading and alongside a jump in oil and US yields. The dominant narrative is dollar strength built on Fed tightening, with a secondary UK story about how far Bank Rate has left to rise. On a closing basis spot is at the 0th percentile of the 52-week range, 8.1% below the highest close of 1.37954. The intraday low was set on 31 December itself, 13.5 pips below the close.",
+  "citations": [
+   "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html",
+   "https://finance.yahoo.com/markets/currencies/articles/foreign-us-treasury-holdings-rise-222919948.html",
+   "https://ceoworld.biz/2026/12/19/who-held-the-most-u-s-treasuries-in-october-2026/",
+   "https://www.fxstreet.com/news/gbp-usd-price-forecast-technical-setup-points-to-bearish-continuation-202612290557",
+   "https://www.fxempire.com/forecasts/article/forex-forecast-2027-dxy-eyes-110-15-as-eur-usd-breaks-trendline-usd-jpy-tests-164-12-1657272",
+   "https://www.barchart.com/futures/options-expirations"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 4.0,
+  "quote_policy_rate": 4.125,
+  "rate_differential_bps": -12.5,
+  "annualised_carry_bps": -12.5,
+  "pair_3m_iv": 7.073,
+  "pair_3m_iv_source": "CME listed options, 30 December 2026, three-month point at about 100 days",
+  "carry_to_vol_ratio": -0.02,
+  "carry_regime": "negative carry, but close to zero, so it neither pays for nor penalises a position in any meaningful way",
+  "breakeven_move": "One month of carry is worth about one pip and three months about four. A long has no cushion and a short has almost no cost.",
+  "forward_points": {
+   "1m": "+3.1 pips (outright 1.2678, +0.29% annualised)",
+   "3m": "+8.3 pips (outright 1.2683, +0.26% annualised)",
+   "6m": "+19.3 pips (outright 1.2694, +0.30% annualised)"
+  },
+  "carry_assessment": "Annualised carry is -12.5bp for a long GBP/USD position (Bank Rate 4.00% minus the Fed target mid-point of 4.125%, 30 December 2026). Carry is close to zero, so it neither pays for nor penalises a position in any meaningful way. The pair is a view on how the two rate paths are repriced, not on income. The annualised premium between the January and February CME sterling futures was 30.8bp on 30 December; it combines the interest differential with the cross-currency basis, so it is not the policy-rate gap. Forward points are indicative Investing.com quotes of 1 January 2027, applied to the 31 December close. The small sterling premium means a forward seller of the pair earns about 3 pips a month."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.24,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.24,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "Bank Rate is 4.00% and the Fed's target mid-point is 4.125%, so sterling starts 12.5bp behind. The Fed is the only one of the two that decides inside four weeks, on 27 January, and a hike there was 85-88% priced on 30 December, so that move alone is not a reason to sell the pair. The case rests on what is mispriced on the UK side. Overnight swaps put 82% on a Bank of England hike on 4 February as of 31 December; we put it at 65%, because five of nine members held in December and the data since November have undershot the Bank's forecast. The labour and inflation releases of 19 and 20 January are the scheduled route to a lower probability. On the US side we see only a small excess: 80% for January against the 85-88% priced. Relative repricing risk therefore leans against sterling, by a few basis points for the next meetings and by more further along the UK curve.",
+    "key_bilateral_metrics": [
+     "Policy rates: Bank Rate 4.00% against a Fed mid-point of 4.125%, a gap of -12.5bp (30 December)",
+     "Next-meeting pricing: Bank of England hike on 4 February 82% (31 December); Fed hike on 27 January 85-88% (30 December)",
+     "Our probabilities: 65% for the Bank of England in February, 80% for the Fed in January",
+     "Two-year yields on 31 December: gilt 4.72%, Treasury 4.98%, a gap of -26bp",
+     "Ten-year yields on 31 December: gilt 5.14%, Treasury 5.21%, a gap of -7bp, against +23bp on November monthly averages"
+    ],
+    "what_is_priced": "Both hikes are largely priced, so neither is an edge by itself. What is not priced is a UK hike probability that slips toward our 65% after the 19-20 January data while the Fed delivers on schedule.",
+    "citations": [
+     1,
+     2,
+     10,
+     13,
+     14,
+     15,
+     51,
+     52
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 42,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Further out, both curves price more tightening than we expect, and the UK excess is the larger one. The Bank of England's fitted curve, last published for 17 December, put Bank Rate near 4.45% six months ahead with a peak around 4.65%; we expect one hike to 4.25% and a plateau. Futures on 30 December carried about 58-60bp of further Fed tightening through November against the 50bp in the Committee's median projection, which matches our own path to 4.50-4.75%. Put together, the market implies a policy gap of roughly -24bp by mid-year and our path implies about -37bp, so some 13bp of widening against sterling is not in the price. The dates that decide it are 4 February and 18 March for the Bank of England and the Fed's tentatively scheduled 17 March meeting, which carries new projections. Confidence is held near 40 because a Fed signal that it has finished would close the gap from the other side, and because the Bank's Guidance factor draws on part of the same UK repricing.",
+    "key_bilateral_metrics": [
+     "Market-implied Bank Rate about 4.45% at six months, peak about 4.65% (17 December curve) against our 4.25%",
+     "Fed tightening priced: about 58-60bp through November 2027 (30 December) against 50bp in the median projection",
+     "Mid-year policy gap: about -24bp on market pricing, about -37bp on our path",
+     "Survey of market participants (2-4 December): median Bank Rate peak of 4.50% and 3.50% by end-2028"
+    ],
+    "what_is_priced": "The market already has the Fed above the Bank of England by mid-year. It does not have Bank Rate stopping at 4.25%, which is where we and several forecasters see the peak.",
+    "citations": [
+     3,
+     4,
+     12,
+     16,
+     52,
+     53,
+     55
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish. Confidence falls from 50 to 42 because the next four weeks hold a Fed decision but no UK one, whereas over one to three months the Fed's last hike comes into view and can offset the UK repricing.",
+   "carry_analysis": {
+    "reference": "See bilateral_carry_analysis: carry of -12.5bp a year and a carry-to-vol ratio of -0.02 are set out in the Bilateral Carry Analysis section."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Both economies ended the year softer, which is why this factor does not score. In the UK, November inflation of 3.6% came in 0.3 points under the Bank of England's forecast, private-sector regular pay growth slowed to 3.0% and the December flash composite PMI dropped to 50.5. In the US, payrolls shrank by 6,000 in November, the Atlanta Fed's fourth-quarter tracker stood at 0.8% on 23 December and the flash composite PMI fell to 51.3. The growth gap has all but closed: independent forecasts for UK fourth-quarter growth of 0.2-0.3% on the quarter annualise to about the same pace as the US tracker. Inflation still separates the two, with US core CPI at 2.9% and the Fed seeing upside risks, while UK core is 2.8% and the Bank has cut its projected peak. The release order matters. US payrolls on 8 January come first, and we expect about +40,000 against a consensus of +67,000 to +80,000, which would hurt the dollar before the UK data on 19-20 January can hurt sterling.",
+    "key_bilateral_metrics": [
+     "Headline CPI, November: UK 3.6%, US 3.7%",
+     "Core CPI, November: UK 2.8%, US 2.9%",
+     "Flash composite PMI, December: UK 50.5, US 51.3",
+     "Labour market: UK payrolled employees down 57,000 on the year; US payrolls down 6,000 in November",
+     "Unemployment: UK 4.7% (August-October), US 4.0% (November)"
+    ],
+    "what_is_priced": "Near-certain hikes in both countries assume the data hold up. We expect a soft print on each side, so the surprises roughly cancel for the pair even though each could move it on the day.",
+    "citations": [
+     6,
+     7,
+     8,
+     9,
+     13,
+     17,
+     18,
+     19,
+     20,
+     51
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Published forecasts favour the US: the Fed's median has 2027 growth at 2.5%, against a 1.3% average among independent UK forecasters. That gap is consensus and therefore in the price, and the current US tracker suggests the first half will be weaker than the median implies. The UK faces the less comfortable mix in the first quarter, because the 26% rise in the household energy cap on 1 January lifts inflation toward 4% while real regular pay is flat. US inflation should ease from March as last year's energy shock leaves the annual comparison, which would take pressure off the Fed at about the same time. The UK fourth-quarter GDP estimate on 12 February and January inflation on 17 February will show whether the squeeze is biting. What UK weakness means for Bank Rate is already scored under policy and rates, so counting it again here would overstate the case. With a known growth gap and two slowing economies, we leave the factor Neutral.",
+    "key_bilateral_metrics": [
+     "2027 growth: UK 1.3% (independent average, December), US 2.5% (Fed median, December)",
+     "Inflation outlook: UK peak near 4% in mid-2027 (Bank staff); US core PCE 2.7% for 2027 (Fed median)",
+     "UK real regular pay growth 0.0% (August-October)",
+     "UK unemployment forecast of 5.0% for the fourth quarter of 2027, against 4.7% now",
+     "UK household energy cap up 26% from 1 January 2027"
+    ],
+    "what_is_priced": "Stronger US growth and a UK inflation hump are both in published forecasts. The open question is whether US growth slows toward the UK pace faster than forecasters expect, and the evidence is not yet decisive.",
+    "citations": [
+     1,
+     7,
+     8,
+     12,
+     18,
+     19,
+     51,
+     57
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence slips slightly beyond one month because the outcome depends on which economy slows first, and the releases that would settle it arrive from mid-February.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "GBP/USD has low sensitivity to risk appetite, and the signals are mixed. Equity volatility looks calm, with the VIX at 16.82 on 30 December, while credit is less relaxed: US high-yield spreads were 356bp, near the top of their 2026 range. The dollar's haven link returned in December, when daily moves in US equities and the broad dollar index were negatively correlated at about -0.48. That would favour the dollar if equities fell. The link is unstable, however, having been close to zero in November, and sterling is neither a haven nor a high-beta currency at present. Fund managers also hold very little cash, 3.5% of assets in the mid-December Bank of America survey, which raises the odds of a sharp move without saying which shock would cause it. An oil shock would help the dollar; an unwind of US technology shares could make foreign holders sell dollars. We do not see a reliable direction for this pair over four weeks.",
+    "key_bilateral_metrics": [
+     "VIX 16.82 on 30 December, after a 2026 high of 35.89 on 20 November",
+     "US high-yield spread 356bp on 30 December, about the 93rd percentile of its 2026 range",
+     "Correlation of US equities with the broad dollar: about -0.48 in December to the 24th, near zero in November",
+     "Fund manager cash 3.5% of assets (mid-December survey)"
+    ],
+    "what_is_priced": "Equity options price a quiet January while credit spreads do not. The gap argues for larger moves in general, not for a particular direction in GBP/USD.",
+    "citations": [
+     22,
+     35,
+     36,
+     37
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Over one to three months the risk channel could work either way. If the Fed's tightening ends in the spring, as many fund managers expect, a calmer market would reduce demand for dollars and allow some recovery in sterling. If credit tightens further or the large US technology companies run into financing trouble, the first reaction would probably favour the dollar through demand for cash. A longer episode centred on US assets could reverse that, because foreign holders of US securities carry little currency protection and would have to sell dollars to add it. The UK has its own exposure through its large financial sector, which would make sterling vulnerable in a credit event. Fund managers named an AI bubble and an AI credit event as their two largest tail risks in December. These outcomes carry similar weight and opposite signs, and sterling's sensitivity to equities is small in any case. A weight of only 0.05 is appropriate, and the stance is Neutral.",
+    "key_bilateral_metrics": [
+     "Top tail risks in the December fund manager survey: AI bubble 35%, AI credit event 34%",
+     "US high-yield spread 356bp on 30 December within a 2026 range of 260-391bp",
+     "VIX fourth-quarter average 20.11 against 16.82 on 30 December"
+    ],
+    "what_is_priced": "Markets price a benign end to the global tightening cycle. We see wider tails than that, but they point in opposite directions for the dollar leg and so give no edge in the pair.",
+    "citations": [
+     22,
+     35,
+     36
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral at the same confidence. Near-term shocks lean slightly toward the dollar and later ones are two-sided, but sterling's weak link to risk appetite keeps the factor from scoring at either.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.06,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 40,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Positioning is lopsided on the dollar leg and flat on the sterling leg, which makes it a modest counterweight to the rates view. CFTC data for 28 December show leveraged funds net short 4,347 sterling contracts and asset managers net short 23,517, the smallest asset-manager short in a year. The dollar is where investors are concentrated: Reuters put the aggregate speculative long at about USD 31.5bn on 24 December, and a quarter of fund managers called it the most crowded trade. A US payroll miss on 8 January would therefore press dollar holders to cut, with no comparable sterling long to offset it. Two things limit the signal. The dollar long is well below its August peak of roughly USD 49bn, and the heaviest shorts against it are in the euro, so sterling would benefit second-hand. Options traders are also paying more for sterling puts than calls. We score the factor Bullish at low confidence.",
+    "key_bilateral_metrics": [
+     "Leveraged funds net short 4,347 sterling contracts (28 December)",
+     "Asset managers net short 23,517 sterling contracts (28 December), from 145,735 on 13 October",
+     "Aggregate speculative dollar long about USD 31.5bn (24 December) against a peak near USD 49bn in August",
+     "Long US dollar named the most crowded trade by 25% of fund managers (mid-December)",
+     "Sterling 25-delta risk reversal at about five weeks: -0.94 vols, puts over calls (30 December)"
+    ],
+    "what_is_priced": "Investors are positioned for a January Fed hike and continued dollar strength. They are not positioned for a US data miss, and sterling futures hold no crowded long that would dampen a rebound.",
+    "citations": [
+     21,
+     22,
+     23
+    ]
+   },
+   "strategic": {
+    "stance": "Bullish",
+    "confidence": 42,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Over one to three months the question is who buys each currency at the margin. Foreign official holders have been reducing Treasuries, to USD 3,700.7bn at the end of October from USD 4,011.0bn in February, and private purchases of US securities have slowed from the previous year. Once the Fed signals it is finished, overseas owners of US assets have a reason to raise currency protection, which means selling dollars. The UK picture is more balanced than strong. Asset managers have closed most of their sterling short, so that source of buying is largely used up, and non-residents trimmed UK portfolio holdings by GBP 6.8bn in the third quarter. Sterling therefore gains mainly because the dollar side is weaker, not because UK inflows are compelling. The timing is uncertain, and official selling coexisted with a firm dollar in 2026. That keeps confidence low although the direction is Bullish for the pair.",
+    "key_bilateral_metrics": [
+     "Foreign official Treasury holdings USD 3,700.7bn at end-October against USD 4,011.0bn in February",
+     "Asset-manager sterling short cut by 84% between 13 October and 28 December",
+     "Non-residents reduced UK portfolio holdings by GBP 6.8bn in the third quarter of 2026",
+     "Aggregate speculative dollar long about USD 31.5bn (24 December)"
+    ],
+    "what_is_priced": "The retreat of official buyers is widely known, but the market treats private demand as a full offset. We think that offset weakens once the Fed stops raising rates.",
+    "citations": [
+     21,
+     23,
+     24,
+     25
+    ]
+   },
+   "horizon_split": "Both horizons are Bullish at low confidence but on different evidence. Within four weeks it is a crowded dollar long facing a payroll report; beyond that it is slower foreign financing of the US.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Flat sterling against a crowded dollar long gives a mild upward skew to surprises in the pair.",
+     "unwind_trigger": "December US payrolls at or below zero on 8 January, or a soft US core inflation print on 13 January, that lowers the priced chance of a 27 January hike.",
+     "historical_analogue": "January 2025, when a consensus dollar long met a turn in rate expectations and was unwound over the following months. The parallel is with the dollar leg and is not specific to sterling.",
+     "contrarian_case": "The crowd owns dollars because the Fed is hiking, yet the hike is almost fully priced and US growth is tracking below 1%. With no large sterling long to liquidate, a US disappointment would lift the pair more readily than an equal UK disappointment would lower it."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Neutral sterling positioning and a dollar reliant on private foreign buyers lean modestly in favour of the pair.",
+     "unwind_trigger": "A Fed statement that stops anticipating further increases, most plausibly around the tentatively scheduled 17 March meeting.",
+     "historical_analogue": "The first half of 2025, when foreign holders raised currency protection on US assets and added to dollar selling after rate expectations had turned.",
+     "contrarian_case": "Forecasters already expect a weaker dollar in 2027, so the truly contrarian view is that it stays firm. That argues against high confidence: structural selling needs a Fed pause to become visible, and the pause could come later than the consensus assumes."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.16,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Energy is the only external driver that moves fast enough to matter in four weeks, and it is sending two messages. Brent rose about 7% on 31 December to around USD 90, which hurts the UK as a net energy importer and helps the US as a net exporter. UK wholesale gas, which matters more for household bills, stood at 163p a therm that day, about 22% lower than a month earlier. Direct trade gives no push in either direction: IMF data show UK goods exports to the US of USD 78.0bn in 2025 against imports of USD 79.8bn, a deficit of only USD 1.8bn. US figures record the same trade as a clear US surplus, so even the sign of any imbalance depends on who measures it. The US general tariff on British goods remains 10%, with no change scheduled in January. Monthly trade releases from both countries fall in the window but rarely shift the pair. The factor is Neutral.",
+    "key_bilateral_metrics": [
+     "UK goods balance with the US: -USD 1.8bn in 2025 (exports 78.0bn, imports 79.8bn)",
+     "US-reported trade with the UK in 2025: exports USD 97.0bn, imports USD 64.8bn",
+     "Brent about USD 90 on 31 December, up about 7% on the day",
+     "UK wholesale gas 163p a therm on 31 December, about 22% lower over a month",
+     "US additional tariff on UK goods: 10%"
+    ],
+    "what_is_priced": "Oil already carries a premium for renewed US strikes on Iran, and gas prices reflect easier Gulf supply. We have no strong view that either is wrong over four weeks.",
+    "citations": [
+     31,
+     32,
+     34,
+     50
+    ]
+   },
+   "strategic": {
+    "stance": "Bullish",
+    "confidence": 46,
+    "evidence_type": [
+     "trade_balance",
+     "valuation"
+    ],
+    "bilateral_analysis": "Both countries run deficits, but the American one is larger and is widening faster. The US current account shortfall reached 4.4% of GDP in the third quarter from 3.2% in the second; the UK's was 1.8%. The stock position differs even more, with net US liabilities of USD 23.18tn against GBP 141.8bn for the UK. Valuation points the same way bilaterally: sterling is some 14-16% below purchasing power parity with the dollar on OECD and IMF estimates, and the dollar's real effective rate for November sat at the 96.5th percentile of its history since 1994. There are real caveats. The OBR expects the UK deficit to average about 3% of GDP over 2026 and 2027, its third-quarter financing leaned on bank flows, and sterling is itself expensive on a trade-weighted basis. The UK also remains exposed to an energy spike. These keep confidence below 50, but measured against the dollar, external accounts favour the pair.",
+    "key_bilateral_metrics": [
+     "Current account, third quarter 2026: UK -1.8% of GDP (excluding precious metals), US -4.4%",
+     "Net international investment position, end-September: UK -GBP 141.8bn, US -USD 23.18tn",
+     "Sterling about 14-16% below purchasing power parity with the dollar",
+     "Real effective exchange rate, November: UK 113.35, US 109.43 (96.5th percentile since 1994)",
+     "OBR forecast for the UK current account: -3.2% of GDP in 2026, -3.1% in 2027"
+    ],
+    "what_is_priced": "Markets treat the US deficit as the by-product of an investment boom that willing private buyers will fund. We think that confidence is vulnerable once US yields stop rising; the valuation gap alone carries no timing signal.",
+    "citations": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     58
+    ]
+   },
+   "horizon_split": "Neutral within four weeks, when energy prices pull both ways, and Bullish over one to three months, when the larger US financing need carries more weight. The factor's weight also rises from 0.06 to 0.16.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "The UK is a net energy importer: higher oil and especially higher natural gas prices weaken sterling through the trade balance and household incomes.",
+    "quote_commodity_profile": "The US is a net energy exporter: higher oil supports the trade balance and has tended to bring haven demand for dollars during the Iran conflict.",
+    "net_effect_calculation": "Step one: oil up is negative for sterling because the UK must import at a higher price. Step two: oil up is mildly positive for the dollar because the US exports energy on balance. Step three: the two effects push the pair the same way, so higher oil lowers GBP/USD. Step four: natural gas up adds a second negative for sterling with little US offset. Falling oil or gas reverses each sign. Scope for the premium to fade: Brent's 31 December settlement of USD 90.33 stands USD 8 above the USD 82.33 average for 2027 in Reuters' December survey of analysts [66].",
+    "scenario_oil_up_10pct": "Negative for the pair: sterling loses on import costs while the dollar gains from energy exports and haven demand.",
+    "scenario_oil_down_10pct": "Positive for the pair: UK import costs fall and part of the dollar's conflict premium fades, although lower UK inflation would also weaken the case for Bank of England hikes.",
+    "dominant_commodity_driver": "Natural gas for UK inflation and the trade balance; Brent for the day-to-day reaction through the dollar."
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.12,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "The two central banks sound different, but the market has heard both. The Fed raised rates unanimously on 9 December, and the minutes released on 30 December show almost all participants expecting to do more. The Bank of England held by five votes to four on 17 December and left a February move open without promising it. That contrast favours the dollar, yet futures already price slightly more Fed tightening than the Committee's own median, so there is little left for its words to add. In London no interest-rate speech by a policymaker is scheduled before the 4 February decision, and the December guidance is mostly reflected in the 82% February pricing. Several Fed Board members speak between 4 and 7 January, ahead of the pre-meeting quiet period. Those appearances could shift expectations for March either way. With guidance largely priced and no UK event in the window, we score the factor Neutral.",
+    "key_bilateral_metrics": [
+     "Last votes: Bank of England 5-4 to hold (17 December), Fed 12-0 to hike (9 December)",
+     "Fed median projection for end-2027: 4.6%, two more increases",
+     "Market pricing of about 58-60bp of Fed tightening through November (30 December) against 50bp in the median",
+     "February Bank of England hike priced at 82% (31 December)"
+    ],
+    "what_is_priced": "The hawkish Fed message is more than fully priced and the Bank of England's conditional message is close to priced for February. Neither leaves a clear four-week edge.",
+    "citations": [
+     1,
+     2,
+     10,
+     11,
+     12,
+     16
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Beyond January the Bank of England has more reason than the Fed to talk its curve down. Its November Report argued that standard policy rules called for a looser stance than the market path, and Governor Bailey has described a more conditional approach once one further increase is delivered. The 4 February decision brings a new Monetary Policy Report, the natural place to repeat that message with a lower inflation peak; the next Report follows on 29 April. The market path peaks some 40bp above the plateau the majority's language suggests. The Fed's gap is far smaller, at about 8-10bp between pricing and its median. Credibility does not rescue sterling either, since households still expect inflation well above target. The main risk is a February Report that endorses the market path with a broad majority for a hike. On the dollar side, a Fed shift from more hikes to enough would also weaken the argument, and the tentative 17 March projections are where it would show.",
+    "key_bilateral_metrics": [
+     "Market peak for Bank Rate about 4.65% (17 December curve) against a 4.25% plateau implied by the majority's language",
+     "Gap between market pricing and central bank guidance: about 40bp for the UK, about 8-10bp for the US",
+     "November Report: inflation at 1.8% in late 2029 on the market path, below the 2% target",
+     "Bank of England Reports due 4 February and 29 April; Fed projections tentatively 17 March"
+    ],
+    "what_is_priced": "UK markets price a Bank that hikes about twice more and then stays high. They do not price the Bank repeating in February that its path need not go that far.",
+    "citations": [
+     1,
+     3,
+     5,
+     12,
+     16,
+     52,
+     53
+    ]
+   },
+   "horizon_split": "Neutral within four weeks because both messages are largely priced and the Bank of England has no rate event. Bearish over one to three months because the 4 February Report gives the Bank a platform to lean against a curve that sits well above its guidance.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "Iran is the event risk that matters most for this pair, and it is no longer hidden. Oil jumped on 31 December after Washington reviewed options for new strikes; President Trump later played down any immediate action while declining to rule it out. Renewed fighting would hurt sterling and help the dollar, and we put the chance at 15-25% over four weeks. Much of that premium is visible in Brent near USD 90, so a quiet month would let it fade and would favour sterling. US data releases on 8 and 13 January are the main scheduled threats to the dollar, while the UK data of 19-20 January are the main threat to sterling. Bilateral relations are calm: the US tariff on British goods is unchanged at 10%. Britain is also reported to be outside the 14 economies facing proposed additional US duties, which we treat as unconfirmed. The tails are similar in weight and opposite in sign.",
+    "key_bilateral_metrics": [
+     "Our probability of renewed large-scale US strikes on Iran within four weeks: 15-25%",
+     "Brent about USD 90 on 31 December",
+     "Implied volatility about five weeks 7.33% against 7.07% near three months (30 December), a small event premium",
+     "US additional tariff on UK goods unchanged at 10%"
+    ],
+    "what_is_priced": "Oil prices include a conflict premium and currency options only a small one. The size of moves may be underpriced, but the balance of outcomes does not favour one direction clearly.",
+    "citations": [
+     33,
+     34,
+     50
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "From February the calendar loads political risk on both sides. In Washington the federal debt limit is expected to bind in February or March, government funding runs out on 19 March, and a Democratic Congress faces a Republican president. We put the odds of a shutdown longer than two weeks at 25%, and public pressure on the Fed adds an institutional risk. In London the Spring Forecast is due in March on a date not yet announced, with a thin margin against the fiscal rules, and local elections follow on 6 May. We give a UK fiscal credibility episode a 15% chance. It is less likely than a US funding lapse, but sterling has historically reacted harder to fiscal scares than the dollar has to shutdowns. Multiplying probability by likely impact leaves the two sides close to even. Energy escalation remains a further risk against sterling and a settlement with Iran an upside one. The factor is Neutral.",
+    "key_bilateral_metrics": [
+     "US government funding expires 19 March 2027",
+     "US debt limit of USD 41.1tn expected to bind in February or March",
+     "Our probability of a US shutdown longer than two weeks: 25%",
+     "Our probability of a UK fiscal credibility episode: 15%"
+    ],
+    "what_is_priced": "Neither country carries a visible political premium. We think both are slightly underpriced, which argues for larger swings around March and not for a direction.",
+    "citations": [
+     27,
+     42,
+     43,
+     56
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. In January the balance is between an Iran shock and US data risk; from February it is between US funding deadlines and the UK fiscal calendar.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 54,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Public finances are stronger in the UK than in the US on recent flow, but nothing scheduled in January turns that into a currency move. UK borrowing for April to November was GBP 8.5bn below the official profile, although part of the undershoot reflects accounting revisions and provisional spending data. The US deficit for the 2026 fiscal year was 6.2% of GDP, and net interest costs are still climbing. Heavy US supply is due, with USD 800bn of net borrowing planned for January to March. Extra supply can lift yields and attract buyers as easily as it can raise concern, so its effect on the dollar over four weeks is unclear. In the UK the December borrowing figures on 22 January are a minor release. The larger test, January tax receipts on 19 February, falls outside the window. The differential is not currently material to the pair at this horizon.",
+    "key_bilateral_metrics": [
+     "Budget deficit: UK 4.2% of GDP forecast for 2026-27, US 6.2% of GDP in fiscal 2026",
+     "UK borrowing April-November: GBP 117.1bn, GBP 8.5bn below profile",
+     "US net marketable borrowing estimate for January-March: USD 800bn"
+    ],
+    "what_is_priced": "Heavy US issuance and calm UK finances are both known. We expect no fiscal news in January large enough to move GBP/USD on its own.",
+    "citations": [
+     27,
+     40,
+     44,
+     46,
+     51
+    ]
+   },
+   "strategic": {
+    "stance": "Bullish",
+    "confidence": 42,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Over one to three months the US fiscal position is the weaker of the two and has the nearer deadlines. Interest took 19.5% of US federal receipts in fiscal 2026, against 7.7% of revenue forecast for the UK in 2026-27. Market rates are also further from official assumptions in the US, where the ten-year yield of 5.21% on 31 December compares with 4.2% in the budget office's baseline; the UK gap is small, at 5.14% against an assumed average near 5.0%. The debt limit and the 19 March funding date will draw attention to those numbers. The UK is not safe ground. The margin against its main fiscal rule is GBP 14.5bn, with only a 56% chance of being met, and the Spring Forecast in March will test it. Sterling also lacks the dollar's reserve status, so a UK scare would do more damage than the ratios suggest. The comparison favours the pair, with confidence held near 40.",
+    "key_bilateral_metrics": [
+     "Interest burden: US 19.5% of federal receipts (fiscal 2026), UK 7.7% of revenue (2026-27 forecast)",
+     "Ten-year yield against official assumption: US 5.21% against 4.2%, UK 5.14% against about 5.0%",
+     "UK margin against the fiscal mandate: GBP 14.5bn, 56% probability of being met",
+     "US debt limit: USD 41.1tn, expected to bind in February or March"
+    ],
+    "what_is_priced": "Markets accept a US deficit near 6% of GDP as permanent and attach little risk to the spring deadlines. We think adverse headlines in March are more likely than that implies.",
+    "citations": [
+     14,
+     15,
+     27,
+     42,
+     43,
+     44,
+     45,
+     56
+    ]
+   },
+   "horizon_split": "Neutral in January, when neither country has a fiscal event that matters for the currency. Bullish over one to three months, as the US debt limit and funding deadline bring the weaker position into focus.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "We judge this factor on the options market alone; trend and price levels are covered in the trade plan below. On 30 December at-the-money implied volatility was 7.33% at about five weeks and 7.07% near three months. The slightly higher front end fits a calendar that holds US payrolls, inflation releases in both countries, the Fed on 27 January and the Bank of England on 4 February. Sterling puts cost 0.94 vols more than calls at the short tenor. That skew shows demand for protection against a lower pound, but it is also the price of that protection, so it says the downside view is popular more than it says the view is right. It has to be weighed against flat futures positioning. GBP/USD is among the most liquid currency pairs, so execution is not a constraint once the New Year holiday passes. With hedging demand already in the price, the vol surface gives no independent direction.",
+    "key_bilateral_metrics": [
+     "At-the-money implied volatility: 7.33% at about 37 days, 7.07% at about 100 days (30 December)",
+     "25-delta risk reversal at about 37 days: -0.94 vols, sterling puts over calls (30 December)",
+     "25-delta butterfly at about 37 days: 0.18 vols (30 December)"
+    ],
+    "what_is_priced": "Options price a modest premium for the January and early February events and a clear preference for sterling downside protection. Both are already paid for, so neither is an edge.",
+    "citations": [
+     21
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Further out the volatility curve is almost flat, with about 7.07% near three months and 7.17% near six. That shape says traders expect neither a crisis nor a return to very quiet conditions. The preference for sterling puts extends along the curve, at 0.76 vols near three months and 0.97 near six, so longer-dated hedgers share the caution seen at the front. Persistent skew of this kind usually reflects ongoing hedging by holders of UK assets as much as a directional bet. The period covers the 4 February Monetary Policy Report, the March central bank meetings and the UK Spring Forecast, yet the curve shows no distinct bump for them. That suggests the March cluster may be underpriced as a source of movement. It does not tell us which way the pair would go. We therefore keep the factor Neutral and give it little influence at a weight of 0.03.",
+    "key_bilateral_metrics": [
+     "At-the-money implied volatility: 7.07% at about 100 days, 7.17% at about 191 days (30 December)",
+     "25-delta risk reversal: -0.76 vols at about 100 days, -0.97 at about 191 days (30 December)",
+     "Spread between six-month and three-month implied volatility: about 0.1 points"
+    ],
+    "what_is_priced": "The curve prices steady volatility of about 7% and a lasting bias toward sterling puts. It assigns no visible extra premium to the cluster of events in March.",
+    "citations": [
+     52,
+     53
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral at equal confidence. The short end carries a small event premium and the longer end does not, but in neither case does the options market add a direction that is not already paid for.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "Implied volatility near 7% with a mild premium at the front and sterling puts costing more than calls. Protection against a lower pound is available but not cheap relative to upside.",
+    "directional_expression": "With low conviction and almost no carry cost, a spot or forward position expresses the tactical view simply. Option structures that sell part of the put skew are more efficient than buying sterling puts outright.",
+    "event_timing_consideration": "US payrolls on 8 January can go against the view before the UK releases of 19-20 January can help it. The Fed on 27 January and the Bank of England on 4 February follow within nine days of each other.",
+    "liquidity_note": "A highly liquid major pair with tight pricing in normal conditions. Liquidity in the first days of January is thinner than usual, which can exaggerate reactions to headlines."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.11,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.12,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 44,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Dollars are becoming slightly scarcer without any sign of stress, which supports the quote side of the pair. The Treasury held USD 925.2bn in its Fed account on 30 December and aims for USD 1.0tn, while planning USD 800bn of net borrowing this quarter; both draw cash out of the banking system. Bank reserves fell to USD 2,954.4bn in the latest weekly figures. The Fed's own purchases of bills, about USD 10bn for the month to 14 January, are too small to replace that. Overnight secured funding cost 4.20% on 30 December, 5bp above the rate paid on reserves. In sterling terms, the premium between near-dated CME futures annualised to 30.8bp, wider than the 12.5bp policy gap, which hints at a modest premium for dollars around year-end. That part may fade in January. No dated quote for the sterling cross-currency basis was available, so confidence stays in the mid-40s.",
+    "key_bilateral_metrics": [
+     "Secured overnight rate 4.20% against 4.15% paid on reserves (30 December)",
+     "Bank reserves USD 2,954.4bn (30 December), down USD 51.8bn on the week",
+     "Treasury cash balance USD 925.2bn against a USD 1.0tn target",
+     "CME sterling futures roll premium 30.8bp annualised against a 12.5bp policy gap (30 December)"
+    ],
+    "what_is_priced": "Money markets price calm conditions once year-end passes. We think the combined drain from Treasury borrowing and cash rebuilding is not fully reflected, though the effect on the dollar should be modest.",
+    "citations": [
+     38,
+     39,
+     40,
+     41
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": "rates",
+    "bilateral_analysis": "The support fades and may reverse after January. If the debt limit binds in February or March as expected, the Treasury will have to spend down its cash, which puts reserves back into the banking system and eases dollar funding. The April tax date would pull the other way just beyond our horizon, and Fed staff expect reserves to fall noticeably at that point. The Fed has shown it will respond: it bought about USD 40bn of bills a month from late 2025 to April 2026 and could return to that pace. Sterling has no funding strain of its own, and there is no evidence of offshore dollar shortage, with central bank swap lines barely used. The sequence runs from mild scarcity now to easier conditions in late winter and possible tightness again in the spring. Over one to three months those phases largely cancel, so the factor is Neutral for the pair.",
+    "key_bilateral_metrics": [
+     "Debt limit expected to bind in February or March, implying a rundown of Treasury cash",
+     "Fed bill purchases about USD 10bn a month now against about USD 40bn from December 2025 to April 2026",
+     "Central bank dollar swap lines USD 0.35bn outstanding (30 December)"
+    ],
+    "what_is_priced": "Markets expect an orderly first quarter with the Fed's facilities containing any pressure. We agree, and see the tightening and easing phases as roughly offsetting.",
+    "citations": [
+     11,
+     39,
+     40,
+     41,
+     42
+    ]
+   },
+   "horizon_split": "Bearish for the pair within four weeks, while Treasury cash rebuilding drains dollars. Neutral over one to three months, because a binding debt limit would return that cash and the Fed can enlarge its purchases.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": false,
+   "adjustments": []
+  },
+  "tactical": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 50,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.24,
+     "weighted_contribution": -0.12
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.18,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 1,
+     "confidence": 40,
+     "conf_adj_score": 0.4,
+     "weight": 0.1,
+     "weighted_contribution": 0.04
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.06,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 54,
+     "conf_adj_score": 0.0,
+     "weight": 0.04,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": -1,
+     "confidence": 44,
+     "conf_adj_score": -0.44,
+     "weight": 0.11,
+     "weighted_contribution": -0.0484
+    }
+   ],
+   "net_weighted_score": -0.1284,
+   "score_interpretation": "A score of -0.1284 is Bearish but only just past the -0.10 threshold. One factor, relative policy, supplies most of it, dollar funding adds a little and positioning takes some back; the other seven do not score. This is a narrow call, not a broad one, and removing either Bearish factor would turn it Neutral or better.",
+   "rationale": "We expect GBP/USD to weaken over the next four weeks, with conviction of 2 out of 5. Relative policy decides the call at a weight of 0.24, with dollar funding in support at 0.11; growth and inflation, the second-heaviest factor at 0.18, is Neutral because both economies are slowing. The net score is -0.1284, a Bearish reading built on a narrow base. Our separate views of the two currencies reinforce each other, Bearish on sterling and Bullish on the dollar, but comparing them directly removes much of the apparent strength. Weak UK data sit opposite a US growth tracker of 0.8%, and the Fed's January hike was already 85-88% priced on 30 December. What remains is a UK-specific edge: swaps gave an 82% chance of a Bank of England hike on 4 February as of 31 December, and we put it at 65%. Labour data on 19 January and inflation on 20 January are the points at which that gap can close. The Fed decision on 27 January then matters mainly for what it says about March. The path of least resistance is modestly lower, but it is unlikely to be smooth, because US payrolls arrive first on 8 January and we expect them to miss consensus. A crowded dollar long makes that the clearest risk to the view. Renewed US strikes on Iran would work in its favour, though oil already carries part of that premium. Conviction is not higher because the edge in February pricing amounts to only a few basis points and rests on two UK releases. It is not lower because no scheduled event before those releases is likely to raise the UK rate path, and holding the view costs almost nothing in carry.",
+   "g10_relative_ranking": "Among sterling pairs, GBP/USD is the clearest place for a Bearish sterling view, because the dollar is the strongest currency on our four-week scores while sterling still holds a large rate advantage over the euro and the franc. Among dollar pairs, AUD/USD has a marginally weaker base currency and a central bank priced to cut, so GBP/USD ranks just behind it as a dollar long.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "GBP/USD 1.2560",
+     "timeframe": "By 2027-01-29 (four weeks)",
+     "conditions": [
+      "UK inflation on 20 January prints 3.4-3.6% and private-sector pay growth is 3.0% or lower",
+      "The priced chance of a 4 February hike slips from 82% toward 65%",
+      "The Fed hikes on 27 January and keeps further increases in view",
+      "Brent holds between USD 80 and USD 100"
+     ],
+     "path": "A move of -115 pips (-0.9%) from spot in two phases. To about 13 January, thin liquidity and US data make a rebound into 1.2729-1.2854 more likely than a clean break lower. The UK releases of 19-20 January then reduce February pricing and the pair tests 1.2560-1.2646, with the move expected to slow near 1.2560."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/USD 1.2900",
+     "conditions": [
+      "US payrolls at or below zero on 8 January, or core CPI of 0.1% on 13 January, take the January Fed hike below 60%",
+      "UK inflation prints 3.8% or higher and the February hike becomes fully priced"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/USD 1.2440",
+     "conditions": [
+      "UK inflation at 3.3% or lower takes the February hike below 50%",
+      "Renewed US strikes on Iran lift Brent above USD 100, or the Fed signals more than two further hikes"
+     ]
+    }
+   },
+   "path_expectation": "We expect two phases. In the first, to about 13 January, thin liquidity and US data make a rebound into 1.2729-1.2854 more likely than a clean break lower, with 1.2740 less than one normal day away. In the second, the UK releases of 19-20 January reduce February pricing and the pair tests 1.2560-1.2646. The Fed on 27 January is a two-way risk, because a delivered hike into a crowded dollar long can produce a brief bounce. We expect the move to slow near 1.2560, since four prior turning points sit in that zone. Implied volatility should stay above realised until the 5 February option expiry passes.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if: the priced chance of a 4 February hike falls to 65% or below while the January Fed hike stays at 80% or above; or UK inflation prints 3.4% or lower with services inflation at 3.5% or lower. A lower price on its own does not raise conviction; the evidence has to come from rates and data.",
+     "Increase to 4 if: both conditions for 3 are met and the two-year gilt-Treasury gap widens beyond -45bp (from -26bp on 31 December)."
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if: US payrolls are at or below zero on 8 January and the January Fed hike falls below 70%; or the priced chance of a 4 February hike rises to 90% or above.",
+     "Exit to Neutral if: GBP/USD records one daily close above 1.2854; or the Fed holds on 27 January."
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+180 pips (+1.4%) from 1.2740 to 1.2560",
+    "downside_case_loss": "Loss at the exit level: -114 pips (-0.9%), or -144 pips with the allowance for a close beyond it",
+    "risk_reward_ratio": "1.6 to 1 from 1.2740 at the exit level. From spot it is 0.6 to 1 (115 pips against 179), which is why we do not sell at 1.2675.",
+    "expected_value": "Expected value of the pair: (50% x -115) + (25% x +225) + (25% x -235) = about -60 pips (-0.5%) from spot; the upside case is +225 pips (+1.8%) and the downside case -235 pips (-1.9%). Expected value of the trade if filled: a rally to 1.2740 makes the adverse outcome more likely, so we use 45% target, 40% exit and 15% expiry near entry. (45% x 180) - (40% x 144) = about +23 pips. Chance of a fill: roughly 75-80% before the order expires, on current implied volatility.",
+    "asymmetry_assessment": "The edge is positive but thin, and it depends on entry. If the order is not filled, we accept missing the move. Any position still held into the 4 February decision should be half size. Trade plan: short GBP/USD (tactical stance); sell at 1.2740, 65 pips above spot, inside the lower edge of the six-touch resistance zone; order valid to the close on 2027-01-26, expiring before the Fed decision; target 1.2560, the lower edge of the first support zone; exit on one daily close above 1.2854, the top of the resistance zone and the level at which the view is wrong; time limit 2027-01-29, the end of the tactical horizon; size to risk 0.5% of capital, about 44% of capital in notional, sized on 144 pips: 114 to the exit level plus 30 for a close beyond it."
+   }
+  },
+  "strategic": {
+   "net_stance": "Neutral",
+   "conviction": 1,
+   "overall_confidence": 50,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": -1,
+     "confidence": 42,
+     "conf_adj_score": -0.42,
+     "weight": 0.24,
+     "weighted_contribution": -0.1008
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 1,
+     "confidence": 42,
+     "conf_adj_score": 0.42,
+     "weight": 0.06,
+     "weighted_contribution": 0.0252
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 1,
+     "confidence": 46,
+     "conf_adj_score": 0.46,
+     "weight": 0.16,
+     "weighted_contribution": 0.0736
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.12,
+     "weighted_contribution": -0.06
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 1,
+     "confidence": 42,
+     "conf_adj_score": 0.42,
+     "weight": 0.07,
+     "weighted_contribution": 0.0294
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.03,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0.0,
+     "weight": 0.12,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": -0.0326,
+   "score_interpretation": "A score of -0.0326 is Neutral with a slight negative sign. It reflects a real conflict, not an absence of evidence: UK rates and guidance subtract about 0.16, while US external, fiscal and flow weaknesses add about 0.13.",
+   "rationale": "Over one to three months we are Neutral on GBP/USD, with conviction of 1 out of 5. Two groups of factors pull against each other. Policy and rates, at a weight of 0.24, and guidance, at 0.12, are Bearish because UK markets price a peak in Bank Rate near 4.65% on the 17 December curve, while we and several forecasters expect 4.25%. The external balance, at 0.16, along with fiscal risk and flows, is Bullish because the US runs the larger current account deficit, the larger budget deficit and the heavier reliance on foreign buyers. The resulting score of -0.0326 is too small to support a direction. Our standalone sterling view is Bearish at this horizon and our dollar view is Neutral with a negative lean; set side by side, several UK weaknesses turn out to be smaller than their US equivalents. The market already prices the Fed above the Bank of England by mid-year, so the unpriced part of the rates argument is only about 13bp. The unpriced part of the structural argument is larger but has no fixed date, and it probably needs the Fed to stop first. The path of least resistance is therefore two-stage, with sterling soft through the 4 February Monetary Policy Report and steadier once the end of Fed tightening comes into view. The Fed meeting tentatively set for 17 March and the Bank of England on 18 March are the likely turning point, followed at once by the 19 March US funding deadline. Conviction is at the minimum because the two halves of the argument arrive in sequence and we cannot time the handover with confidence. A February Report that endorses the market path would tilt the balance up; a further rise in US core inflation would tilt it down.",
+   "g10_relative_ranking": "At this horizon GBP/USD sits near the bottom of the list for directional opportunity, since the two currencies score close together. The franc and the Scandinavian currencies offer clearer alternatives to the dollar if its structural weaknesses start to matter, and the euro offers a clearer contrast with sterling because the rate gap between them is far wider.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "GBP/USD 1.2650",
+     "timeframe": "By 2027-03-31 (about three months)",
+     "conditions": [
+      "The Bank of England hikes at most once and its February Report points to a plateau near 4.25%",
+      "The Fed hikes twice by the spring and then signals a pause",
+      "The US funding deadline and UK Spring Forecast pass without a credibility shock"
+     ],
+     "path": "A move of -25 pips (-0.2%) from spot within a range of 1.2438-1.2972, broken by a weekly close below 1.2438 or a weekly close above 1.2972."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/USD 1.3100",
+     "conditions": [
+      "The Fed signals at or before its March meeting that hikes are complete and dollar longs are cut",
+      "The February Report endorses the market path for Bank Rate",
+      "Brent falls below USD 75"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/USD 1.2240",
+     "conditions": [
+      "The Bank of England holds in both February and March while the Fed hikes twice",
+      "The Spring Forecast erodes the GBP 14.5bn fiscal margin and gilt yields rise as sterling falls",
+      "Or an oil shock takes Brent above USD 110"
+     ]
+    }
+   },
+   "path_expectation": "The expected path is down first and then sideways to higher. Sterling should be softest from late January to mid-February, when UK pricing adjusts and the February Report is published, with lows between 1.2438 and 1.2560. The 17 February inflation release, lifted by the energy cap, gives the first scheduled support. From then to mid-March we expect a broad range as attention moves from the Bank of England to the end of Fed tightening. The 17-19 March cluster decides whether the pair leaves that range. Options give roughly a 45% chance that the pair ends March between 1.2438 and 1.2972, close to our 50%.",
+   "conviction_ladder": {
+    "current": 1,
+    "increase_conditions": [
+     "Move to Bullish, conviction 2, if: the Fed signals its hikes are complete while the priced peak in Bank Rate stays at 4.50% or above; or the 4 February vote is 7-2 or wider for a hike with inflation at or above 2.0% at the two-year point on the market path.",
+     "Move to Bullish, conviction 3, if: either condition above is met and US core PCE falls below 3.2%."
+    ],
+    "decrease_conditions": [
+     "Move to Bearish, conviction 2, if: the Bank of England holds on 4 February and the Fed's March projections lift the end-2027 median above 4.75%.",
+     "Move to Bearish, conviction 3, if: the conditions for Bearish 2 are met and gilt yields rise more than 25bp in a week while GBP/USD falls.",
+     "Price check: a weekly close above 1.2972 or a weekly close below 1.2438 triggers a full review, not an automatic change of stance."
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "-25 pips (-0.2%); no position is held at this horizon",
+    "downside_case_loss": "-435 pips (-3.4%)",
+    "risk_reward_ratio": "Ratio of upside to downside: about 1 to 1 (+425 pips / +3.4% against -435 pips / -3.4%)",
+    "expected_value": "(50% x -25) + (25% x +425) + (25% x -435) = about -15 pips (-0.1%)",
+    "asymmetry_assessment": "There is none worth paying for. The two tails are almost equal in size and probability, and expected value is smaller than a quarter of one normal day."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "ING (table updated 15 December 2026): 1.31 for the end of the first quarter of 2027, 1.33 for the second and 1.36 for the fourth. MUFG (1 December 2026): 1.3170, 1.3250 and 1.3530 for the same dates. Both were set before the Bank of England held on 17 December. These are two named bank forecasts, not a full consensus.",
+   "bank_consensus_forecast_source": "MUFG Research, Monthly Foreign Exchange Outlook, December 2026 [47]; ING Think, global economic and financial forecasts, FX table updated 15 December [48]",
+   "our_tactical_view": "Bearish with conviction 2: sterling weaker against the dollar over the next four weeks, to 1.2560 by 2027-01-29.",
+   "our_strategic_view": "Neutral with conviction 1: no directional edge over one to three months, with early softness more likely than early recovery, and 1.2650 by 2027-03-31.",
+   "divergence_direction": "Below the bank forecasts at both horizons",
+   "divergence_magnitude": "Our end-March level is 450-520 pips below theirs. The two bank forecasts for the end of March stand 3.4-3.9% above the 31 December close of 1.26748, and we do not expect a recovery of that size by then.",
+   "why_we_differ": "We give more weight to relative policy. MUFG's December table had Bank Rate at 4.50% from the first quarter and the Fed cutting before the end of 2027. We expect Bank Rate to stop at 4.25% and the Fed to hike twice by the spring, which leaves sterling further behind than that path assumes. We agree with the banks that US deficits and a stretched dollar valuation argue for a recovery eventually, but we see no scheduled trigger for it before mid-March. Timing also drives ING's recovery case: energy base effects pull US inflation down a quarter before the UK cap mechanism lets British inflation follow, so US rates can fall first [62]. That sequence starts after our horizon ends. What may already be changing: press coverage after the hold has MUFG's expected Bank Rate peak at 4.25%, down from 4.50% [68]. We could not confirm this on the bank's own page. If correct, our UK rate view is less distinctive than it was in early December, and the disagreement rests mainly on when the dollar turns.",
+   "payoff_if_right": "The pair stays below the recovery path the banks sketch for the first quarter, and a Bearish stance earns from a lower UK rate path at almost no carry cost. From 1.2740 that is 180 pips.",
+   "risk_if_wrong": "If US data weaken quickly, the Fed's January hike comes into doubt and crowded dollar longs are cut, bringing the banks' recovery forward into the first quarter. The exit rule limits the loss to about 114-144 pips."
+  },
+  "cross_horizon_consistency": {
+   "aligned": false,
+   "tactical_stance": "Bearish",
+   "strategic_stance": "Neutral",
+   "explanation": "The horizons are not aligned: Bearish tactically, Neutral strategically. The horizons differ because the dollar's supports are front-loaded. Over four weeks the scheduled events can lower UK rate expectations while Treasury cash rebuilding tightens dollar funding. Over one to three months the funding support fades and US external and fiscal weaknesses gain weight, offsetting the remaining case for a lower UK rate path.",
+   "inflection_point": "17-19 March 2027: the Fed's tentatively scheduled meeting with new projections, the Bank of England decision on 18 March and the expiry of US government funding on 19 March.",
+   "trading_implication": "Treat the Bearish view as a position for January and early February, reviewed after the 4 February Monetary Policy Report. It should not be carried into March as a longer-term stance without fresh evidence."
+  },
+  "forward_vs_spot": {
+   "current_spot": 1.26748,
+   "forward_1m": "1.2678 (+0.02% implied change)",
+   "forward_3m": "1.2683 (+0.07% implied change)",
+   "forward_6m": "1.2694 (+0.15% implied change)",
+   "expected_rate_3m": "1.2650",
+   "expected_rate_6m": "1.2750 (beyond our three-month horizon and indicative only; it reflects a gradual dollar decline once the Fed stops)",
+   "edge_3m": "-33 pips versus forward, about half a normal day's range, which is consistent with a Neutral stance. Forwards are almost flat to spot, so nearly all of the expected return comes from the spot view. The edge is concentrated in the first month: our one-month expected rate of 1.2560 is -118 pips versus the one-month forward.",
+   "edge_6m": "+56 pips versus forward (indicative only)"
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-08",
+   "event": "US employment report for December",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "Consensus runs from +67,000 to +80,000 after a fall of 6,000 in November, and we expect about +40,000. A miss would trim the priced Fed path and press crowded dollar longs to cut, lifting the pair before any UK data arrive. It is the main early risk to our Bearish view, and the likeliest route to the 1.2740 entry.",
+   "priced_in": "Partially",
+   "citations": [
+    13,
+    17
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "event": "US consumer prices for December",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "This is the last US inflation reading before the Fed meets. Core prices rose 0.2% on the month in November. A 0.3% print would strengthen the case for a March hike and weigh on the pair, while 0.1% would cast doubt on January itself and lift sterling.",
+   "priced_in": "Partially",
+   "citations": [
+    13,
+    18
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "event": "UK labour market report",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Private-sector regular pay growth had slowed to 3.0% in the last report, a point that supports the members who voted to hold. Another soft reading would lower the chance of a 4 February hike from 82% and narrow the yield support for sterling a day before the inflation release.",
+   "priced_in": "Partially",
+   "citations": [
+    2,
+    7,
+    51
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "event": "UK consumer prices for December",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "We expect 3.4-3.6% after 3.6% in November, before the January energy cap rise reaches the data. With about 21bp of a 25bp February hike priced, a soft number has more room to hurt sterling than a firm one has to help it. This is the most important UK release in the window.",
+   "priced_in": "Partially",
+   "citations": [
+    2,
+    6,
+    51
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Federal Reserve decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "A quarter-point hike was 85-88% priced on 30 December, so the reaction will turn on guidance for March. A statement that keeps further increases in view supports the dollar; any hint that the Fed is nearly done would lift the pair, and more so given how many investors hold dollars. No projections are due.",
+   "priced_in": "Fully",
+   "citations": [
+    13,
+    52,
+    59
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "event": "Bank of England decision and Monetary Policy Report",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "The market gives a hike 82% and we give it 65%, so a second hold would be a clear negative surprise for sterling. Even with a hike, a Report showing inflation below target on the market path would signal that few further increases are needed. A strong majority for a hike and a higher forecast would work against our view.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    2,
+    5,
+    53
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "event": "UK GDP, first estimate for the fourth quarter",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "Independent forecasts average 0.2-0.3% growth on the quarter. A weaker figure would support a 4.25% peak in Bank Rate and weigh on sterling, while a firmer one would back the members who wanted to hike in December. It also allows a direct comparison with the slowdown in US growth.",
+   "priced_in": "Partially",
+   "citations": [
+    8,
+    51
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "event": "UK consumer prices for January",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Base",
+   "rationale": "The 26% rise in the household energy cap enters the data here and should push inflation toward 4%. The direction is well known, so the services component matters more. A firm services reading would revive pricing for a second hike and give sterling some support against the dollar.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    51,
+    57
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "event": "Federal Reserve decision with new projections (date tentative)",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "The Fed lists this date as tentative. New projections will show whether the median still points to 4.6% at the end of 2027. A signal that the last hike is close would remove the dollar's main support and shift attention to US deficits, making this our leading candidate for a turn in the pair.",
+   "priced_in": "Partially",
+   "citations": [
+    12,
+    22,
+    52
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "Bank of England decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "This meeting has no new Report and comes one day after the Fed's tentative date, so the relative path can be reset within 24 hours. A hold at 4.25% with conditional language fits our view. A second consecutive hike would challenge it and would support sterling against the dollar.",
+   "priced_in": "Partially",
+   "citations": [
+    3,
+    53
+   ]
+  },
+  {
+   "date": "2027-03-19",
+   "event": "US government funding expires, with the debt limit close to binding",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "A divided Washington must renew funding in the same weeks that the USD 41.1tn debt limit is expected to bind. A prolonged lapse would draw attention to a deficit of 6.2% of GDP and would weigh on the dollar. The UK Spring Forecast, due in March on an unannounced date, could offset part of the effect.",
+   "priced_in": "Not priced",
+   "citations": [
+    42,
+    43,
+    44,
+    56
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "event": "Bank of England decision and Monetary Policy Report",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The second Report of the year falls just beyond our three-month horizon and one day after a Fed meeting tentatively set for 28 April. By then the market and the Bank should be closer on the peak in Bank Rate. Sterling's reaction will depend on which of them moved, so we assign no direction now.",
+   "priced_in": "Not priced",
+   "citations": [
+    3,
+    52,
+    53
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "GBP/USD records one daily close above 1.2854",
+   "new_stance": "Neutral (tactical)",
+   "mechanism": "The pair would have cleared its nearest six-touch resistance zone, which means dollar longs are being cut faster than UK pricing is falling.",
+   "monitor_indicator": "GBP/USD daily close against 1.2854",
+   "monitor_frequency": "Daily",
+   "probability_pct": 30
+  },
+  {
+   "condition": "The priced chance of a 4 February Bank of England hike reaches 95% or more after the 19-20 January data",
+   "new_stance": "Neutral (tactical)",
+   "mechanism": "The gap between market pricing and our 65% is the core of the Bearish case, and firm UK data would show that our estimate is the error.",
+   "monitor_indicator": "Swap-implied February probability, 82% on 31 December",
+   "monitor_frequency": "Daily",
+   "probability_pct": 20
+  },
+  {
+   "condition": "US payrolls are at or below zero on 8 January and the priced chance of a 27 January Fed hike falls below 60%",
+   "new_stance": "Neutral (tactical)",
+   "mechanism": "A dollar leg loaded with longs would fall against a sterling leg with no comparable position to sell.",
+   "monitor_indicator": "US payrolls and Fed funds futures",
+   "monitor_frequency": "On release, then daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The ten-year gilt yield moves back to at least 20bp above the ten-year Treasury yield for five sessions",
+   "new_stance": "Neutral (tactical)",
+   "mechanism": "The relative-yield shift against sterling since November would have reversed.",
+   "monitor_indicator": "Gilt-Treasury ten-year gap, -7bp on 31 December",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The Bank of England hikes on 4 February by 7-2 or wider and its Report shows inflation at or above 2.0% at the two-year point on the market path",
+   "new_stance": "Bullish (strategic)",
+   "mechanism": "Both Bearish strategic factors rest on the Bank leaning against its curve, leaving US deficits as the main driver.",
+   "monitor_indicator": "Vote split and inflation projection",
+   "monitor_frequency": "4 February",
+   "probability_pct": 15
+  },
+  {
+   "condition": "US core CPI rises 0.4% or more on 13 January and a March Fed hike is priced above 85%",
+   "new_stance": "Bearish (strategic)",
+   "mechanism": "The end of Fed tightening, which the recovery half of our path needs, would move beyond March while UK growth stays weak.",
+   "monitor_indicator": "US core CPI and March pricing",
+   "monitor_frequency": "Monthly; daily for pricing",
+   "probability_pct": 15
+  },
+  {
+   "condition": "GBP/USD records a weekly close above 1.2972 or a weekly close below 1.2438 (probability about evenly split between the two)",
+   "new_stance": "Ends the Neutral range view and requires a full strategic review",
+   "mechanism": "One side of the balance between UK rates and US deficits would be dominating.",
+   "monitor_indicator": "GBP/USD weekly close",
+   "monitor_frequency": "Weekly",
+   "probability_pct": 45
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "Priced chance of a Bank of England hike on 4 February",
+   "current_level": "82% (31 December). The comparable figure in Reuters' report of 30 December was 78% [60]",
+   "confirms_if": "65% or lower after the 20 January inflation release",
+   "invalidates_if": "95% or higher",
+   "bilateral_importance": "The January Fed hike is nearly fully priced, so this is the larger open variable in the rate gap. The same move would matter less for EUR/GBP, where sterling keeps a 125bp advantage either way.",
+   "source": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-england-interest-rate-forecast",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Priced chance of a Fed hike on 27 January",
+   "current_level": "Nearly 88% on CME FedWatch at 31 December, up from 85% [69]",
+   "confirms_if": "80% or higher after the 13 January inflation release",
+   "invalidates_if": "Below 60%",
+   "bilateral_importance": "Crowded dollar longs rest on this hike, and sterling has no matching long to cushion a repricing.",
+   "source": "https://www.fxstreet.com/currencies/gbpusd",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Ten-year gilt minus ten-year Treasury yield",
+   "current_level": "-7bp (31 December; 5.14% against 5.21%)",
+   "confirms_if": "-20bp or wider",
+   "invalidates_if": "+20bp or more for five sessions",
+   "bilateral_importance": "It captures both legs in one number. If the gap moves in sterling's favour because gilts are selling off while the pair falls, the cause is fiscal concern, and the signal reverses.",
+   "source": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "UK private-sector regular pay growth",
+   "current_level": "3.0% (August-October, published in December)",
+   "confirms_if": "2.9% or lower on 19 January",
+   "invalidates_if": "3.5% or higher",
+   "bilateral_importance": "Pay decides whether any of the five members who held will switch in February, which the Fed's unanimous committee does not face.",
+   "source": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+   "frequency": "Monthly"
+  },
+  {
+   "indicator": "Asset-manager net position in sterling futures",
+   "current_level": "-23,517 contracts (28 December)",
+   "confirms_if": "The short is rebuilt beyond -60,000 contracts",
+   "invalidates_if": "Net long above +20,000 contracts",
+   "bilateral_importance": "It shows whether real-money investors are adding sterling selling to a dollar long that already exists.",
+   "source": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "Brent crude",
+   "current_level": "USD 90.33 (31 December)",
+   "confirms_if": "Above USD 100",
+   "invalidates_if": "Below USD 75",
+   "bilateral_importance": "The UK imports energy on balance and the US exports it, so an oil move pushes both legs of this pair in the same direction.",
+   "source": "https://www.koreatimes.co.kr/world/20270101/oil-surges-7-as-trump-weighs-resuming-iran-strikes",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Secured overnight rate minus the rate paid on reserves",
+   "current_level": "+5bp (30 December; 4.20% against 4.15%)",
+   "confirms_if": "Holds between 5bp and 20bp through January",
+   "invalidates_if": "At or below 0bp, which would show dollar scarcity has ended",
+   "bilateral_importance": "Dollar funding is the second Bearish factor in the four-week score; without it the stance would be at best marginal.",
+   "source": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-01&endDate=2026-12-31",
+   "frequency": "Daily"
+  }
+ ],
+ "assumptions": [
+  "Price data: daily prices for 130 weekday sessions from 2026-07-03 to 2026-12-31, with spot of 1.26748 at the 31 December 2026 close. Averages and support and resistance zones use the longer history of 5,001 weekday sessions from 2007-10-09 to 2026-12-31, with 1,019 weekly and 504 monthly observations. The series contains no weekend prices.",
+  "Spot date: the close is one day older than the 1 January 2027 valuation date because of the New Year holiday. Every level, distance and percentage in this report uses that close, and later indications are not used.",
+  "Horizons: the tactical horizon ends on 2027-01-29, so the Bank of England decision on 4 February falls just outside it, although pricing for that meeting can move inside the window. The strategic horizon is one to three months and ends on 2027-03-31.",
+  "Stances and the chart: no stance rests on how GBP/USD has recently traded. Price levels are used for entries, targets, exits and review points only.",
+  "Scoring rule: a net score of +0.10 or more is Bullish, -0.10 or less is Bearish, and anything between is Neutral. Default factor weights are applied because no feature of this pair justified a change.",
+  "Central bank dates: taken from each bank's published schedule. The Fed lists its 17 March and 28 April meetings as tentative.",
+  "Yields: the 31 December gilt yield is an indicative market quote and the Treasury yield is the US Treasury's published curve. Closing times differ, so the -7bp gap is approximate. November monthly averages were 5.20% for the UK and 4.97% for the US.",
+  "Observation dates: the Bank of England's fitted forward curve ends on 17 December, the February hike probability is from 31 December and most US pricing is from 30 December, so implied policy gaps mix dates.",
+  "Implied volatility: measured on CME listed options on 30 December, with the three-month point at about 100 days. History begins on 20 August 2026, so no one-year percentile is available.",
+  "Forwards and basis: forward points are indicative quotes. No dated quote was available for the sterling cross-currency basis, so funding is judged from US money-market rates, Fed balance sheet data and the futures roll.",
+  "Judgements: scenario, fill, tail-risk and invalidator probabilities are our own estimates. So are the 65% for a February UK hike and the 80% for a January US hike.",
+  "Forecasts: comparisons use ING and MUFG, whose figures were read on the banks' own pages. Lower forecasts attributed to other banks appeared only in secondary coverage and are not used.",
+  "News-reported data: the December flash PMI readings and the Atlanta Fed growth estimate come from news reports of the original releases.",
+  "Bilateral trade: UK and US statistics disagree on the size and sign of the goods balance. We use the UK-reported figure of -USD 1.8bn for 2025.",
+  "Unconfirmed item: the report that the UK is outside the 14 economies facing proposed additional US tariffs was not confirmed at an official source.",
+  "Extraction note: the report does not state separate dossier dates, so both dossier date fields carry the valuation date. It gives no CFTC percentile for the dollar, so that field is null. Support and resistance arrays list the lower and upper edge of each zone in the report."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "Monetary Policy Summary and Minutes, December 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 2,
+   "title": "Bank of England interest rate forecast (OIS-implied)",
+   "publisher": "BlueGamma",
+   "url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-england-interest-rate-forecast",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 3,
+   "title": "Yield curves: latest OIS and gilt yield curve data",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 4,
+   "title": "Market Participants Survey results, December 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-december-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 5,
+   "title": "Monetary Policy Report, November 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-report/2026/november/monetary-policy-report-november-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "Consumer price inflation, UK: November 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 7,
+   "title": "Labour market overview, UK: December 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 8,
+   "title": "Forecasts for the UK economy: a comparison of independent forecasts, December 2026",
+   "publisher": "HM Treasury",
+   "url": "https://assets.publishing.service.gov.uk/media/6b224f25963d6bb841d0c88b/Forecasts_for_the_UK_Economy_-_December_2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 9,
+   "title": "UK December flash services PMI 50.5 vs 52.9 expected",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/news/uk-december-flash-services-pmi-50-5-vs-52-9-expected/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 10,
+   "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 11,
+   "title": "Minutes of the Federal Open Market Committee, 8-9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 12,
+   "title": "Summary of Economic Projections, 9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 13,
+   "title": "Stock market outlook for 4-8 January 2027",
+   "publisher": "CNBC",
+   "url": "https://cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 14,
+   "title": "Daily Treasury par yield curve rates, December 2026",
+   "publisher": "U.S. Department of the Treasury",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 15,
+   "title": "United Kingdom 10-Year Government Bond Yield",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 16,
+   "title": "How many Fed rate hikes markets expect in 2027",
+   "publisher": "Yahoo Finance / The Motley Fool",
+   "url": "https://finance.yahoo.com/economy/policy/articles/buckle-heres-many-fed-rate-092601745.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "title": "The Employment Situation, November 2026",
+   "publisher": "U.S. Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 18,
+   "title": "Consumer Price Index, November 2026",
+   "publisher": "U.S. Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 19,
+   "title": "Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 20,
+   "title": "S&P Global flash US PMI, December 2026",
+   "publisher": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 21,
+   "title": "Traders in Financial Futures, futures only: positions as of 28 December 2026",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 22,
+   "title": "BofA Global Research Fund Manager Survey, December 2026",
+   "publisher": "MaceNews",
+   "url": "https://macenews.com/bofa-global-research-fund-manager-survey-despite-lower-growth-expectations-better-inflation-outlook-has-managers-bullish-about-2027-prospects/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 23,
+   "title": "Dollar may wrong-foot bears again in 2027, investors say",
+   "publisher": "Khaleej Times / Reuters",
+   "url": "https://www.khaleejtimes.com/business/dollar-may-wrong-foot-bears-again-in-2027-investors-say",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 24,
+   "title": "Major foreign holders of Treasury securities",
+   "publisher": "U.S. Department of the Treasury",
+   "url": "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 25,
+   "title": "Balance of payments, UK: July to September 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 26,
+   "title": "U.S. International Transactions and Investment Position, 3rd quarter 2026",
+   "publisher": "U.S. Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 27,
+   "title": "Economic and fiscal outlook, October 2026",
+   "publisher": "Office for Budget Responsibility",
+   "url": "https://assets.publishing.service.gov.uk/media/6ae4a7a9ec36e258a1998484/economic-and-fiscal-outlook-october-2026-web-accessible.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 28,
+   "title": "Real broad effective exchange rate for the United Kingdom (BIS series)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/data/RBGBBIS.txt",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 29,
+   "title": "Real broad effective exchange rate for the United States (BIS series)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RBUSBIS",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 30,
+   "title": "Purchasing power parities for GDP (National Accounts Table 4)",
+   "publisher": "OECD",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN10@DF_TABLE4,/A.EA20+DEU+JPN+GBR+CHE+CAN+AUS+NZL+NOR+SWE+USA...PPP_B1GQ.......?startPeriod=2023&format=csvfilewithlabels",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 31,
+   "title": "Direction of Trade Statistics: United Kingdom and United States, goods, 2025",
+   "publisher": "International Monetary Fund",
+   "url": "https://data.imf.org/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 32,
+   "title": "UK Natural Gas price",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/uk-natural-gas",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 33,
+   "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
+   "publisher": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 34,
+   "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+   "publisher": "The Korea Times / Reuters",
+   "url": "https://www.koreatimes.co.kr/world/20270101/oil-surges-7-as-trump-weighs-resuming-iran-strikes",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 35,
+   "title": "CBOE Volatility Index: VIX",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 36,
+   "title": "ICE BofA US High Yield Index Option-Adjusted Spread",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 37,
+   "title": "Nominal Broad U.S. Dollar Index",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 38,
+   "title": "Reference rates, December 2026",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-01&endDate=2026-12-31",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 39,
+   "title": "Factors Affecting Reserve Balances (H.4.1), 31 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/h41/current/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 40,
+   "title": "Treasury announces marketable borrowing estimates, November 2026",
+   "publisher": "U.S. Department of the Treasury",
+   "url": "https://home.treasury.gov/news/press-releases/sb0675",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 41,
+   "title": "Treasury securities operational details (reserve management purchases)",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 42,
+   "title": "The debt limit returns in 2027: what to expect",
+   "publisher": "Bipartisan Policy Center",
+   "url": "https://bipartisanpolicy.org/issue-brief/the-debt-limit-returns-in-2027-what-to-expect/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 43,
+   "title": "Shutdown averted as Senate approves continuing resolution through 19 March 2027",
+   "publisher": "SpacePolicyOnline",
+   "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 44,
+   "title": "Monthly Budget Review: summary for fiscal year 2026",
+   "publisher": "Congressional Budget Office",
+   "url": "https://www.cbo.gov/publication/61986",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 45,
+   "title": "Monthly Treasury Statement, Table 9",
+   "publisher": "U.S. Department of the Treasury",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_9?filter=record_date:eq:2026-11-30&page%5Bsize%5D=200",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 46,
+   "title": "Commentary on the public sector finances: November 2026",
+   "publisher": "Office for Budget Responsibility",
+   "url": "https://obr.uk/docs/c53d5010c9f9662e6de02a1e2f6abad2/PSF_commentary_November_2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 47,
+   "title": "Monthly Foreign Exchange Outlook, December 2026",
+   "publisher": "MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 48,
+   "title": "Our global economic and financial forecasts (FX table updated 15 December)",
+   "publisher": "ING Think",
+   "url": "https://think.ing.com/forecasts/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 49,
+   "title": "Resurgent US dollar pushes FX forecasters' weakness calls further into 2027: Reuters poll",
+   "publisher": "Kitco / Reuters",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-01/resurgent-us-dollar-pushes-fx-forecasters-weakness-calls-further-2027",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 50,
+   "title": "U.S.-UK Trade Relations: Background and Selected Issues (IF11123)",
+   "publisher": "Congressional Research Service",
+   "url": "https://www.congress.gov/crs_external_products/IF/PDF/IF11123/IF11123.22.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 51,
+   "title": "Release calendar",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/releasecalendar",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 52,
+   "title": "FOMC meeting calendars",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 53,
+   "title": "Upcoming Monetary Policy Committee dates",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 54,
+   "title": "Bank of England Delivers Surprise Interest Rate Hold",
+   "publisher": "Morningstar",
+   "url": "https://global.morningstar.com/en-gb/economy/bank-england-delivers-surprise-interest-rate-hold",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 55,
+   "title": "Just one 2027 BoE rate rise ahead: Goldman Sachs",
+   "publisher": "Mortgage Introducer",
+   "url": "https://www.mpamag.com/uk/mortgage-industry/market-trends/just-one-2027-boe-rate-rise-ahead-goldman-sachs/598130",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 56,
+   "title": "Forthcoming publications",
+   "publisher": "Office for Budget Responsibility",
+   "url": "https://obr.uk/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 57,
+   "title": "Energy price cap to rise by 26% from January 2027",
+   "publisher": "Ofgem",
+   "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 58,
+   "title": "Implied PPP conversion rate (World Economic Outlook DataMapper)",
+   "publisher": "International Monetary Fund",
+   "url": "https://www.imf.org/external/datamapper/api/v1/PPPEX/EURO/JPN/GBR/CAN/AUS/NZL/CHE/NOR/SWE/SGP/DEU?periods=2025,2026,2027",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 59,
+   "title": "Kalshi: probability of a 25bp hike at the January 2027 FOMC meeting",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/data/KXFEDDECISION27JANH25",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 60,
+   "title": "Sterling slips as dollar firms ahead of Fed minutes (30 December 2026)",
+   "publisher": "AOL / Reuters",
+   "url": "https://www.aol.com/articles/sterling-slips-dollar-firms-ahead-112740000.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 61,
+   "title": "Foreign US Treasury holdings rise in October; China cuts exposure further, data show (15 December 2026)",
+   "publisher": "Yahoo Finance / Reuters",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/foreign-us-treasury-holdings-rise-222919948.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 62,
+   "title": "G10 FX Outlook 2027: It's hard to look beyond the Fed (November 2026)",
+   "publisher": "ING Think",
+   "url": "https://think.ing.com/articles/g10-fx-outlook-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 63,
+   "title": "Forex Forecast 2027: DXY Eyes 110.15 as EUR/USD Breaks Trendline, USD/JPY Tests 164.12 (chart pattern only)",
+   "publisher": "FXEmpire",
+   "url": "https://www.fxempire.com/forecasts/article/forex-forecast-2027-dxy-eyes-110-15-as-eur-usd-breaks-trendline-usd-jpy-tests-164-12-1657272",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 64,
+   "title": "GBP/USD Price Forecast: Technical setup points to bearish continuation (29 December 2026; chart pattern only)",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-technical-setup-points-to-bearish-continuation-202612290557",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 65,
+   "title": "Currencies Futures Options Expirations Calendar",
+   "publisher": "Barchart",
+   "url": "https://www.barchart.com/futures/options-expirations",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 66,
+   "title": "Oil prices jump 7% as Trump considers fresh strikes on Iran (includes Reuters December oil poll)",
+   "publisher": "The Nation (Thailand)",
+   "url": "https://www.nationthailand.com/news/world/40075289",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 67,
+   "title": "Who Held the Most U.S. Treasuries in October 2026?",
+   "publisher": "CEOWORLD magazine",
+   "url": "https://ceoworld.biz/2026/12/19/who-held-the-most-u-s-treasuries-in-october-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 68,
+   "title": "Pound to Dollar Forecast: GBP/USD Suffers Third Weekly Loss (19 December 2026; secondary report, not confirmed at source)",
+   "publisher": "Currency News",
+   "url": "https://www.currencynews.co.uk/forecast/20261219-48008_pound-to-dollar-forecast-gbp-usd-suffers-third-weekly-loss.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 69,
+   "title": "GBP/USD Forecast and News (CME FedWatch reading, 31 December 2026)",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/currencies/gbpusd",
+   "date_accessed": "2027-01-01"
+  }
+ ]
+}

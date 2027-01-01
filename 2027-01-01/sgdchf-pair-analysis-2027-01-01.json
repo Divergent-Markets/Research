@@ -1,0 +1,1805 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "SGDCHF",
+  "base_currency": "SGD",
+  "quote_currency": "CHF",
+  "valuation_date": "2027-01-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "2027-01-01",
+  "quote_dossier_date": "2027-01-01"
+ },
+ "pair_convention": {
+  "spot_reference": "SGD/CHF 0.6704",
+  "spot_explanation": "SGD/CHF at 0.6704 (close of 31 December 2026) means 1 SGD = 0.6704 CHF. Rising = SGD strengthening vs CHF; falling = SGD weakening vs CHF. One pip is 0.0001.",
+  "bullish_means": "pair RISES (SGD strengthens vs CHF)",
+  "bearish_means": "pair FALLS (SGD weakens vs CHF)",
+  "base_dossier_tactical_stance": "Bearish at conviction 2, expressed against the US dollar; the same report expects the Singapore dollar to outperform the franc",
+  "quote_dossier_tactical_stance": "Bearish at conviction 2, expressed mainly against the US dollar"
+ },
+ "executive_summary": "SGD/CHF closed 2026 at 0.6704 francs per Singapore dollar, its highest close in 52 weeks, after gains of 2.17% in one month, 3.26% in three and 7.28% in six. The tactical stance is Bullish at conviction 2, with a base case of 0.6740 by 2027-01-29; the strategic stance is Bearish at conviction 1, with a base case of 0.6560 by 2027-06-30. The switch is about the calendar: Singapore has a policy statement due by 29 January, while Switzerland has no rate decision before 18 March. Singapore out-yields Switzerland by about 180bp at two years, so a long position is paid about 0.15% a month to wait and a short position pays the same. Each currency's own report is cautious on it against the US dollar, but those views largely cancel here and leave a contest between a managed currency near the top of its band and the cheapest major currency to borrow. The edge is thin: we put an SNB hike in March at 40% against 50% priced, and a steeper Singapore band at 18% against 10.5% in the MAS survey. Spot is 11 pips below a five-touch resistance zone, so we would buy a pullback to 0.6670 and not the year-end high. The main caveat is the first week of January, when Swiss inflation (5 January) and the SNB's discussion summary (7 January) could bring the strategic turn forward.",
+ "market_context": {
+  "spot": 0.6704,
+  "performance_1m": "+2.17%",
+  "performance_3m": "+3.26%",
+  "performance_6m": "+7.28%",
+  "performance_1y": "+7.90%",
+  "range_52w_low": 0.60333,
+  "range_52w_high": 0.67061,
+  "range_52w_percentile": 100,
+  "valuation_assessment": "The Singapore dollar is the more expensive of the two in real terms. Its BIS real effective rate was 115.05 in November, within 0.5% of its record and at the 88th percentile of readings since January 2024; the franc's was 99.30, at the 53rd percentile of the past ten years. Purchasing power points the other way, with the IMF's implied rates giving SGD/CHF near 1.18 and the Big Mac index about 1.05, but that gap has lasted for years and reflects Swiss price levels. Spot therefore discounts a franc that stays the preferred borrowing currency and a Singapore band that keeps appreciating. Valuation leans modestly against chasing the pair higher and gives no help on timing.",
+  "positioning": {
+   "base_cftc_net": "Not available: no Singapore dollar futures position is reported, and the last survey reading, a small long on 1 October, is too old to use",
+   "base_cftc_percentile": null,
+   "quote_cftc_net": "On 28 December leveraged funds were short 15,137 franc contracts, near their shortest of the past year, and asset managers were short 26,131, a smaller short than in 87% of the past year's readings. The wider non-commercial short of 20,361 contracts is 41% of the July 2024 record.",
+   "quote_cftc_percentile": 13,
+   "net_pair_implication": "Only the franc side can be measured. The implied pair position is moderately long and not crowded. Strategists at UOB treat the franc as the standard G10 borrowing leg for carry, so the idea is widely shared even though the measured short is moderate [58]. A slower flow runs the other way: Swiss companies hold a direct stake in Singapore worth CHF 62.9bn on the SNB's end-2023 count, and profits sent home from it are a source of franc buying [63].",
+   "crowding_assessment": "Moderately long and not crowded"
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_up",
+   "support_levels": [
+    0.667,
+    0.656,
+    0.6486,
+    0.621,
+    0.6407,
+    0.6148,
+    0.6074,
+    0.6284
+   ],
+   "resistance_levels": [
+    0.6745,
+    0.7002,
+    0.68,
+    0.69
+   ],
+   "key_moving_averages": "Spot sits above all four moving averages, which are simple averages of trading-day closes, and the three daily averages are stacked in bullish order. 50-day 0.65458 (spot above by 158 pips, 2.4%); 100-day 0.64856 (218 pips, 3.4%); 200-day 0.63497 (354 pips, 5.6%); 200-week 0.64597 (244 pips, 3.8%). The 200-week average is still falling, by about 2.3 pips a week. At the present slope, every weekly close since mid-November has been above it. Spot and the average are moving apart, not converging: by the end of June, 26 weeks away, it would stand near 0.6400, which is where our strategic downside case ends.",
+   "chart_pattern": "The December pattern is a sideways range between closes of 0.66425 and 0.66964 that broke higher on the last day of the year. Spot is squeezed between the top of the nearest support zone, 4 pips below, and the bottom of the nearest resistance zone, 11 pips above. A normal day's range is 31 pips on the 14-day average true range. Zones are clusters of past weekly and monthly turning points, ranked by number of touches, with distances from spot to the middle of each zone. Resistance: 0.6715-0.6774 (5 touches, +41 pips, +0.61%); 0.6976-0.7029 (2 touches, +298 pips, +4.45%); 0.6800 (round number, not a computed zone, +96 pips, +1.43%); 0.6900 (round number, not a computed zone, +196 pips, +2.92%). Support: 0.6641-0.6700 (6 touches, -33 pips, -0.50%); 0.6538-0.6582 (6 touches, -144 pips, -2.15%); 0.6466-0.6507 (6 touches, -218 pips, -3.25%); 0.6198-0.6222 (6 touches, -494 pips, -7.37%); 0.6375-0.6439 (4 touches, -297 pips, -4.43%); 0.6118-0.6177 (4 touches, -556 pips, -8.30%); 0.6046-0.6101 (3 touches, -630 pips, -9.40%); 0.6284 (2 touches, -420 pips, -6.26%). The six-touch support zones and the five-touch resistance zone carry real weight; the two-touch levels do not. Only two resistance zones met the two-touch minimum, so round numbers fill the gap above 0.6774.",
+   "psychological_levels": [
+    0.68,
+    0.69
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": null,
+   "iv_3m": null,
+   "iv_percentile": null,
+   "rv_1m": 5.23,
+   "rv_vs_iv": "The gap between implied and realised volatility cannot be stated because no implied volatility is quoted for the pair. Realised volatility is 5.23% over 20 days and 5.58% over 60 days. At those rates a one-standard-deviation move is about 97 pips over four weeks and 263 pips over six months.",
+   "risk_reversals": "Not quoted for the pair, because no exchange lists Singapore dollar options. The franc's own options against the dollar showed one-month implied volatility of 8.02% on 30 December and a 0.71-vol premium for franc calls.",
+   "vol_term_structure": "Not quoted for the pair, because no exchange lists Singapore dollar options.",
+   "vol_regime": "Moderate volatility with abrupt falls: on 19 August the pair lost 83 pips, or 1.3%, in one session"
+  },
+  "recent_regime": "The latest leg began at the 25 November close of 0.64411 and has added 263 pips, or 4.1%. The pair has traded as a franc-funded carry position. It gained 64 pips on 10 December, the day the SNB held its rate at zero, and then held that gain for three weeks. Conditions became less friendly as the year closed: equity protection got dearer in the final session, leaving the VIX at 17.69 [60], and Brent jumped about 7% to $90.33. The bond market also reopened the French question, with the premium over Bunds back at 145bp on 30 December from 125bp on 9 December [32][59]. The franc has not yet responded to that second move, which matters more for the strategic view than for January.",
+  "citations": [
+   "https://www.uob.com.sg/assets/web-resources/research/pdf/QGO-1Q2027.pdf",
+   "https://www.schweiz-indonesien.eda.admin.ch/dam/de/eda-cms/wLwXWBcPCytV/Spore_Econ_Rpt_2025_EN.pdf",
+   "https://finance.yahoo.com/quote/%5EVIX/",
+   "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+   "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 1.77,
+  "quote_policy_rate": 0.0,
+  "rate_differential_bps": 177,
+  "annualised_carry_bps": 180,
+  "pair_3m_iv": null,
+  "pair_3m_iv_source": null,
+  "carry_to_vol_ratio": null,
+  "carry_regime": "carry working: positive for the holder of Singapore dollars",
+  "breakeven_move": "Carry covers a decline of about 0.15% over one month, 0.45% over three months and 0.9% over six months. From 0.6704 those breakeven levels are about 0.6694, 0.6674 and 0.6644.",
+  "forward_points": {
+   "1m": "Not available",
+   "3m": "Not available",
+   "6m": "Not available"
+  },
+  "carry_assessment": "Annualised carry is about +180bp for a holder of Singapore dollars, from the two-year government yield gap (Singapore 2.08% on 31 December less Switzerland 0.284% on 30 December). This is a yield differential and not a forward quote. Singapore has no policy rate, so the base rate shown is one-month compounded SORA of 1.77%, set against the SNB policy rate of zero. The ratio to three-month implied volatility is blank because no implied quote exists; against 60-day realised volatility of 5.58% it is about 0.32. The franc is the lowest-yielding currency among the majors, so the pair pays carry as long as volatility stays contained and the SNB stays on hold. Forward points at 1M/3M/6M are not available. Estimates built from the two dollar pairs would put the cost of a short nearer 240bp a year, but they mix two methods, so 180bp is used throughout."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.24,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.24,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 50,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "Singapore out-yields Switzerland by about 180bp at two years (2.08% on 31 December against 0.284% on 30 December) and about 170bp at ten. One-month compounded SORA of 1.77% against a zero SNB policy rate gives almost the same answer, so the gap does not depend on the year-end spike in overnight funding. The size of that gap is public knowledge and earns no score by itself. What supports the pair is timing and a small mispricing: Switzerland has no rate decision before 18 March, and SARON futures on 30 December still gave a 25bp March hike even odds. We put it nearer 40%, because the SNB's own forecast keeps inflation well inside its 0-2% range with the rate at zero and Chairman Schlegel has argued against hiking merely to rebuild room to cut. On the Singapore side, a statement is due by 29 January and the minority risk is a steeper currency band, not a flatter one. The transmission is carry: holders of the pair are paid about 0.15% a month while no scheduled Swiss decision can narrow the gap. The offset is that overnight SORA should ease as year-end funding pressure fades, and the edge on SNB pricing is only 2-3bp, so confidence stops at 50.",
+    "key_bilateral_metrics": [
+     "Two-year yields: Singapore 2.08% (31 December) against Switzerland 0.284% (30 December), a gap of about 180bp",
+     "Ten-year yields: Singapore 2.29% (31 December) against Switzerland 0.593% (30 December), a gap of about 170bp",
+     "One-month compounded SORA 1.77% and overnight SORA 2.09% (30 December) against an SNB policy rate of 0%",
+     "SNB pricing for 18 March: 12.5bp, a 50% chance of a hike (SARON futures, 30 December); our estimate about 40%"
+    ],
+    "what_is_priced": "The level of the rate gap is known and is not an edge. The market gives a March SNB hike even odds, which we think is slightly too high, and it gives little weight to a steeper Singapore band in January. Both small gaps favour a higher pair.",
+    "citations": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     19
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "Over one to six months the level of carry and its direction pull against each other. Futures on 30 December put the SNB at about 0.385% after its 24 June assessment, so the market already expects the Swiss side to take roughly 40bp out of the gap. Singapore offers no matching increase: 94.4% of economists in the December MAS survey expected no change in April, and 11.1% looked for a flatter band in July. Forecasters disagree widely on the SNB. ING sees zero through 2027, while J. Safra Sarasin expects hikes in both March and June, which leaves market pricing near the middle of the range. We have no strong reason to fade it in either direction. A gap that narrows from about 180bp to 140bp still pays the holder of Singapore dollars, but it removes the widening impulse that made the franc an attractive currency to borrow. The 18 March assessment is the one scheduled Swiss decision before May and the date on which this factor could turn: a hike would make it Bearish for the pair, while a hold that drops the warning on second-round effects would make it Bullish. With the path fairly priced, the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "SNB implied rate: about 0.385% after 24 June and 0.465% after 16 December 2027 (SARON futures, 30 December)",
+     "MAS survey (15 December): 94.4% expect no change in April 2027; 11.1% expect a flatter slope in July",
+     "Estimated slope of the Singapore dollar band: about 1.25% a year (UOB estimate; MAS does not publish it)",
+     "Two-year yield gap of about 180bp, which would fall to about 140bp if only the priced SNB path is delivered"
+    ],
+    "what_is_priced": "About 40bp of SNB tightening by late June and an unchanged Singapore band are both in market or survey expectations. That sits in the middle of a wide range of bank forecasts, so we see no reliable mispricing at this horizon.",
+    "citations": [
+     2,
+     3,
+     4,
+     7,
+     19,
+     20,
+     46
+    ]
+   },
+   "horizon_split": "Tactically the factor is Bullish because no Swiss decision falls inside the window and March pricing looks slightly rich. Strategically it is Neutral because the SNB is expected to start narrowing the gap from 18 March or 24 June, and that path is already fairly priced.",
+   "carry_analysis": {
+    "reference": "See bilateral_carry_analysis: about +180bp a year for a holder of Singapore dollars, from the two-year government yield gap",
+    "note": "The ratio to three-month implied volatility is blank because no implied quote exists. Against 60-day realised volatility of 5.58% it is about 0.32. The carry figure is a yield differential and not a forward quote."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 50,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Singapore has the stronger growth and the firmer core inflation, and its next releases have more room to surprise. Third-quarter GDP rose 6.1% on the year against 2.5% for Switzerland on a sport-event-adjusted basis, and core inflation stood at 1.9% in November against a Swiss core rate of 0.6%. The advance fourth-quarter GDP estimate on 4 January is the first test. The 5.5% survey median was collected from 24 November, before November industrial output rose 10.8% and core inflation beat its 1.7% consensus, so that benchmark looks stale and we expect about 5.7%. Switzerland follows on 5 January with December CPI, where the indicative consensus is 1.3% and we expect 1.3-1.4%, close enough to leave SNB pricing broadly where it is. Stronger Singapore data matter for the pair because they raise the odds of a steeper currency band by 29 January. Two things limit confidence. November non-oil exports grew 28.3% against 51.1% expected, and the Swiss print carries its own upside risk after inflation outran the SNB's September forecast.",
+    "key_bilateral_metrics": [
+     "GDP, third quarter 2026: Singapore +6.1% y/y against Switzerland +2.5% y/y (sport-event-adjusted)",
+     "Core inflation, November: Singapore 1.9% (consensus 1.7%) against Switzerland 0.6%",
+     "Headline inflation, November: Singapore 2.3% against Switzerland 1.4%",
+     "Singapore industrial output +10.8% y/y in November (consensus 10.0%); non-oil exports +28.3% (consensus 51.1%)",
+     "Next releases: Singapore advance GDP 4 January (survey median 5.5%), Swiss CPI 5 January (indicative consensus 1.3%)"
+    ],
+    "what_is_priced": "Expectations centre on 5.5% for Singapore growth and 1.3% for Swiss inflation. The Singapore figure predates two stronger releases, so a modest beat is not fully reflected, while the Swiss figure looks about right.",
+    "citations": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     18,
+     47
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The growth gap should narrow over six months while the inflation gap stays modest. Economists surveyed by MAS see Singapore slowing from 6.0% in 2026 to 3.8% in 2027, and the official range is 2.5-4.5%. The Swiss federal expert group has growth steady at 1.7% in both years. Singapore keeps the lead, but its advantage falls from more than four points to about two, and the expansion rests heavily on electronics at a time when retail trade is shrinking and few firms plan to raise wages. On prices, MAS expects core inflation to firm in the first quarter and ease from the middle of 2027. The SNB's conditional path runs from 1.3% in the first quarter to 0.8% from the third. Both central banks therefore describe the current pick-up as temporary, which weakens the case for lasting policy divergence in either direction. For the pair, Singapore's higher level of growth is a support and its loss of momentum is a drag. Consensus already contains both, so the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "2027 GDP forecasts: Singapore 3.8% (MAS survey median) against Switzerland 1.7% (federal expert group)",
+     "2027 inflation: MAS projects core at 1.5-2.5%; the SNB projects an average of 0.9%",
+     "Share of Singapore firms planning to raise wages: 12.8% in October, the lowest since the series began in 2021",
+     "SNB quarterly path: 1.3% in the first quarter of 2027, 0.8% from the third quarter"
+    ],
+    "what_is_priced": "The Singapore slowdown and the fall in Swiss inflation are both official and consensus forecasts. The unpriced risks are a chip-cycle downturn that hurts Singapore and a second oil leg that lifts Swiss core inflation, and both would push the pair lower.",
+    "citations": [
+     4,
+     7,
+     8,
+     10,
+     21,
+     45
+    ]
+   },
+   "horizon_split": "Tactically the data calendar favours Singapore because its GDP consensus looks stale. Strategically growth converges and both central banks expect inflation to ease, so the advantage fades into a Neutral score at the same confidence.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.12,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": "Raised by 0.02 at both horizons: the pair sets an economy tied to the semiconductor cycle against a low-yielding currency with a residual haven role, so shifts in risk appetite work on both legs.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Conditions are calm enough for carry but not comfortable. The VIX closed at 16.82 on 30 December, below its 2026 average of 18.70, which normally suits positions funded in francs. Credit is less relaxed: US high-yield spreads stood at 356bp on the same day, near the wide end of the year's range, and the S&P 500 finished December with a fourth straight monthly loss. The pair's sensitivity depends on the type of shock. An equity sell-off led by technology would hurt Singapore through exports and local stocks and would help the franc as funded positions are closed. An oil and rates shock has been different, because in 2026 haven demand went mainly to the US dollar and not to the franc. The identifiable near-term tail is renewed US action against Iran, which belongs to the second group and gives no clean signal for this cross. With volatility subdued and the tails pointing in different directions, there is no reliable four-week signal, and the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "VIX 16.82 on 30 December 2026 against a 2026 average of 18.70",
+     "US high-yield spread 356bp on 30 December; 2026 range 260-391bp",
+     "S&P 500 up about 6.1% in 2026 but lower in each of the last four months",
+     "BofA December survey (15 December): top tail risks are an AI bubble and a credit event at a large AI spender"
+    ],
+    "what_is_priced": "Equity volatility prices a quiet January, which supports carry, while credit spreads price more caution. The two readings offset, so we see no mispricing that favours one side of the pair over four weeks.",
+    "citations": [
+     28,
+     42,
+     43,
+     44
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 44,
+    "evidence_type": [
+     "cross_asset",
+     "positioning"
+    ],
+    "bilateral_analysis": "Over six months the most widely feared shock is one that hits the two currencies in opposite directions. In the December MAS survey 87.5% of respondents named a bursting AI bubble as a downside risk to Singapore, and global fund managers ranked the same event as their top tail risk. Singapore's exposure is direct: electronics exports more than doubled over the year to November and drove the 2026 boom. A downturn would weaken exports, local equities and growth together, and it would raise the odds of a flatter currency band. The franc would be supported by the closing of positions funded at zero and by its remaining haven role. Investors do not look prepared, since equity allocations in the same fund manager survey stood well above their long-run norm and the options skew toward franc calls against the dollar is modest. The counter-argument is substantial. The franc failed to hold its haven role against the dollar in 2026, and a chip cycle that extends would leave Singapore the clear winner. That uncertainty keeps confidence at 44.",
+    "key_bilateral_metrics": [
+     "87.5% of MAS survey respondents cite an AI bubble burst as a downside risk (15 December)",
+     "Singapore electronics exports +149.2% y/y in November",
+     "BofA December survey: equity allocations about one standard deviation above the norm",
+     "USD/CHF six-month 25-delta risk reversal -0.70 vols on 30 December, a modest premium for franc calls"
+    ],
+    "what_is_priced": "The risk is widely discussed but lightly hedged: equity positioning is still overweight and the premium for franc calls is small. We see no discount in the Singapore dollar for a chip-cycle downturn.",
+    "citations": [
+     7,
+     13,
+     28
+    ]
+   },
+   "horizon_split": "Tactically calm volatility and offsetting tails give no signal. Over six months there is more time for the technology cycle to be tested, and that shock would weaken the Singapore dollar and support the franc together, so the stance turns Bearish at low confidence.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.06,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Positioning can be measured on only one side of this pair. CFTC data for 28 December show leveraged funds short 15,137 franc contracts and asset managers short 26,131, while the wider non-commercial short of 20,361 is about 41% of the July 2024 record. That is an established short with room to grow, so it neither blocks further franc weakness nor makes a squeeze imminent. There is no futures contract to read for the Singapore dollar. The last available survey reading, from 1 October, showed a small long that was already shrinking, and it is too old to describe the market today. The best substitute is the trade-weighted rate, which OCBC placed about 1.8% above the middle of the policy band on 18 December, close to the assumed 2% ceiling. Investors therefore appear to hold a good deal of Singapore dollar exposure overall, though the franc's small role in Singapore's trade means the ceiling does not limit this particular cross much. With one leg moderately short and the other unmeasured, four-week positioning gives no usable direction.",
+    "key_bilateral_metrics": [
+     "Leveraged funds net short 15,137 franc contracts on 28 December, 1,962 more than a week earlier",
+     "Asset managers net short 26,131 franc contracts, 2,961 fewer than a week earlier",
+     "Non-commercial net short 20,361 against a record 49,793 in July 2024",
+     "Trade-weighted Singapore dollar about 1.8% above the band mid-point (OCBC estimate, 18 December)"
+    ],
+    "what_is_priced": "The market holds a moderate franc short and, as far as can be judged, a firm trade-weighted Singapore dollar. Neither is extreme enough to offer an edge over four weeks.",
+    "citations": [
+     29,
+     30,
+     31,
+     41
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 42,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Over a longer horizon the positions most likely to be closed are on the franc side. The franc short exists because borrowing at zero has been profitable, and that reason weakens once the SNB starts to raise rates or volatility rises. Leveraged funds were near their shortest of the past year at the end of December and tend to cover fastest. Official flows also lean toward the franc at the margin: the SNB has dropped its language about an increased willingness to intervene, recorded net sales of CHF 13m of foreign currency in the third quarter after purchases earlier in the year, and has reminded markets that it sold CHF 160bn in 2022-23. Nothing comparable is available to lift the Singapore dollar. Its trade-weighted rate already sits near the top of the band, so broad inflows are met by MAS operations instead of further appreciation beyond the band's slope. The signal is modest, because the franc short is less than half its record and Singapore's structural inflows are persistent. We therefore score the factor Bearish for the pair with confidence of only 42.",
+    "key_bilateral_metrics": [
+     "Leveraged funds' franc short was at the 13th percentile of the past 52 weeks on 28 December",
+     "SNB foreign currency transactions: +CHF 3,940m, +CHF 1,437m and -CHF 13m in the first three quarters of 2026",
+     "SNB foreign currency sales of CHF 160bn in 2022-23",
+     "About 0.2 percentage points of room to the assumed top of Singapore's band (OCBC estimate, 18 December)"
+    ],
+    "what_is_priced": "The market treats the franc short as a safe source of carry and the SNB as absent from the currency market. We think two-sided SNB intervention and short covering are underweighted over six months.",
+    "citations": [
+     22,
+     23,
+     29,
+     30,
+     40,
+     41
+    ]
+   },
+   "horizon_split": "Tactically a moderate franc short with no trigger is Neutral. Strategically the same short becomes potential franc demand once the SNB moves or volatility rises, while the Singapore dollar has little room left in its band, so the stance turns Bearish at low confidence.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Mildly crowded on the short-franc side and unmeasured on the Singapore dollar side; the net signal for the pair is neutral.",
+     "unwind_trigger": "A Swiss CPI print of 1.5% or more on 5 January, or an SNB discussion summary on 7 January showing that the board debated a hike.",
+     "historical_analogue": "The August 2024 carry unwind, when a record franc short was closed within weeks. Today's short is less than half that size, so a repeat should be milder.",
+     "contrarian_case": "The case against the crowd is that everyone already knows the franc is the cheapest currency to borrow. Asset managers cut their short by almost 3,000 contracts in the latest week, and a single firm Swiss inflation print would challenge the view that the SNB can wait."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Short-franc positions are potential buying, while the Singapore dollar sits close to the strongest level its band allows; the net signal is mildly negative for the pair.",
+     "unwind_trigger": "An SNB hike on 18 March, a technology-led equity sell-off, or euro-area stress around the French vote on 11 and 25 April.",
+     "historical_analogue": "August 2024 again shows the mechanism: a funding-currency short built during calm markets was closed abruptly when volatility rose. No documented positioning episode specific to this cross was found.",
+     "contrarian_case": "The majority expects carry to keep paying. The minority view is that a currency backed by a large external surplus, with a central bank about to start raising rates, is a poor one to be short once the rate gap stops widening, and that the Singapore dollar has little cyclical upside left."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.16,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "trade_balance",
+    "bilateral_analysis": "Both countries run large surpluses, and their recent monthly trade figures have been soft. Singapore's goods surplus fell to S$8.73bn in November from a record S$19.07bn in October, while the Swiss surplus was steady at about CHF 3.06bn even as exports to the United States dropped. Direct trade favours Switzerland: Singapore bought $9.0bn of Swiss goods in 2025 and sold $2.9bn in return, a deficit of $6.1bn. Much of the Swiss flow is linked to gold, which is priced and settled largely in dollars, so the currency effect is smaller than the headline suggests. Oil does not separate the two cleanly. Brent's jump to about $90 on 31 December hurts both as net importers, although the effect is somewhat larger for Singapore, where energy and refining weigh more in trade. Singapore's December exports on 18 January will show whether November was noise. Until then, a slowing but still large Singapore surplus and a stable Swiss one leave the factor Neutral.",
+    "key_bilateral_metrics": [
+     "Bilateral goods trade in 2025: Singapore imports $9.0bn from Switzerland and exports $2.9bn, a deficit of $6.1bn",
+     "Singapore trade surplus S$8.73bn in November against S$19.07bn in October",
+     "Swiss goods surplus CHF 3,057m in November against CHF 3,093m in October",
+     "Brent $90.33 on 31 December, up about 7% on the day"
+    ],
+    "what_is_priced": "Both surpluses are well known. A second weak month for Singapore's exports is not expected by most, but neither is a strong rebound, so we see no clear gap between pricing and our view.",
+    "citations": [
+     13,
+     15,
+     35,
+     37,
+     39
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "trade_balance",
+    "bilateral_analysis": "This is the strongest factor for each currency taken alone, which is why it nets out between them. Singapore's current account surplus was 16.7% of GDP in 2025 and reached a record S$41.31bn in the third quarter of 2026. Switzerland's was CHF 58.7bn over the four quarters to September, about 6.7% of GDP. Singapore is ahead on size, and Switzerland has the more diversified base. Both are large net creditors, with net foreign assets of about 179% of GDP in Singapore and 132% in Switzerland. The recycling differs. In Singapore the public sector sends much of the surplus abroad and the band controls how quickly the currency may rise. In Switzerland private investors have exported the surplus in search of yield, a flow that could shrink if the SNB starts hiking. Momentum is a further offset, because Singapore's surplus depends on a chip boom that is expected to slow. Official opinion supports both currencies, with the IMF judging Singapore's external position substantially stronger than fundamentals imply. The balance is Neutral.",
+    "key_bilateral_metrics": [
+     "Current account: Singapore 16.7% of GDP in 2025; Switzerland about 6.7% over four quarters to the third quarter of 2026",
+     "Third-quarter 2026 surplus: Singapore S$41.31bn (a record) and Switzerland CHF 20.3bn",
+     "Net international investment position: Singapore about 179% of GDP, Switzerland about 132%",
+     "Bilateral goods balance of -$6.1bn for Singapore in 2025"
+    ],
+    "what_is_priced": "Both surpluses are known and both currencies are treated as structurally sound. The market has not decided whether Singapore's export boom lasts or whether Swiss capital outflows slow, and those two uncertainties offset for the pair.",
+    "citations": [
+     14,
+     16,
+     17,
+     34,
+     36,
+     37
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral at 52. Tactically the monthly data and oil give no clean relative signal; strategically two very strong external positions offset each other.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "Singapore is a net energy importer and refining centre. Higher oil and LNG prices hurt its terms of trade; gold matters as a trading and storage business, not as an export resource.",
+    "quote_commodity_profile": "Switzerland imports its energy but uses relatively little per unit of output. The franc has a positive link to gold through shared haven demand, and the country is a major refining centre.",
+    "net_effect_calculation": "Oil up: a clear negative for SGD as a large importer and a mild negative for CHF, where petroleum products are about 2.1% of the consumer basket; the net effect is slightly lower. Gold up: a small positive for CHF through haven correlation and little effect on SGD; the net effect is slightly lower. LNG up: negative for SGD, while European gas stress supports CHF against the euro; the net effect is lower. All three channels are small beside rates and risk appetite.",
+    "scenario_oil_up_10pct": "Mildly negative for the pair: Singapore's import bill rises more than Switzerland's, partly offset if higher imported inflation makes MAS more willing to steepen the band.",
+    "scenario_oil_down_10pct": "Mildly positive for the pair: Singapore gains more on its terms of trade, and lower Swiss inflation reduces the case for an SNB hike.",
+    "dominant_commodity_driver": "Oil, through Singapore's import bill and through Swiss imported inflation and the SNB's response to it"
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.09,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.14,
+   "weight_adjustment_reason": "Raised by 0.02 at both horizons: MAS sets policy through the exchange rate itself, and the SNB treats the exchange rate as part of its monetary conditions, so guidance reaches this pair more directly than most.",
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 46,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Only Singapore has a policy statement inside the next four weeks. MAS is due to publish no later than 29 January, and the plausible surprise is a slightly steeper band. Economists put 10.5% on that outcome, but their answers were requested on 24 November, a month before core inflation was reported at 1.9% and officials said it would strengthen in the first quarter. We put the chance at about 18%. Forecasters quoted after that release, OCBC among them, still expect a hold, which keeps our difference with consensus small. The SNB's message is more balanced. Its December statement warned about second-round effects, while Chairman Schlegel said the economy is not overheating and rejected raising rates just to be able to cut later. Its scheduled communication in the window is the discussion summary on 7 January and a speech by Vice Chairman Martin on 28 January, neither of which can change the rate. The main risk to this stance is a summary showing that the board came close to acting, because that would lift the franc first.",
+    "key_bilateral_metrics": [
+     "MAS statement due no later than 29 January; 10.5% of surveyed economists expect a steeper slope, against our 18%",
+     "Singapore core inflation 1.9% in November, published 23 December, after the survey had been sent out",
+     "SNB discussion summary on 7 January; next rate decision 18 March",
+     "October MAS statement: band unchanged, inflation risks still described as tilted to the upside"
+    ],
+    "what_is_priced": "A Singapore hold is about 90% expected and a March SNB hike is a coin toss. We think a steeper Singapore band is slightly underpriced and a March SNB move slightly overpriced, which together lean toward a higher pair.",
+    "citations": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     19,
+     24,
+     47
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 48,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Over six months the two central banks are at different points, and the Swiss one has more left to say. MAS tightened in April and July, paused in October and describes inflation as easing from the middle of 2027, which reads as a long hold with a small chance of a flatter band later. The SNB has not begun. Its December statement identified early signs of broader inflation and promised to adjust policy if needed, and in September the board recorded that franc depreciation had loosened monetary conditions. It can correct that in two ways, by raising its rate or by selling foreign currency, and it did the latter on a large scale in 2022-23. The market prices the first route but shows little sign of pricing the second. The 18 March assessment is the next opportunity. The argument fails if the SNB holds in March and removes its warning, which ING's forecast of no hike in 2027 implies is possible. Both institutions are credible, so the difference lies in direction and not in trust.",
+    "key_bilateral_metrics": [
+     "MAS survey: 94.4% expect no change in April; 11.1% expect a flatter slope in July 2027",
+     "SNB next assessment 18 March 2027, then 24 June",
+     "SNB conditional forecast: 0.9% inflation in both 2027 and 2028 with the rate held at 0%",
+     "SNB sold CHF 160bn of foreign currency in 2022-23 to tighten monetary conditions"
+    ],
+    "what_is_priced": "Futures price SNB tightening through the interest rate, about 40bp by late June. They do not capture a central bank that tolerates or encourages a stronger franc, and we think that channel is underweighted.",
+    "citations": [
+     4,
+     5,
+     7,
+     8,
+     20,
+     22,
+     23,
+     24
+    ]
+   },
+   "horizon_split": "The sign changes with the calendar. Inside four weeks the only policy statement is Singapore's and its plausible surprise is hawkish. Over six months Singapore is on a long hold while the SNB is the bank with tightening still ahead of it, from 18 March onward.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 44,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "Both countries face the same US tariff process, and Singapore starts from the weaker position. Washington has proposed duties of up to 20% on Singapore goods, which could fall to 10% with a bilateral agreement. For Switzerland the proposal is up to 15%, rising to 20% only if existing commitments are judged unsatisfactory. Comments close on 5 January and hearings open on 25 January, so headlines are likely inside the window even though a final decision should come later. Singapore also faces a US licence requirement for advanced AI chips announced in November, and that touches the export sector behind its 2026 boom. The Middle East adds a shared risk. Brent rose about 7% on 31 December as Washington weighed new strikes on Iran; that would hurt Singapore's import bill more, although the franc gained little haven support from similar episodes against the dollar in 2026. The skew is against the Singapore dollar, but the tariff outcome can move in either direction, so confidence is limited to 44.",
+    "key_bilateral_metrics": [
+     "Proposed US tariff ceilings: Singapore 20% (10% with an agreement), Switzerland 15% (20% if talks fail)",
+     "Written comments due 5 January; hearings begin 25 January 2027",
+     "US licence rule for advanced AI chips shipped to Singapore, announced 16 November 2026",
+     "Brent $90.33 on 31 December after reports of possible new strikes on Iran"
+    ],
+    "what_is_priced": "The Swiss 15% ceiling is widely treated as the expected outcome. Singapore's higher ceiling and chip rules appear to be seen as negotiable, and we find little sign of a risk premium for an adverse headline.",
+    "citations": [
+     25,
+     26,
+     35,
+     38
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 46,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "The largest dated political event of the next six months is European and favours the franc. France votes for a president on 11 April with a runoff on 25 April; the Elysee brought those dates forward on 23 December from 18 April and 2 May. French ten-year yields peaked at 5.08% in October and the spread over Germany was still 125bp on 9 December, so investors have reason to hedge as the vote approaches. Swiss assets are the traditional destination for that hedge, and the franc kept its haven behaviour against the euro in 2026. The Singapore dollar plays no comparable role in a European shock. Thin European gas storage at the end of winter adds to the same risk. On the Singapore side, a negotiated tariff near 10% would help, while tighter chip controls would hurt. A market-friendly French result would remove much of the premium, and the franc's gains might show mainly against the euro. Those limits hold confidence at 46.",
+    "key_bilateral_metrics": [
+     "French presidential election: first round 11 April 2027, runoff 25 April 2027",
+     "French-German ten-year spread 125bp on 9 December; French ten-year yield peaked at 5.08% in October",
+     "EU gas storage 54.7% full at year-end against a five-year average of 73%",
+     "US tariff range for Singapore of 10-20% once the process that opens on 25 January concludes"
+    ],
+    "what_is_priced": "French spreads had narrowed from their October peak by early December, and the options premium for franc calls against the dollar is modest out to six months. We think election hedging will rebuild from March and is not yet reflected.",
+    "citations": [
+     25,
+     26,
+     27,
+     32,
+     48
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish for different reasons. In January the risk is Singapore's less favourable tariff and chip position; by April it is the franc's role as a hedge for the French election. Confidence is slightly higher strategically because that date is fixed.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 58,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Few currency pairs match two sovereigns this strong, and that is why fiscal risk does not separate them. Singapore budgeted a surplus of 1.0% of GDP for the 2026 financial year and holds top ratings with stable outlooks. Its gross debt of about 166% of GDP is issued to fund investments and is more than covered by state assets. Switzerland's net federal debt was 16.1% of GDP in 2025, its debt brake limits deficits, and it plans only CHF 3bn of bond issuance in 2027. Neither government has a fiscal event in January that could move the exchange rate. Parliament in Bern had a difficult budget debate in December, but the amounts involved are small. Singapore's Budget arrives on 12 February, outside the four-week window. Investors who want a safe sovereign can choose either market, so the choice between them comes down to yield and currency policy, which are scored under other factors. The factor is Neutral with relatively high confidence.",
+    "key_bilateral_metrics": [
+     "Singapore budget balance: surplus of S$8.54bn or 1.0% of GDP budgeted for the 2026 financial year",
+     "Swiss net federal debt 16.1% of GDP in 2025",
+     "Singapore gross debt about 166% of GDP, backed by larger state assets",
+     "Swiss bond issuance of CHF 3bn planned for 2027"
+    ],
+    "what_is_priced": "Both governments are priced as very low credit risks. No fiscal event in the next four weeks is likely to change that, so there is no gap to trade.",
+    "citations": [
+     33,
+     34,
+     49,
+     50,
+     51
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 57,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The conclusion is the same over six months. Singapore's Budget on 12 February should show a larger surplus than planned, because growth of about 6% was well above the assumption behind the original figures. That would confirm strength that investors already recognise. Switzerland's position is equally secure, although its budget has little spare room and extra defence spending may need a temporary tax increase. The franc can benefit from fiscal quality when euro-area spreads widen, but that advantage is measured against France or Italy and not against another top-rated surplus country. Counting it here would also repeat the European risk already scored under event risk. Scarce Swiss government paper supports the franc in periods of stress, while Singapore offers a much higher yield for a similar credit standing. Those two features roughly cancel. Without a plausible fiscal surprise large enough to move relative flows between the two markets, the factor stays Neutral.",
+    "key_bilateral_metrics": [
+     "Singapore Budget on 12 February 2027; the prior-year surplus was revised up to 1.9% of GDP",
+     "Singapore rated AAA with a stable outlook by Fitch",
+     "Swiss net federal debt 16.1% of GDP; planned 2027 net issuance of about CHF 0.1bn",
+     "Ten-year yields: Singapore 2.29% (31 December) against Switzerland 0.593% (30 December)"
+    ],
+    "what_is_priced": "Markets expect a prudent Singapore Budget and continued Swiss fiscal discipline. We expect the same, so the factor adds nothing to the directional score.",
+    "citations": [
+     2,
+     3,
+     33,
+     49,
+     50,
+     51
+    ]
+   },
+   "horizon_split": "Aligned at Neutral with almost identical confidence. Both sovereign positions are strong, slow to change and already recognised.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "No options market quotes this cross publicly, so there is no implied volatility, skew or term structure to interpret. The nearest evidence comes from the franc's own options against the dollar. One-month implied volatility there was 8.02% on 30 December, above the three- and six-month tenors, which points to demand for protection around the 27 January Federal Reserve decision. Skew favoured franc calls by 0.71 vols, a modest premium that had narrowed from 0.83 a month earlier. The market is paying for movement in the franc and only slightly for franc strength. The Singapore dollar side is damped by design, because MAS manages the trade-weighted rate inside a band, so most of the volatility in this cross should come from the franc. That helps in choosing how to hold a view but does not say which way the pair will go. Price levels are set in the trade plan, and no directional signal is taken from the chart here. The factor is Neutral.",
+    "key_bilateral_metrics": [
+     "Pair implied volatility and risk reversals: not available from any public source",
+     "USD/CHF one-month implied volatility 8.02% on 30 December; three-month 7.80%",
+     "USD/CHF one-month 25-delta risk reversal -0.71 vols on 30 December, favouring franc calls (-0.83 on 30 November)"
+    ],
+    "what_is_priced": "Franc options price a larger event premium for late January and a small premium for franc strength. Nothing quoted allows a statement about what is priced for this cross itself.",
+    "citations": [
+     52
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "The structural picture over six months is a managed currency against a freely floating one. Singapore's band keeps the trade-weighted rate on a slow upward path, which dampens the base leg unless MAS changes the slope. The franc has no such limit and tends to move in bursts when volatility rises, so the distribution of outcomes is uneven: steady carry in calm markets and faster losses for the pair in stressed ones. Six-month franc options against the dollar showed a skew of 0.70 vols toward franc calls on 30 December, which is consistent with that shape but small. The lack of a listed or publicly quoted options market for the pair means the asymmetry cannot be measured directly. It also means that liquidity in the cross depends on the two dollar pairs. These are reasons to manage size and not reasons to take a side. With no direct evidence on direction, the honest score is Neutral.",
+    "key_bilateral_metrics": [
+     "USD/CHF six-month implied volatility 7.74% on 30 December",
+     "USD/CHF six-month 25-delta risk reversal -0.70 vols on 30 December",
+     "Singapore band assumed to be 2% wide on each side of its mid-point (bank estimates; MAS does not publish it)"
+    ],
+    "what_is_priced": "Six-month franc options carry a small premium for franc strength against the dollar. No equivalent exists for this cross, so its tail pricing cannot be assessed.",
+    "citations": [
+     30,
+     52
+    ]
+   },
+   "horizon_split": "Aligned at Neutral and 50. The missing options market limits what can be said at either horizon, and the evidence that exists concerns the shape of risk and not its direction.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "No implied volatility is quoted for the pair. Franc volatility against the dollar carried an event premium at the end of December, while the Singapore dollar is dampened by its policy band.",
+    "directional_expression": "A tactical view that earns carry suits a spot or forward position. A strategic view on franc strength costs carry to hold, so it is better built later or expressed with limited risk through the more liquid franc pairs. Pair levels used in the trade plan: nearest support 0.6641-0.6700 (six touches), then 0.6538-0.6582 and 0.6466-0.6507 (six touches each); nearest resistance 0.6715-0.6774 (five touches), then the round number 0.6800 and the two-touch zone at 0.6976-0.7029. These place entries, targets and exits; they do not alter the Neutral score.",
+    "event_timing_consideration": "Swiss CPI on 5 January and the SNB summary on 7 January come first, followed by the US tariff hearing on 25 January, the Federal Reserve on 27 January and the MAS statement by 29 January. The SNB assessment on 18 March separates the two horizons.",
+    "liquidity_note": "The cross is usually executed through USD/SGD and USD/CHF. Liquidity is best when Asian and European hours overlap, and gaps are more likely on the franc leg."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.08,
+   "weight_adjustment_reason": "Reduced by 0.04 at both horizons: the pair has no US dollar leg, so dollar funding reaches it only through the difference in how each currency responds.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Dollar conditions weigh on both currencies, which limits what they can say about the cross. SOFR was 4.20% on 30 December, only 5bp above the rate the Federal Reserve pays on reserves, so funding is orderly and the dollar's strength comes from yield. A further US hike on 27 January was about 84% priced at the end of December. In principle the franc loses more from that, since its rate is fixed at zero while Singapore's money-market rates tend to follow US rates higher. That would widen the gap in the Singapore dollar's favour. In practice the hike is mostly expected already, and the Singapore dollar also weakens against a rising US dollar because MAS steers a trade-weighted rate and not the dollar pair. A surprise hold would probably help the franc more, because short-franc positions are tied to US yields. With a priced outcome and a modest, uncertain difference in sensitivity, the factor is Neutral.",
+    "key_bilateral_metrics": [
+     "SOFR 4.20% on 30 December against interest on reserves of 4.15%",
+     "Probability of a US hike on 27 January: about 84% (30 December)",
+     "US policy mid-point gap: about 413bp over the SNB rate and 203bp over overnight SORA",
+     "Cross-currency basis for either currency against the dollar: no quote available"
+    ],
+    "what_is_priced": "A January US hike is largely priced and funding markets show no stress. The remaining surprise, a hold, would more likely favour the franc, but at about 16% it is not our central case.",
+    "citations": [
+     1,
+     53,
+     54
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "rates",
+     "positioning"
+    ],
+    "bilateral_analysis": "The six-month question is when US tightening ends and which of the two currencies gains more when it does. Federal Reserve projections from December have a median rate of 4.6% at the end of 2027, implying two more hikes, while 85% of fund managers surveyed in December expect the cycle to be over before July. Long US dollars was the most crowded trade in the same survey. If that position unwinds, the franc should respond more strongly, because it is the favoured funding currency and its rate gap to the dollar is about twice as large. The Singapore dollar would also gain, but its band makes the move slower. That is a mild argument for a lower pair. Against it, continued hikes would lift Singapore's market rates and leave Switzerland's behind, which supports the carry. The timing is genuinely uncertain and both paths are discussed openly in the market. We do not think the difference is strong enough to score, and the factor stays Neutral.",
+    "key_bilateral_metrics": [
+     "Federal Reserve median projection: 4.6% for end-2027 (9 December)",
+     "85% of fund managers expect the US hiking cycle to end before July (BofA, 15 December)",
+     "Long US dollar named the most crowded trade in the same survey",
+     "US policy gap: about 413bp over Switzerland against about 203bp over overnight SORA"
+    ],
+    "what_is_priced": "Futures at the end of December implied roughly two more US hikes by June, while investors expect the cycle to end around then. Both outcomes are visible in pricing, which leaves no clear edge for this cross.",
+    "citations": [
+     1,
+     28,
+     53,
+     55
+    ]
+   },
+   "horizon_split": "Aligned at Neutral. In January a priced US hike affects both currencies; over six months the end of US tightening would favour the franc slightly, but its timing is too uncertain to score.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "default_weight": 0.1,
+     "applied_weight": 0.12,
+     "reason": "Tactical: The pair sets a chip-cycle economy against a low-yielding currency with a residual haven role."
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "default_weight": 0.05,
+     "applied_weight": 0.07,
+     "reason": "Strategic: Same reason as the tactical adjustment. The pair sets a chip-cycle economy against a low-yielding currency with a residual haven role."
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "default_weight": 0.07,
+     "applied_weight": 0.09,
+     "reason": "Tactical: MAS sets policy through the exchange rate and the SNB counts the exchange rate in its monetary conditions."
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "default_weight": 0.12,
+     "applied_weight": 0.14,
+     "reason": "Strategic: Same reason as the tactical adjustment. MAS sets policy through the exchange rate and the SNB counts the exchange rate in its monetary conditions."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.11,
+     "applied_weight": 0.07,
+     "reason": "Tactical: The pair has no US dollar leg, so dollar funding matters only through relative sensitivity."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.12,
+     "applied_weight": 0.08,
+     "reason": "Strategic: Same reason as the tactical adjustment. The pair has no US dollar leg, so dollar funding matters only through relative sensitivity."
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Bullish",
+   "conviction": 2,
+   "overall_confidence": 51,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 1,
+     "confidence": 50,
+     "conf_adj_score": 0.5,
+     "weight": 0.24,
+     "weighted_contribution": 0.12
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 1,
+     "confidence": 50,
+     "conf_adj_score": 0.5,
+     "weight": 0.18,
+     "weighted_contribution": 0.09
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.12,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.06,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 1,
+     "confidence": 46,
+     "conf_adj_score": 0.46,
+     "weight": 0.09,
+     "weighted_contribution": 0.0414
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 44,
+     "conf_adj_score": -0.44,
+     "weight": 0.05,
+     "weighted_contribution": -0.022
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 58,
+     "conf_adj_score": 0.0,
+     "weight": 0.04,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": 0.2294,
+   "score_interpretation": "A score of +0.2294 is Bullish for the pair, meaning a stronger Singapore dollar against the franc. It rests on three related factors, rates, data and guidance, none with confidence above 50. The size reflects the heavy weights on rates and data more than the strength of the evidence. Without the rates factor the score would be +0.1094, still Bullish but only just.",
+   "rationale": "Rates and data carry 42% of the tactical weight and supply most of the score, with guidance adding a smaller amount. The weighted result is +0.2294, which makes the stance Bullish at conviction 2. The two currency reports agree on this cross even though both are cautious on their own currency against the US dollar: one expects the Singapore dollar to keep outperforming the franc, and the other ranks the franc last among eleven currencies for the coming month. The bilateral difference is the calendar. Singapore has a policy statement due by 29 January, where the minority risk is a steeper band, while Switzerland cannot change its rate before 18 March. Much of the good news is already known, including the yield gap of about 180bp. Our edge is narrower than that: March SNB pricing of 50% looks slightly high against our 40%, and the 5.5% consensus for Singapore's fourth-quarter growth was collected before stronger November output and inflation data. The path of least resistance is a slow rise helped by carry of about 0.15% a month, provided volatility stays contained. The key dates are Singapore GDP on 4 January, Swiss CPI on 5 January, the SNB discussion summary on 7 January, the US tariff hearing on 25 January, the Federal Reserve on 27 January and the MAS statement by 29 January. Event risk is the one factor against the view, because Singapore faces the higher proposed US tariff. Conviction is not higher because the three supporting factors overlap and each edge is small. It is not lower because they point the same way and the position is paid to wait.",
+   "g10_relative_ranking": "Among ways to be short the franc for the next month, SGD/CHF sits in the middle. USD/CHF and GBP/CHF offer more carry and a likely rate rise in the other currency. SGD/CHF pays less but has a less volatile base currency. Among Singapore dollar longs it ranks first, ahead of SGD/JPY, where the carry is thinner and the Bank of Japan is already raising rates.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "SGD/CHF 0.6740",
+     "timeframe": "By 2027-01-29 (four weeks)",
+     "conditions": [
+      "Singapore advance GDP at 5.3% or higher",
+      "Swiss December CPI at 1.2-1.4% with core at 0.5-0.7%",
+      "March SNB pricing at or below 60%",
+      "The VIX below 22"
+     ],
+     "path": "A dip into 0.6641-0.6700 in the first half of January, then a slow climb into the 0.6715-0.6774 zone."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "SGD/CHF 0.6800",
+     "conditions": [
+      "MAS steepens the band, or GDP prints above 6.0% with December core inflation at 2.0% or more",
+      "And March SNB pricing falls below 35% after a soft Swiss CPI or a patient discussion summary"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "SGD/CHF 0.6580",
+     "conditions": [
+      "Swiss CPI at 1.5% or more, or a summary showing the board debated a hike, taking March pricing above 75%",
+      "Or a technology-led equity fall that lifts the VIX above 25"
+     ]
+    }
+   },
+   "path_expectation": "The first week decides the shape of the month. Singapore GDP on 4 January should support the pair, and Swiss CPI on 5 January and the SNB summary on 7 January are then the main tests of it. We expect neither to change March pricing much, which leaves room for a shallow pullback toward 0.6670 as year-end positions are trimmed. From mid-January the pair should grind higher on carry, with daily ranges near 31 pips and sellers active between 0.6715 and 0.6774. The US tariff hearing on 25 January is the likeliest source of a setback, and the MAS statement by 29 January the likeliest source of a final push. The shape is a slow rise and not a breakout.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if March SNB pricing falls below 35% and Singapore GDP prints at 5.7% or higher",
+     "Increase to 4 if MAS steepens the band by 29 January and the pair closes above 0.6774",
+     "Increase to 5 if both of the above hold and the SNB discussion summary shows no debate of a hike"
+    ],
+    "decrease_conditions": [
+     "Current conviction of 2 holds while the pair stays above the exit level and March SNB pricing is between 35% and 60%",
+     "Decrease to 1 if March SNB pricing rises above 60%, or Singapore GDP prints below 5.0%",
+     "Turn Neutral if there is one daily close below 0.6625"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+36 pips (+0.54%) from spot, plus about 9 pips of carry over four weeks",
+    "downside_case_loss": "-124 pips (-1.85%) from spot before the exit rule; about -79 pips with it",
+    "risk_reward_ratio": "From spot: about 0.5:1 (36 against 79 pips). From the 0.6670 entry: about 1.6:1 (70 against 45 pips), which needs to work 39% of the time to break even.",
+    "expected_value": "From spot: (0.50 × 36) + (0.25 × 96) + (0.25 × -124) = +11 pips, or about +20 pips with carry",
+    "asymmetry_assessment": "Slightly positive in expectation and poor in shape at the current price, because falls in this pair come faster than gains. The entry level matters more than the direction."
+   }
+  },
+  "strategic": {
+   "net_stance": "Bearish",
+   "conviction": 1,
+   "overall_confidence": 48,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.24,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": -1,
+     "confidence": 44,
+     "conf_adj_score": -0.44,
+     "weight": 0.07,
+     "weighted_contribution": -0.0308
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": -1,
+     "confidence": 42,
+     "conf_adj_score": -0.42,
+     "weight": 0.06,
+     "weighted_contribution": -0.0252
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.16,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 48,
+     "conf_adj_score": -0.48,
+     "weight": 0.14,
+     "weighted_contribution": -0.0672
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 46,
+     "conf_adj_score": -0.46,
+     "weight": 0.05,
+     "weighted_contribution": -0.023
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 57,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.03,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.08,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": -0.1462,
+   "score_interpretation": "A score of -0.1462 is Bearish for the pair, meaning a stronger franc, but by a small margin. Breadth is doing the work and not depth: four factors lean the same way, all with confidence below 50, while the three heaviest fundamental factors other than guidance are Neutral. Guidance supplies almost half the total. If it moved to Neutral the score would be -0.0790 and the stance would be Neutral.",
+   "rationale": "Rates and the external balance hold 40% of the strategic weight and both are Neutral, so the verdict comes from lighter factors. Guidance contributes -0.0672, and risk appetite, positioning and event risk together add -0.0790, giving a total of -0.1462 and a Bearish stance. The two currency reports conflict less than they seem to. The Singapore view is Neutral with a small positive tilt built on its surplus, and it favours owning the currency against the franc; the Swiss view is mildly positive on the franc, mainly against the euro. Singapore and Switzerland both have very large surpluses, so the strongest argument for each largely cancels in the cross. What remains is direction. MAS has tightened twice and now describes a long hold, while the SNB has yet to start and has said that a weaker franc loosened its monetary conditions. About 40bp of SNB tightening by late June is already priced, so the edge is not the rate path. It lies in three things we think are underweighted: an SNB willing to let the franc rise, short-franc positions that would have to be covered, and hedging before the French vote on 11 and 25 April. The path of least resistance is sideways while carry dominates, then lower from the 18 March SNB assessment. Holding this view costs about 180bp a year, so the pair must fall by roughly 0.9% in six months just to cover the carry. That cost, the low confidence in every supporting factor and the dependence on one of them keep conviction at 1. It is not Neutral because four separate channels point the same way and the stance follows from the score.",
+   "g10_relative_ranking": "As a way to own the franc over six months, short SGD/CHF ranks behind short EUR/CHF, where the French election applies directly. It costs less to hold than short USD/CHF or short GBP/CHF, but Singapore's surplus makes it a stronger currency to be short than the pound. Among Singapore dollar crosses, the franc and the yen are the two most likely to outperform it if volatility rises.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "SGD/CHF 0.6560",
+     "timeframe": "By 2027-06-30 (six months)",
+     "conditions": [
+      "The SNB raises its rate to 0.25% by 24 June or clearly signals that it will",
+      "MAS leaves the band unchanged in January and April",
+      "The French-German spread stays above 130bp into the April vote",
+      "The two-year yield gap narrows to 150bp or less"
+     ],
+     "path": "A first-quarter plateau, then a decline to the middle of the 0.6538-0.6582 support zone."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "SGD/CHF 0.6900",
+     "conditions": [
+      "The SNB holds in March and June and drops its warning on second-round effects",
+      "Singapore's chip exports stay strong and the US tariff settles near 10%"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "SGD/CHF 0.6400",
+     "conditions": [
+      "A technology-led equity fall takes the VIX above 30 and forces franc shorts to close",
+      "Or a contested French result coincides with an SNB hike on 18 March or visible SNB sales of foreign currency"
+     ]
+    }
+   },
+   "path_expectation": "The six months should have two phases. Through February and the first half of March carry dominates and the pair holds roughly between 0.6640 and 0.6774. The turn is most likely between the SNB assessment on 18 March and the first round in France on 11 April, and we expect spot near 0.6680 at the end of March. From there a decline should pause at 0.6641-0.6700 before reaching 0.6538-0.6582 by the end of June. The fall is likely to come in short bursts, as on 19 August, with realised volatility rising from about 5.5% toward 7%. The shape is a plateau followed by a step lower.",
+   "conviction_ladder": {
+    "current": 1,
+    "increase_conditions": [
+     "Increase to 2 if Swiss core inflation reaches 0.8% or March SNB pricing rises above 75%",
+     "Increase to 3 if the SNB hikes on 18 March and the pair closes a week below 0.6641",
+     "Increase to 4 if the SNB reports foreign currency sales above CHF 1bn in a quarter, on top of a March hike",
+     "Increase to 5 if all of the above hold and MAS flattens its band"
+    ],
+    "decrease_conditions": [
+     "Current conviction of 1 holds while the SNB keeps its second-round warning and March pricing stays above 25%",
+     "Turn Neutral if there are two consecutive weekly closes above 0.6800",
+     "Turn Neutral if an SNB hold on 18 March removes the second-round warning"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "For a short from spot: +144 pips (+2.15%), less about 60 pips of carry, for a net gain of 84 pips",
+    "downside_case_loss": "Adverse case for a short from spot: -196 pips (-2.92%), plus 60 pips of carry, for a net loss of 256 pips",
+    "risk_reward_ratio": "From spot: about 0.3:1 after carry. From 0.6720 in mid-March: about 126 pips of net gain against roughly 90 pips of loss with carry, or 1.4:1.",
+    "expected_value": "For a short from spot: (0.50 × 144) + (0.25 × 304) + (0.25 × -196) = +99 pips, or +39 pips after carry",
+    "asymmetry_assessment": "The tail favours the short, because the franc rises quickly under stress, but the carry consumes most of the base case. That is why we wait for March."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "No published consensus for SGD/CHF was found, so the cross is derived from two banks that forecast both dollar legs. MUFG-implied (1 December table): 0.6656 for the end of March 2027, 0.6551 for June and 0.6214 for December [57]. UOB-implied (early-December table): 0.6538, 0.6565 and 0.6591 [58]. Two-bank average: 0.6597 for March, 0.6558 for June and 0.6403 for December. The two disagree completely on the US dollar yet agree that this pair falls by June. Two banks are not a consensus.",
+   "bank_consensus_forecast_source": "MUFG Research (Monthly Foreign Exchange Outlook, December 2026) and UOB Global Economics & Markets Research (Quarterly Global Outlook 1Q 2027); the cross rates are our arithmetic from each bank's dollar forecasts",
+   "our_tactical_view": "Bullish at conviction 2 to 0.6740 by 2027-01-29",
+   "our_strategic_view": "Bearish at conviction 1 to 0.6560 by 2027-06-30, with 0.6680 expected at the end of March 2027",
+   "divergence_direction": "Above the two-bank average at the end of March and in line with it in June. The disagreement is over timing, not destination.",
+   "divergence_magnitude": "About +80 pips above the two-bank average at the end of March; level with it in June",
+   "why_we_differ": "The MUFG table predates the US hike of 9 December, and both tables predate most of the pair's December rise. In the near term we give more weight to the policy calendar. Over six months we rely on SNB guidance, franc short-covering and the French election, not on a broad fall in the US dollar. Where the SNB debate stands: disagreement with our 40% for March comes from AWP's late-November panel, most of whose members back moves in March and June [61]. A Reuters poll around the December decision cuts the other way, with 16 of 28 economists left in the camp without any 2027 increase [62]. UOB's 2027 rate table likewise contains no Swiss hike [58].",
+   "payoff_if_right": "Tactically, 70 pips from the 0.6670 entry plus about 0.15% a month of carry. Strategically, 84 pips after carry from spot, and more if franc shorts close quickly.",
+   "risk_if_wrong": "Tactically, a firm Swiss inflation print or a hawkish SNB summary in the first week of January would lift the franc faster than carry can compensate. Strategically, an SNB that stays at zero and calm markets would leave a short position paying carry with no catalyst."
+  },
+  "cross_horizon_consistency": {
+   "aligned": false,
+   "tactical_stance": "Bullish",
+   "strategic_stance": "Bearish",
+   "explanation": "The stances differ because the events that matter arrive in sequence. January contains a Singapore policy statement and Singapore growth data but no Swiss rate decision, so carry and guidance favour the Singapore dollar. From mid-March the SNB can act, the French election approaches and short-franc positions become more exposed, while MAS is expected to stay on hold. Both calls are low conviction, so the change of sign is a modest shift in balance and not a forecast of a sharp reversal.",
+   "inflection_point": "The SNB assessment on 18 March 2027, with the first round of the French presidential election on 11 April as the next test. A hawkish SNB discussion summary on 7 January could bring the turn forward.",
+   "trading_implication": "Keep tactical exposure to a stronger Singapore dollar small and review it after the MAS statement due by 29 January. Avoid building the opposite position early, because it pays about 180bp a year to hold; the case for it improves as 18 March approaches. Tactical trade plan: Entry: buy at 0.6670, the middle of the six-touch support zone, 34 pips below spot. We would not buy at 0.6704, where the base case offers 36 pips against 79 pips of risk. Target: 0.6740, inside the five-touch resistance zone. Exit: one daily close below 0.6625. That level sits below every close since 10 December and below the support zone. Size: half of normal, in line with conviction 2. Risking 0.25% of capital over 45 pips (0.67%) means a position of about 37% of capital. If no pullback comes: stand aside. Ordinary volatility makes a dip to 0.6670 more likely than not within four weeks. Time limit: review on the day of the MAS statement, and close by 2027-01-29 if the target has not been reached. Strategic trade plan: Entry: no position now. Sell at 0.6720 or higher in the week of the 18 March SNB assessment, once most of the carry cost has been avoided. Target: 0.6560. Exit: two consecutive weekly closes above 0.6800. Size: a quarter of normal, in line with conviction 1. Alternative: holders who want francs for the French vote get a more direct exposure from short EUR/CHF."
+  },
+  "forward_vs_spot": {
+   "current_spot": 0.6704,
+   "forward_1m": "Forward outright not available; carry breakeven 0.6694, implied change -0.15%",
+   "forward_3m": "Forward outright not available; carry breakeven 0.6674, implied change -0.45%",
+   "forward_6m": "Forward outright not available; carry breakeven 0.6644, implied change -0.90%",
+   "expected_rate_3m": "0.6680",
+   "expected_rate_6m": "0.6560",
+   "edge_3m": "+6 pips against the carry breakeven, no edge. At three months neither side is paid, so a position held unchanged through March has no expected return. (At one month our expected rate is 0.6740, an edge of +46 pips that favours a long.)",
+   "edge_6m": "-84 pips against the carry breakeven, favours a short. The edge passes from long to short around the end of the first quarter, which matches the change in stance."
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-04",
+   "event": "Singapore advance GDP estimate, fourth quarter and full year 2026",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Base",
+   "rationale": "The survey median is 5.5% and we expect about 5.7%, because November output and inflation were released after economists were polled. A beat would support the Singapore dollar by keeping a steeper policy band in play for January. A figure below 5.0% would weaken the tactical case.",
+   "priced_in": "Partially",
+   "citations": [
+    7,
+    11,
+    12
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "event": "Swiss consumer prices, December 2026",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "The indicative consensus is 1.3% after 1.4% in November. A result of 1.5% or more, or a rise in the 0.6% core rate, would lift the odds of an SNB hike on 18 March and push the pair lower. A figure of 1.2% or less would do the opposite and extend the franc's use as a funding currency.",
+   "priced_in": "Partially",
+   "citations": [
+    18,
+    56
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "event": "SNB summary of the December monetary policy discussion",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "This is the first detailed account of how the board weighed franc weakness against imported inflation. Evidence that a hike was seriously discussed would strengthen the franc and challenge our tactical stance. A record that stresses patience would leave the rate gap intact and help the pair.",
+   "priced_in": "Not priced",
+   "citations": [
+    22,
+    24
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "event": "Singapore non-oil exports and trade balance, December 2026",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "November exports grew 28.3% against 51.1% expected and the trade surplus halved. A rebound would show that the miss came from volatile pharmaceutical shipments. A second weak month would suggest that US chip licensing is reducing exports and would weigh on the Singapore dollar against the franc.",
+   "priced_in": "Not priced",
+   "citations": [
+    13,
+    15,
+    38
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "event": "US hearings begin on proposed tariffs covering both Singapore and Switzerland",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Both",
+   "rationale": "Singapore faces a proposed ceiling of 20% against 15% for Switzerland, so a hard line from Washington would hurt the Singapore dollar more. Progress toward the 10% rate available to Singapore under an agreement would reverse that. Final decisions are expected after the hearings.",
+   "priced_in": "Partially",
+   "citations": [
+    25,
+    26
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Federal Reserve policy decision",
+   "expected_impact": "Neutral",
+   "which_leg_affected": "Both",
+   "rationale": "A quarter-point rise was about 84% priced on 30 December and would weigh on both currencies. The surprise would be a hold, which would probably help the franc more because short-franc positions depend on high US yields. The net effect on the cross is small if the hike is delivered.",
+   "priced_in": "Partially",
+   "citations": [
+    53
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "event": "MAS Monetary Policy Statement (latest possible date; the exact day has not been confirmed)",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Base",
+   "rationale": "MAS says only that it will publish no later than this date. About 90% of economists expect no change and we put 18% on a slightly steeper band. A steeper slope would lift the Singapore dollar directly against all trading partners, while a hold that repeats the warning on first-quarter inflation would be mildly supportive.",
+   "priced_in": "Partially",
+   "citations": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "event": "Swiss consumer prices, January 2027",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "This is the first inflation figure for the quarter in which the SNB expects a 1.3% average. An overshoot would strengthen the case for acting on 18 March and support the franc. Singapore presents its Budget on the same day, but that is unlikely to move the exchange rate.",
+   "priced_in": "Not priced",
+   "citations": [
+    4,
+    50,
+    56
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "SNB monetary policy assessment",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "It is the only scheduled Swiss rate decision before May and the point at which our two horizons diverge. Futures on 30 December gave a hike even odds. A rate rise, or a hold with a clear signal for June, would narrow the yield gap and encourage short-franc positions to be closed. A hold without the inflation warning would undermine the strategic view.",
+   "priced_in": "Partially",
+   "citations": [
+    4,
+    19,
+    20
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "event": "French presidential election, first round",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "European investors have tended to buy francs when French risk rises, and the Singapore dollar offers no equivalent hedge. Demand should build from March if the race looks close. A clear lead for a candidate seen as fiscally cautious would remove much of that support for the franc.",
+   "priced_in": "Partially",
+   "citations": [
+    27,
+    32
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "event": "French presidential election, runoff",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "The runoff settles the largest dated political risk in the period. A contested or market-unfriendly result would extend franc demand and push the pair lower. A reassuring result would release hedges and let the yield gap reassert itself in favour of the Singapore dollar.",
+   "priced_in": "Partially",
+   "citations": [
+    27,
+    32
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "SGD/CHF records one daily close below 0.6625",
+   "new_stance": "Tactical stance would turn Neutral",
+   "mechanism": "The December range would have failed and franc borrowers would be cutting positions faster than carry can pay them.",
+   "monitor_indicator": "SGD/CHF daily close",
+   "monitor_frequency": "Daily",
+   "probability_pct": 35
+  },
+  {
+   "condition": "Swiss December CPI prints at 1.5% or more with core at 0.8% or more",
+   "new_stance": "Tactical stance would turn Neutral",
+   "mechanism": "March SNB pricing would move above 75% and the 180bp yield gap would be expected to narrow inside the quarter.",
+   "monitor_indicator": "Swiss CPI on 5 January",
+   "monitor_frequency": "Monthly",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The SNB summary on 7 January shows that the board debated a hike and March pricing rises above 75%",
+   "new_stance": "Tactical stance would turn Neutral",
+   "mechanism": "The only edge on the franc side would have gone.",
+   "monitor_indicator": "SNB summary and SARON futures",
+   "monitor_frequency": "Once, then daily",
+   "probability_pct": 20
+  },
+  {
+   "condition": "The VIX closes above 28 while SGD/CHF falls more than 1.5% in five sessions",
+   "new_stance": "Tactical stance would turn Bearish",
+   "mechanism": "A technology-led sell-off would be hitting Singapore's growth and closing franc-funded positions together.",
+   "monitor_indicator": "VIX and SGD/CHF closes",
+   "monitor_frequency": "Daily",
+   "probability_pct": 10
+  },
+  {
+   "condition": "Singapore's December trade surplus stays below S$9bn and non-oil exports grow less than 10%",
+   "new_stance": "Tactical stance would turn Neutral",
+   "mechanism": "Chip controls would be cutting into the growth lead that supports the pair.",
+   "monitor_indicator": "Trade release on 18 January",
+   "monitor_frequency": "Monthly",
+   "probability_pct": 20
+  },
+  {
+   "condition": "SGD/CHF records two consecutive weekly closes above 0.6800",
+   "new_stance": "Strategic stance would turn Neutral",
+   "mechanism": "The pair would have cleared its five-touch resistance zone and carry would be overpowering the franc's support.",
+   "monitor_indicator": "SGD/CHF weekly close",
+   "monitor_frequency": "Weekly",
+   "probability_pct": 35
+  },
+  {
+   "condition": "The SNB holds on 18 March and removes its warning on second-round effects",
+   "new_stance": "Strategic stance would turn Neutral",
+   "mechanism": "Guidance supplies almost half of the Bearish score.",
+   "monitor_indicator": "SNB statement",
+   "monitor_frequency": "Quarterly",
+   "probability_pct": 25
+  },
+  {
+   "condition": "MAS steepens its band by 29 January",
+   "new_stance": "Strategic stance would turn Neutral",
+   "mechanism": "The Singapore side would be tightening alongside the SNB and the change in relative guidance would be lost.",
+   "monitor_indicator": "MAS statement",
+   "monitor_frequency": "Once by 29 January, again in April",
+   "probability_pct": 18
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "SGD/CHF daily and weekly close",
+   "current_level": "0.6704 (31 December 2026)",
+   "confirms_if": "Tactical: holds above 0.6641 and reaches 0.6715-0.6774 in January. Strategic: a weekly close below 0.6641 after 18 March.",
+   "invalidates_if": "Tactical: one daily close below 0.6625. Strategic: two consecutive weekly closes above 0.6800.",
+   "bilateral_importance": "With no options or futures market for the pair, the spot close is the only direct reading of it.",
+   "source": "Not linked; daily closing prices described in the Assumptions section",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "SNB pricing for 18 March (SARON futures)",
+   "current_level": "12.5bp, a 50% chance of a hike (30 December 2026)",
+   "confirms_if": "Tactical: falls below 40% in January. Strategic: rises above 75% by March.",
+   "invalidates_if": "Tactical: above 75% in January. Strategic: below 25% in March.",
+   "bilateral_importance": "Singapore has no policy rate to respond with, so a Swiss repricing passes straight into the yield gap.",
+   "source": "https://think.ing.com/articles/snb-more-cautious-but-no-rate-hike-in-sight/ (commentary; the price is an exchange quote)",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Two-year yield gap, Singapore less Switzerland",
+   "current_level": "About 180bp (Singapore 2.08% on 31 December, Switzerland 0.284% on 30 December)",
+   "confirms_if": "Tactical: stays above 170bp. Strategic: narrows to 150bp or less by June.",
+   "invalidates_if": "Tactical: below 155bp in January. Strategic: above 200bp in the second quarter.",
+   "bilateral_importance": "The two-year yield gap, Singapore less Switzerland, is both the income from holding the pair and the cost of shorting it.",
+   "source": "https://eservices.mas.gov.sg/statistics/fdanet/BenchmarkPricesAndYields.aspx",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "One-month compounded SORA",
+   "current_level": "1.77% (30 December 2026)",
+   "confirms_if": "Tactical: holds above 1.60% once year-end funding pressure fades. Strategic: falls below 1.40%.",
+   "invalidates_if": "Tactical: below 1.40% in January. Strategic: above 2.00% in the second quarter.",
+   "bilateral_importance": "The Swiss rate is fixed at zero until March, so near-term changes in carry come from this side.",
+   "source": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Leveraged funds' net franc position (CFTC)",
+   "current_level": "-15,137 contracts (28 December 2026)",
+   "confirms_if": "Tactical: the short grows beyond -20,000. Strategic: the short shrinks below -5,000 as the pair falls.",
+   "invalidates_if": "Tactical: the short halves in a week. Strategic: the short keeps growing after 18 March.",
+   "bilateral_importance": "It is the only futures data on either leg, so it stands in for positioning in the whole pair.",
+   "source": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "VIX",
+   "current_level": "17.69 on 31 December 2026, after a 0.87-point rise on the day",
+   "confirms_if": "Tactical: stays below 22. Strategic: a move above 25 led by technology shares.",
+   "invalidates_if": "Tactical: a close above 28. Strategic: stays below 15 into the second quarter.",
+   "bilateral_importance": "Technology stress hurts Singapore's exports and lifts the franc at once, a double effect neither currency shows alone.",
+   "source": "https://finance.yahoo.com/quote/%5EVIX/",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "French-German ten-year spread",
+   "current_level": "145bp on 30 December 2026",
+   "confirms_if": "Strategic: above 160bp from March. The spread has already regained the 140bp mark, but the franc has yet to respond.",
+   "invalidates_if": "Strategic: below 100bp after the first round on 11 April.",
+   "bilateral_importance": "The franc is a hedge for French risk and the Singapore dollar is not, so the whole effect falls on one side of the pair.",
+   "source": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Trade-weighted Singapore dollar against its band mid-point",
+   "current_level": "About 1.8% above (OCBC estimate, 18 December 2026; an old reading, not current)",
+   "confirms_if": "Tactical: holds above 1.4%. Strategic: slips below 1.0%.",
+   "invalidates_if": "Tactical: below 1.0% in January. Strategic: pressed against 2.0% after the April statement.",
+   "bilateral_importance": "It shows how much room Singapore's policy leaves for the base currency, a limit the franc does not have.",
+   "source": "https://www.mas.gov.sg/statistics/exchange-rates",
+   "frequency": "Weekly"
+  }
+ ],
+ "assumptions": [
+  "Price series: daily prices for 130 weekday sessions from 2026-07-03 to 2026-12-31, with no weekend sessions. Spot is 0.6704 at the 31 December close, one day before the valuation date because 1 January is a holiday. Every level, distance and target is measured from that close.",
+  "Longer history: moving averages and price zones use the full history of 4,964 weekday sessions from 2007-12-24 to 2026-12-31, held as 1,019 weekly and 504 monthly records. The monthly count exceeds the number of calendar months in that span, so we read it as a count of records.",
+  "Zones: only two resistance zones and eight support zones met the two-touch minimum. Round numbers at 0.6800 and 0.6900 fill the gap on the upside and are labelled as such.",
+  "Volatility: realised volatility is annualised on 252 trading days. No implied volatility, risk reversal, forward quote or cross-currency basis exists for SGD/CHF. The carry figure is a yield differential and not a forward price.",
+  "Rates: Singapore has no policy rate. Comparisons use SORA and government yields for Singapore and the SNB policy rate and Confederation yields for Switzerland. Singapore yields are for 31 December and Swiss yields for 30 December. A monthly Swiss ten-year figure of 0.58% for November was also available and is not used as a current level.",
+  "Policy dates: the MAS release calendar gives only a latest date of 29 January 2027, and its April statement has no published date. The only scheduled Swiss decision between now and 1 May is on 18 March 2027.",
+  "Judgements: the odds of a March SNB hike (about 40%) and a steeper Singapore band (18%), and all scenario and invalidator probabilities, are our own. None of the factor stances relies on how the pair has recently traded.",
+  "Scoring rule: a net score of +0.10 or more is Bullish, -0.10 or less is Bearish, and anything between is Neutral.",
+  "Implied bank forecasts: the MUFG and UOB cross rates are our arithmetic from each bank's dollar forecasts. Two banks are not a consensus.",
+  "French data: election dates are the official ones announced on 23 December 2026, 11 and 25 April 2027. The 9 December and 30 December spread readings come from different providers, so the widening between them is approximate.",
+  "Band estimates: the slope, width and position of the trade-weighted rate inside Singapore's band are bank estimates. The last survey of Singapore dollar positioning is from 1 October 2026 and is not treated as current.",
+  "Trade data: bilateral figures are IMF data for 2025. The two countries report different totals for the same flows; the Singapore-reported balance of -$6.1bn is used, while Swiss-reported figures give a Swiss surplus of $4.3bn.",
+  "Secondary sources: several Swiss and Singapore yields and trade figures come from data aggregators that republish official releases.",
+  "Overlap: risk appetite and event risk both contain scenarios in which the franc gains from stress. The technology cycle is scored under the first and the French election under the second, but the two could occur together.",
+  "Formatting note: the report does not state the dates of the two currency dossiers, so the valuation date is entered for both. The base policy rate field holds one-month compounded SORA (1.77%) as a proxy, and the 177bp differential is that figure less the SNB rate. Support and resistance numbers are zone mid-points. The quote positioning percentile is the leveraged-fund reading over the past 52 weeks, and the 52-week range percentile is measured on closes while the range low and high are intraday."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "Domestic Interest Rates (SORA and compounded SORA)",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 2,
+   "title": "SGS Benchmark Prices and Yields",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://eservices.mas.gov.sg/statistics/fdanet/BenchmarkPricesAndYields.aspx",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 3,
+   "title": "Switzerland government bond yield",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/switzerland/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 4,
+   "title": "Monetary policy assessment of 10 December 2026",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 5,
+   "title": "MAS Monetary Policy Statement - October 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/news/monetary-policy-statements/2026/mas-monetary-policy-statement-14oct26",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "Advance Release Calendar",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 7,
+   "title": "Survey of Professional Forecasters, December 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/-/media/mas-media-library/monetary-policy/mas-survey-of-professional-forecasters/2026/survey-writeup-dec-2026-web.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 8,
+   "title": "Consumer Price Developments in November 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 9,
+   "title": "Singapore's core inflation rate rises to 1.9% in November, above forecast",
+   "publisher": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/23/singapore039s-core-inflation-rate-rises-to-19-in-november-above-forecast",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 10,
+   "title": "Performance of the Singapore economy in the third quarter of 2026",
+   "publisher": "Ministry of Energy, Trade and Industry, Singapore",
+   "url": "https://www.singstat.gov.sg/files/b02be060-682d-41bf-8a76-5dd2f98c89b3.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 11,
+   "title": "Notice: advance GDP estimates for the fourth quarter of 2026 on 4 January 2027",
+   "publisher": "Singapore Department of Statistics",
+   "url": "https://www.singstat.gov.sg/files/c52f67c4-87ce-44a9-bdbd-114353f365e7.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 12,
+   "title": "Singapore industrial production, 28 December 2026",
+   "publisher": "OCBC Group Research",
+   "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/gbc/pdf/Regional%20Focus/Singapore/SG.DecemberIP.28Dec26.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 13,
+   "title": "Singapore non-oil domestic exports (NODX) y/y",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/singapore/domestic-exports-of-non-oil-nodx-pctyoy",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 14,
+   "title": "Singapore current account",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/singapore/current-account",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 15,
+   "title": "Singapore balance of trade",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/singapore/balance-of-trade",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 16,
+   "title": "Swiss balance of payments and international investment position, Q3 2026",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261222",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "title": "Balance of payments overview, quarterly, to Q3 2026",
+   "publisher": "Swiss National Bank data portal",
+   "url": "https://data.snb.ch/api/cube/bopoverq/data/csv/en?dimSel=D0(S0,S1,S2,S3,S4,S5,S6,S7,E2,A2,E3,A3,S10,S11,S12,S13)&fromDate=2025-Q1&toDate=2026-Q3",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 18,
+   "title": "Swiss Consumer Price Index in November 2026",
+   "publisher": "Federal Statistical Office",
+   "url": "https://dam-api.bfs.admin.ch/hub/api/dam/assets/37069777/master",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 19,
+   "title": "SNB Steps Up Inflation Vigilance But Keeps Rate at Zero Again",
+   "publisher": "swissinfo (Bloomberg)",
+   "url": "https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 20,
+   "title": "Swiss National Bank is more cautious, but still no rate hike in sight",
+   "publisher": "ING Think",
+   "url": "https://think.ing.com/articles/snb-more-cautious-but-no-rate-hike-in-sight/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 21,
+   "title": "Labour Market Report 3Q 2026",
+   "publisher": "Ministry of Manpower, Singapore",
+   "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 22,
+   "title": "Summary of the monetary policy discussion of September 2026",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/en/publications/communication/summaries/zus_20261022",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 23,
+   "title": "Interview with Martin Schlegel in Die Volkswirtschaft, 11 December 2026",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/de/publications/communication/interviews/int_20261211_msl",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 24,
+   "title": "Time schedule of SNB publications and events",
+   "publisher": "Swiss National Bank",
+   "url": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 25,
+   "title": "Notice of determination and proposed action, Section 301, Switzerland structural excess capacity (3 December 2026)",
+   "publisher": "US Federal Register (govinfo)",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/html/2026-24547.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 26,
+   "title": "USTR Proposes Section 301 Overcapacity Tariffs on 14 of 16 Economies Investigated",
+   "publisher": "Kelley Drye",
+   "url": "https://www.kelleydrye.com/viewpoints/blogs/trade-and-manufacturing-monitor/ustr-proposes-section-301-overcapacity-tariffs-on-14-of-16-economies-investigated-public-comment-period-and-public-hearing-will-precede-any-final-action",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 27,
+   "title": "Présidentielle 2027 : les dates officielles",
+   "publisher": "Government of France (info.gouv.fr)",
+   "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-les-dates-officielles",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 28,
+   "title": "Global investors stay bullish in December despite AI fears - BofA survey",
+   "publisher": "Kitco (Reuters)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 29,
+   "title": "Traders in Financial Futures, futures only, 28 December 2026",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 30,
+   "title": "OCBC view on USD/SGD and the S$NEER, 18 December 2026",
+   "publisher": "FinScans (citing OCBC)",
+   "url": "https://finscans.com/news/2026/12/18/usdsgd-faces-downward-pressure-as-ocbc-targets-12870",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 31,
+   "title": "Bears maintain grip on oil-importing Asian currencies as crude prices bite - Reuters poll",
+   "publisher": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/bears-maintain-grip-on-oilimporting-asian-currencies-as-crude-prices-bite-reuters-poll-4926515",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 32,
+   "title": "French bonds, the 2027 budget and the presidential race (9 December 2026)",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 33,
+   "title": "Analysis of Revenue and Expenditure, Financial Year 2026",
+   "publisher": "Ministry of Finance, Singapore",
+   "url": "https://isomer-user-content.by.gov.sg/137/1f5609f8-a729-4fdb-aa82-0ad22b6a3c32/fy2026_analysis_of_revenue_and_expenditure_2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 34,
+   "title": "IMF Executive Board concludes 2026 Article IV consultation with Singapore",
+   "publisher": "International Monetary Fund",
+   "url": "https://www.imf.org/en/news/articles/2026/07/20/pr26253-singapore-imf-executive-board-concludes-2026-article-iv-consultation",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 35,
+   "title": "Oil price, Trump, Iran war: 2026 wrap (31 December 2026)",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 36,
+   "title": "Macroeconomic and Foreign Exchange Policies of Major Trading Partners of the United States, July 2026",
+   "publisher": "US Department of the Treasury",
+   "url": "https://home.treasury.gov/system/files/206/July-2026-FX-Report.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 37,
+   "title": "Direction of Trade Statistics: Singapore and Switzerland, goods, 2025",
+   "publisher": "International Monetary Fund",
+   "url": "https://data.imf.org/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 38,
+   "title": "US requires chip export licences for Singapore, Malaysia, Thailand, Indonesia and Brazil over diversion risk",
+   "publisher": "The Online Citizen",
+   "url": "https://news.theonlinecitizen.com/2026/11/17/us-requires-chip-export-licences-for-singapore-malaysia-thailand-indonesia-and-brazil-over-diversion-risk",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 39,
+   "title": "Swiss foreign trade, November 2026",
+   "publisher": "Federal Office for Customs and Border Security",
+   "url": "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2026/12/16/de96b2c0-d181-49be-8e21-0f3b8864da06.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 40,
+   "title": "SNB foreign exchange transactions by quarter",
+   "publisher": "Swiss National Bank data portal",
+   "url": "https://data.snb.ch/api/cube/snbfxtr/data/csv/en?fromDate=2026-01",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 41,
+   "title": "Commitments of Traders, legacy futures-only, Swiss franc (CME), history",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?cftc_contract_market_code=092741&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=2000",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 42,
+   "title": "CBOE Volatility Index (VIXCLS)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 43,
+   "title": "ICE BofA US High Yield Index option-adjusted spread (BAMLH0A0HYM2)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 44,
+   "title": "Stock market today: live updates, 31 December 2026",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 45,
+   "title": "Economic forecast of the Federal Government's Expert Group (17 December 2026)",
+   "publisher": "Swiss Federal Administration (admin.ch)",
+   "url": "https://www.admin.ch/en/newnsb/ndCQVoGHmtSD",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 46,
+   "title": "Macro Note: MAS keeps policy settings unchanged, 14 October 2026",
+   "publisher": "UOB Global Economics & Markets Research",
+   "url": "https://www.uobgroup.com/assets/web-resources/research/pdf/MN_261014A.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 47,
+   "title": "Economists reiterate MAS hold call after November core inflation beats expectations",
+   "publisher": "Longbridge (The Business Times)",
+   "url": "https://longbridge.com/en/news/309584596",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 48,
+   "title": "European gas ends 2026 up 132% with storage far below its normal level",
+   "publisher": "Startup Fortune (citing Investing.com)",
+   "url": "https://startupfortune.com/european-gas-ends-2026-up-132-with-storage-far-below-its-normal-level/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 49,
+   "title": "Taschenstatistik 2025: federal finances and debt",
+   "publisher": "Federal Finance Administration",
+   "url": "https://www.efv.admin.ch/dam/de/sd-web/bjAPAViEZor6/Taschenstatistik-2025-d-web.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 50,
+   "title": "2027 Budget Statement to be delivered on 12 February 2027",
+   "publisher": "Ministry of Finance, Singapore",
+   "url": "https://www.mof.gov.sg/news-resources/newsroom/2027-budget-statement-to-be-delivered-on-12-february-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 51,
+   "title": "Confederation issuance programme 2027; Fitch affirmation of Singapore at AAA is published separately by Fitch Ratings",
+   "publisher": "Swiss Federal Administration (admin.ch)",
+   "url": "https://www.admin.ch/de/newnsb/n0OIlvTuozJq",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 52,
+   "title": "Swiss franc futures, March 2027 (CME) and related option readings",
+   "publisher": "TradingView (CME data)",
+   "url": "https://www.tradingview.com/symbols/CME-6SH2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 53,
+   "title": "Fed signals more rate hikes (31 December 2026)",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/fed-signals-more-rate-hikes-100000532.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 54,
+   "title": "Secured Overnight Financing Rate data",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/15.json",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 55,
+   "title": "Summary of Economic Projections, 9 December 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 56,
+   "title": "Landesindex der Konsumentenpreise: release dates",
+   "publisher": "Federal Statistical Office",
+   "url": "https://www.bfs.admin.ch/bfs/de/home/statistiken/preise/landesindex-konsumentenpreise.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 57,
+   "title": "Monthly Foreign Exchange Outlook, December 2026",
+   "publisher": "MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 58,
+   "title": "Quarterly Global Outlook 1Q 2027",
+   "publisher": "UOB Global Economics & Markets Research",
+   "url": "https://www.uob.com.sg/assets/web-resources/research/pdf/QGO-1Q2027.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 59,
+   "title": "OAT / Bund spread, 30 December 2026 (Banque de France and Deutsche Bundesbank data)",
+   "publisher": "Ideal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 60,
+   "title": "CBOE Volatility Index (^VIX), close of 31 December 2026",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/%5EVIX/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 61,
+   "title": "Ökonomen erwarten Ende der SNB-Nullzinspolitik im März 2027",
+   "publisher": "watson (AWP survey)",
+   "url": "https://www.watson.ch/wirtschaft/schweiz/742771385-oekonomen-erwarten-ende-der-snb-nullzinspolitik-im-maerz-2027",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 62,
+   "title": "SNB bereitet Märkte auf eine Zinswende vor: Elf Fragen und Antworten für Anleger",
+   "publisher": "Investrends (citing Reuters and AWP polls)",
+   "url": "https://investrends.ch/aktuell/news/snb-vor-der-zinswende-elf-fragen-und-antworten-fur-anleger/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 63,
+   "title": "Economic Report Singapore 2025",
+   "publisher": "Embassy of Switzerland in Singapore",
+   "url": "https://www.schweiz-indonesien.eda.admin.ch/dam/de/eda-cms/wLwXWBcPCytV/Spore_Econ_Rpt_2025_EN.pdf",
+   "date_accessed": "2027-01-01"
+  }
+ ]
+}

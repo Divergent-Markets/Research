@@ -1,0 +1,1731 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "AUDSGD",
+  "base_currency": "AUD",
+  "quote_currency": "SGD",
+  "valuation_date": "2027-01-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "Not stated in report",
+  "quote_dossier_date": "Not stated in report"
+ },
+ "pair_convention": {
+  "spot_reference": "AUD/SGD 0.84456",
+  "spot_explanation": "AUD/SGD at 0.84456 (close of 31 December 2026) means 1 AUD = 0.84456 SGD. Rising = AUD strengthening vs SGD. Falling = AUD weakening vs SGD.",
+  "bullish_means": "pair RISES (AUD strengthens vs SGD)",
+  "bearish_means": "pair FALLS (AUD weakens vs SGD)",
+  "base_dossier_tactical_stance": "Bearish, conviction 3, measured mainly against the US dollar",
+  "quote_dossier_tactical_stance": "Bearish against the US dollar, conviction 2, but expected to outperform most other G10 currencies, the Australian dollar included"
+ },
+ "executive_summary": "AUD/SGD closed 2026 at 0.84456, meaning one Australian dollar buys 0.84456 Singapore dollars. It is down 1.76% over one month, 5.31% over three and 5.82% over six, and sits in the 13th percentile of its 52-week closing range. We are Bearish at both horizons at conviction 2, with targets of 0.8370 by 2027-01-29 and 0.8250 by 2027-06-30. The case rests on fundamentals that reinforce each other. Australia has a record A$37.7bn quarterly current account deficit and a composite PMI of 42.4, while Singapore grew 6.1% and ran a 2025 surplus worth 16.7% of GDP. Interest rates do not help the view: the Australian cash rate is about 276bp above Singapore's overnight rate, which costs a short about 19 pips a month and about 116 pips over six months. The standalone views hide one thing, which is that the Singapore dollar is soft only against the US dollar and already trades near the top of its estimated policy band, so most of any further fall has to come from Australian weakness. Entry level matters more than usual, because spot is only 9 pips above a five-touch support zone. We would sell a rally to 0.8490 and not the closing price. The main caveat is the 27 January Australian CPI, where a trimmed mean of 1.0% q/q or more would undermine the tactical view.",
+ "market_context": {
+  "spot": 0.84456,
+  "performance_1m": "-1.76%",
+  "performance_3m": "-5.31%",
+  "performance_6m": "-5.82%",
+  "performance_1y": "-1.92%",
+  "range_52w_low": 0.83302,
+  "range_52w_high": 0.92383,
+  "range_52w_percentile": 13,
+  "valuation_assessment": "The two usual gauges disagree. On the IMF's 2026 implied purchasing-power rates, fair value is near 0.555, which makes the Australian dollar look about 52% dear. That comparison overstates the case, because market exchange rates for high-income trading hubs such as Singapore persistently sit below purchasing-power estimates. The BIS real effective indices for November are closer together, at 112.85 for Australia and 115.05 for Singapore (2020 = 100), with Singapore within 0.5% of its record. Valuation therefore argues against expecting large further gains from the Singapore side and gives no timing signal. The current level prices a finished Reserve Bank tightening cycle, iron ore below US$90 and an unchanged Singapore band. It does not price an Australian contraction.",
+  "positioning": {
+   "base_cftc_net": "Non-commercial net short 99,802 contracts on 28 December (17th percentile of one year, 5th of five years), against a record short of 184,828 on 24 November. Asset managers net short 83,602; leveraged funds net long 22,614.",
+   "base_cftc_percentile": 17,
+   "quote_cftc_net": "Not available: the Singapore dollar has no contract in the CFTC report. The last Reuters poll reading held, from 1 October, showed a small long and is too old to treat as current.",
+   "quote_cftc_percentile": null,
+   "net_pair_implication": "Only the Australian leg has reported futures positions. Estimates of the Singapore dollar's place in its policy band are the better guide. UOB's model put the trade-weighted rate 1.57% above mid-band in late November [56], and OCBC's had it near 1.8% on 18 December, also now an older reading. Combined, the two legs amount to a moderate short in the cross that is not crowded. Cross-holdings are large and lopsided. Singaporean investors owned A$150.0bn of Australian assets at the end of 2025, nearly double the A$77.2bn Australians held in Singapore [54][55]. Hedging that exposure costs about 2.8% a year on the money-market gap, which discourages it. We infer that a break of the December low could prompt late hedging and add to a fall, though no data measure this.",
+   "crowding_assessment": "Moderate short in the cross that is not crowded"
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_down",
+   "support_levels": [
+    0.8403,
+    0.8313,
+    0.82
+   ],
+   "resistance_levels": [
+    0.8507,
+    0.865775,
+    0.877655,
+    0.88776,
+    0.898145,
+    0.90845
+   ],
+   "key_moving_averages": "All averages are simple averages of trading-day closes, and they are stacked bearishly. 50-day 0.86353 (spot 190 pips below, -2.20%); 100-day 0.88293 (384 pips below, -4.35%); 200-day 0.89409 (495 pips below, -5.54%); 200-week 0.87459 (300 pips below, -3.43%). The pair has gone seven weeks without a weekly close above the 200-week average, which is falling by about 2.5 pips a week. At that pace the average drops into the 0.86276-0.86879 resistance zone in about 23 weeks, around mid-June. That would put two separate ceilings at the same level late in the strategic window.",
+   "chart_pattern": "The trend is down and consolidating. No named chart pattern or option barrier for the pair was found. Zones are ranked by touch count, with distances measured from spot to the middle of each band; the support and resistance levels listed are those zone midpoints. Resistance: 0.87405-0.88126 (8 touches, 331 pips, 3.92%); 0.88426-0.89126 (8 touches, 432 pips, 5.12%); 0.89529-0.90100 (7 touches, 536 pips, 6.34%); 0.86276-0.86879 (5 touches, 212 pips, 2.51%); 0.90443-0.91247 (5 touches, 639 pips, 7.56%); 0.84923-0.85217 (4 touches, 61 pips, 0.73%). Two further resistance bands lie above 0.9169. Support: 0.83690-0.84370 (5 touches, 43 pips, 0.50%); 0.82790-0.83470 (4 touches, 133 pips, 1.57%); 0.8200 (round number, no touch count, 246 pips, 2.91%). Only two support zones qualified, so 0.8200 is added as a psychological level and carries less weight. The eight-touch bands above 0.8740 are the strongest structural levels on the chart. The four-touch band at 0.84923-0.85217 is weaker but is the one that matters in January. Highs on 24, 25, 28 and 29 December all stopped between 0.8483 and 0.8493. Closing highs have also stepped down, from 0.91470 in August to 0.90430 in October, 0.85972 in early December and 0.84708 on 28 December. A normal day is 47 pips on the 14-day average true range. UOB's December chart view named 0.8350 as the downside objective and 0.8740 as the ceiling for the move [23]. The first of those was met by 16 December.",
+   "psychological_levels": [
+    0.82
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": null,
+   "iv_3m": null,
+   "iv_percentile": null,
+   "rv_1m": 6.58,
+   "rv_vs_iv": "The variance risk premium cannot be stated, because no implied volatility exists for this pair. Realised volatility is 6.58% over 20 days and 6.65% over 60 days, so the pace of movement is steady. That implies a one-standard-deviation range of about 157 pips over four weeks and about 400 pips over six months.",
+   "risk_reversals": "Not available: no exchange lists Singapore dollar options, so no risk reversal exists for this pair.",
+   "vol_term_structure": "Not available: no exchange lists Singapore dollar options, so no term structure exists for this pair.",
+   "vol_regime": "Steady: realised volatility 6.58% over 20 days and 6.65% over 60 days"
+  },
+  "recent_regime": "The pair spent July to October between about 0.887 and 0.915, then broke lower in November. The trigger was a reversal in Australian rate expectations. UOB links the turn to the Reserve Bank removing its pledge to raise rates again if needed and to October unemployment reaching a five-year high of 4.9% [23]. An equity sell-off led by artificial-intelligence shares added to the pressure. Since 16 December the market has bounced without breaking the first resistance band, which is consolidation inside a downtrend and not a reversal. The fourth-quarter decline was concentrated. The pair closed at 0.90430 on 28 October and at 0.83302 on 16 December, a fall of 7.9% in seven weeks. It has since recovered 115 pips, or 1.4%. On an intraday basis the 52-week range is 0.83185 to 0.92501, with spot at the 14th percentile.",
+  "citations": [
+   "https://www.uob.com.sg/assets/web-resources/research/pdf/QGO-1Q2027.pdf",
+   "https://www.dfat.gov.au/trade/trade-and-investment-data-information-and-publications/foreign-investment-statistics/statistics-on-who-invests-in-australia",
+   "https://www.dfat.gov.au/trade/trade-and-investment-data-information-and-publications/foreign-investment-statistics/statistics-on-where-australia-invests",
+   "https://www.fxstreet.com/news/singapore-dollar-range-bound-consolidation-persists-against-us-dollar-uob-202611261914"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 4.85,
+  "quote_policy_rate": 2.0935,
+  "rate_differential_bps": 276,
+  "annualised_carry_bps": 276,
+  "pair_3m_iv": null,
+  "pair_3m_iv_source": null,
+  "carry_to_vol_ratio": null,
+  "carry_regime": "carry not compensating",
+  "breakeven_move": "A short needs spot below about 0.8426 after 30 days, or below about 0.8330 after six months, before it makes money. A holder of Australian dollars can absorb falls of that size before the carry is used up.",
+  "forward_points": {
+   "1m": "No quoted points available; indicative drift on the 276bp gap is about -19 pips",
+   "3m": "No quoted points available; indicative drift on the 276bp gap is about -58 pips",
+   "6m": "No quoted points available; indicative drift on the 276bp gap is about -116 pips"
+  },
+  "carry_assessment": "Carry favours holding the Australian dollar, but it is compensation for a weakening growth and external position. It has not been working: the pair lost 5.31% in three months against roughly 0.7% of carry earned. RBA cash rate less overnight SORA (30 December): 4.85% - 2.0935% = about +276bp. RBA cash rate less one-month compounded SORA (30 December): 4.85% - 1.7692% = about +308bp. Singapore has no policy rate, so overnight SORA stands in for it. Carry to three-month implied volatility is not available, because there are no listed options on the Singapore dollar; carry to 60-day realised volatility is 0.42 (276bp / 6.65%). The cost of a short is about 19 pips over 30 days and about 116 pips (1.4%) over six months, or about 130 pips on compounded SORA. This is an indicative money-market gap, not a quoted forward differential. No forward funding figure exists for the pair from a listed market."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.28,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.28,
+   "weight_adjustment_reason": "Adjusted from 0.24 at both horizons. The Australian cash rate stands about 276bp above Singapore's overnight rate, well past the 200bp mark at which carry deserves extra weight. The added 0.04 comes from USD Liquidity & Funding, because neither leg is the US dollar.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "Singapore has no policy rate, so the fair comparison is the 4.85% Australian cash rate against overnight SORA of 2.0935% for 30 December, a gap of about 276bp in the Australian dollar's favour. One-month compounded SORA of 1.7692% is the better guide to the underlying level, because year-end funding lifted the overnight fixing; on that measure the gap is about 308bp. That income is large, but it is known to everyone and already sits in interest-rate parity. Within four weeks the only policy event on either side is the Singapore statement due by 29 January, since the Reserve Bank does not decide until 9 February. ASX futures on 29 December put just 9% on a February cut, so the Australian front end has little to reprice before then unless inflation surprises on 27 January. A steeper Singapore currency band would work against the pair, while SORA falling back in January would widen the carry in its favour. The two effects are small and opposed, which leaves no directional signal from rates.",
+    "key_bilateral_metrics": [
+     "RBA cash rate target 4.85% against overnight SORA 2.0935% (30 December): about +276bp",
+     "RBA cash rate against one-month compounded SORA 1.7692% (30 December): about +308bp",
+     "ASX futures: 9% chance of a cut to 4.60% on 9 February (29 December)",
+     "MAS forecaster survey: 89.5% expect no change in January, 10.5% a steeper band"
+    ],
+    "what_is_priced": "A Reserve Bank hold in February and an unchanged Singapore band are both close to fully expected. The carry gap is public and reflected in forwards, so the level of rates offers no edge over four weeks.",
+    "citations": [
+     1,
+     4,
+     7,
+     10,
+     11,
+     46
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Over one to six months the gap should narrow mainly from the Australian side, but the market already says so. Futures read on 1 January implied a cash rate of 4.70% after the 22 June meeting and about 4.40% by December, or 15bp and 45bp of easing. Three of the four major Australian banks see no cut before June; National Australia Bank is the exception with a first move in May. Our own view is no cut before August, which makes the June pricing slightly too low and is a small positive for the pair. Against that, a contraction in December-quarter GDP on 3 March would pull the first cut forward and could turn the 23 March meeting into a live one. In Singapore the band is estimated to rise about 1.25% a year, which offsets less than half of the carry. The remaining mispricing is about 15bp and points up, the growth risk points down, and the net is Neutral.",
+    "key_bilateral_metrics": [
+     "Futures-implied RBA cash rate: 4.70% after 22 June and about 4.40% after December 2027 (1 January)",
+     "Two-year yields: Australia 4.583% (23 December) against Singapore 2.08% (31 December), about +250bp on mixed dates",
+     "Estimated slope of the Singapore dollar policy band: 1.25% a year (UOB)",
+     "NAB expects four RBA cuts from May; ANZ, CBA and Westpac expect two, from June or later"
+    ],
+    "what_is_priced": "About 15bp of Australian easing by June and 45bp by December is in the curve, along with an unchanged Singapore band. We differ by roughly 15bp on June, too little to support a stance.",
+    "citations": [
+     5,
+     6,
+     7,
+     8,
+     23,
+     25,
+     46,
+     50
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is two points lower strategically because the 9 February and 23 March decisions, and the GDP report between them, could move the Australian curve either way.",
+   "carry_analysis": {
+    "reference": "The full carry calculation is in the Bilateral Carry Analysis section (bilateral_carry_analysis).",
+    "note": "A long AUD/SGD position earns about 276bp a year on overnight SORA, or about 308bp on one-month compounded SORA. Carry to three-month implied volatility is not available because no options are listed on the Singapore dollar; carry to 60-day realised volatility is 0.42."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The two economies are in different phases. Singapore grew 6.1% over the year to the third quarter and 1.5% on the quarter; Australia managed 1.9% and 0.3%. Australian surveys have since worsened sharply, with S&P Global's flash composite index at 42.4 in December, its weakest since May 2020. Price pressure differs in kind as well: underlying inflation is 3.8% in Australia and uncomfortable for a central bank facing falling activity, while Singapore's 1.9% core rate is rising from a low base and argues for a firmer currency. The next four weeks bring Singapore's advance fourth-quarter GDP on 4 January, where we expect 5.7% against a survey median of 5.5%, and Australian jobs data on 21 January. The counterweight is Australian inflation on 6 and 27 January, where the risk to the quarterly trimmed mean is to the upside. Weak activity has been the larger surprise of late, which keeps the balance modestly negative for the pair.",
+    "key_bilateral_metrics": [
+     "Third-quarter GDP: Singapore +6.1% y/y and +1.5% q/q; Australia +1.9% y/y and +0.3% q/q",
+     "Underlying inflation: Australia 3.8% (October trimmed mean) against Singapore 1.9% (November MAS core)",
+     "S&P Global flash composite PMI for Australia: 42.4 in December, 46.3 in November",
+     "Unemployment: Australia 4.8% (November) against Singapore 2.0% (September)",
+     "Singapore advance fourth-quarter GDP on 4 January: survey median 5.5%, our estimate 5.7%"
+    ],
+    "what_is_priced": "Singapore's strong year and Australia's slowdown are known. Less well priced is how fast Australian activity is falling: about 15bp of easing by June is consistent with a soft patch, not with surveys at pandemic-era lows.",
+    "citations": [
+     5,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 56,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The growth gap will shrink in 2027, but from Singapore's side it shrinks towards a healthy pace. Forecasters surveyed by the Monetary Authority of Singapore have growth at 3.8%, inside the official 2.5-4.5% range. Australia's Treasury has 1.5% for 2026-27 with unemployment at 5% by June, and Westpac puts a 60% probability on output having shrunk in the December quarter. That outcome would be published on 3 March and is not the central case of most major banks. Australia's inflation problem limits the policy response: the Reserve Bank's November forecasts had underlying inflation at 3.5% in June 2027, so households face falling real incomes without early relief. Singapore's core rate is projected at 1.5-2.5% and expected to ease from mid-year. The main threat to this view is a downturn in artificial-intelligence spending, which 87.5% of the surveyed forecasters named as a risk to Singapore.",
+    "key_bilateral_metrics": [
+     "2027 growth: Singapore survey median 3.8%; Australian Treasury 1.5% for 2026-27",
+     "Westpac: 60% probability of a negative December quarter in Australia, 12% of a technical recession",
+     "RBA forecast: trimmed mean 3.5% in June 2027 and 2.9% in December 2027",
+     "MAS projection: core inflation 1.5-2.5% in 2027, easing from mid-year"
+    ],
+    "what_is_priced": "Slower Singapore growth in 2027 is consensus. A contraction in Australia is not: most large banks still describe a soft landing with cuts from mid-year or later, so a negative print on 3 March would be new information.",
+    "citations": [
+     11,
+     12,
+     13,
+     20,
+     32,
+     33
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish. Confidence is higher strategically because the 3 March national accounts can confirm the weakness, while the tactical window contains two Australian inflation releases that could briefly lift the pair.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "The pair is moderately sensitive to risk. The Australian dollar trades as a high-beta currency tied to equities and China, whereas the Singapore dollar is managed against a basket and tends to hold up when Asian markets are under stress. A broad sell-off would therefore push AUD/SGD lower. Current signals do not say one is coming: the VIX closed at 16.82 on 30 December, less than half its November peak, while US investment-grade spreads at 96bp remain near the wide end of their one-year range. Fund managers hold little cash, which leaves them exposed to bad news on artificial-intelligence earnings. A shock centred on chips would also hurt Singapore's exports and equity market, which dilutes its defensive appeal against the Australian dollar. Calm volatility and cautious credit offset one another, so the factor gives no four-week direction.",
+    "key_bilateral_metrics": [
+     "VIX 16.82 on 30 December, against a one-year high of 35.89 on 20 November",
+     "US investment-grade spread 96bp on 30 December, one-year range 73-103bp",
+     "BofA December survey: cash 3.5% of portfolios; an AI bubble the top tail risk at 35%"
+    ],
+    "what_is_priced": "Equity volatility assumes a quiet January and credit spreads are less relaxed. The pair's downside in a sell-off is well understood, but we have no evidence on timing that the market lacks.",
+    "citations": [
+     39,
+     40,
+     41
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Over six months the outcome depends on whether the US tightening cycle ends before risk assets crack. In the BofA December survey, 59% of managers expected the last Federal Reserve hike in the first quarter, and the same share expected a soft landing. That mix would favour the Australian dollar over a low-beta currency such as Singapore's and would lift the pair. The opposite case starts from crowded equity holdings and a narrow market led by chip and energy shares. A disappointment there would hit Australia through China demand and through superannuation funds topping up currency hedges, and Singapore through electronics exports. The Australian dollar would probably fall further, because Singapore's authorities steer their currency within a band. China adds no lift, with its official manufacturing index at 49.5 in December. The two paths look about equally likely.",
+    "key_bilateral_metrics": [
+     "BofA December survey: 59% expect a soft landing and only 4% a hard landing",
+     "BofA December survey: 59% expect the Fed's hiking cycle to end in the first quarter",
+     "China official manufacturing PMI 49.5 in December, a third month below 50"
+    ],
+    "what_is_priced": "A soft landing is the majority view among fund managers. We think the range of outcomes is wider than that, but the centre of the distribution gives no clear sign for the pair.",
+    "citations": [
+     41,
+     51
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is lower strategically because the result rests on the length of the AI investment cycle and the end of US tightening, neither of which can be dated.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.06,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Only one leg of this pair has reported futures positions. Speculators were net short 99,802 Australian dollar contracts in the CFTC report for 28 December, a large position but close to half the record of 24 November. Asset managers were short 83,602 contracts while leveraged funds were modestly long. Singapore's dollar has no contract in that report. The closest substitutes are old: a Reuters poll of 1 October showed a small long position, and OCBC's estimate of 18 December had the trade-weighted currency about 1.8% above the middle of a band assumed to be 2% wide on each side. Together they suggest investors are short Australian dollars and comfortable holding Singapore dollars, which adds up to a moderate short in the cross. It is large enough to slow a fall and too small to force a reversal. We take no direction from it.",
+    "key_bilateral_metrics": [
+     "Non-commercial net short of 99,802 AUD contracts on 28 December; record 184,828 on 24 November",
+     "Asset managers net short 83,602 and leveraged funds net long 22,614 AUD contracts on 28 December",
+     "Singapore dollar trade-weighted rate about 1.8% above mid-band (OCBC estimate, 18 December)",
+     "Reuters Asian currency poll: small net long SGD of 0.32 on a three-point scale (1 October, last available)"
+    ],
+    "what_is_priced": "Most of the squeeze risk from November's record short has been worked off. The Singapore dollar's place near the top of its estimated band shows demand is already strong, so neither leg offers an unnoticed positioning signal.",
+    "citations": [
+     26,
+     27,
+     28,
+     29
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Structural flows differ sharply between the two countries but do not point clearly one way. Foreign buyers put a net A$56.7bn into Australian debt in the September quarter while residents moved a net A$18.3bn into overseas equity, so Australia's external gap is being funded by investors who care about yield. Those buyers could become less willing if Australian rates fall. Singapore has the reverse arrangement: a large surplus that is largely recycled abroad, with the authorities limiting how fast the currency can rise. Speculative shorts in the Australian dollar have normalised and could be rebuilt or covered with equal ease. The most crowded position globally is the long US dollar, and its unwinding would help the Australian dollar more than the managed Singapore dollar. That upside risk offsets the funding vulnerability.",
+    "key_bilateral_metrics": [
+     "Australian financial account, September quarter: net debt inflow A$56.7bn, net equity outflow A$18.3bn",
+     "Asset-manager net short of 83,602 AUD contracts on 28 December",
+     "BofA December survey: long US dollar named the most crowded trade"
+    ],
+    "what_is_priced": "Markets treat Australia's external funding as secure and Singapore's inflows as permanent. We have no flow data by investor type that would justify challenging either assumption.",
+    "citations": [
+     21,
+     26,
+     41
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is slightly lower strategically because flow data arrive quarterly and there is no current survey of Singapore dollar positions.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Moderately short AUD/SGD in effect: a sizeable Australian dollar short in futures alongside a Singapore dollar held near the top of its estimated band. Not extreme.",
+     "unwind_trigger": "A December-quarter trimmed mean of 1.0% q/q or more in Australia on 27 January, especially if the Singapore statement due by 29 January then leaves the band unchanged with softer language on inflation.",
+     "historical_analogue": "No positioning series exists for the cross. The nearest guide is November to December 2026, when asset managers cut their net Australian dollar short from 182,725 to 69,971 contracts in three weeks and the currency did not stage a lasting recovery.",
+     "contrarian_case": "The case against the crowd is that the Australian dollar pays about 2.8 percentage points more than Singapore's, its central bank has not ruled out another rise, and core inflation is 3.8%. The Singapore dollar, by contrast, has almost no room left to rise within its estimated band unless policy changes."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Neutral. Australian dollar shorts have returned to ordinary levels and the Singapore dollar's strength reflects policy and a structural surplus more than speculation.",
+     "unwind_trigger": "An end to US rate rises that unwinds long US dollar positions, or an Australian central bank that holds through May and forces the priced cuts out of the curve.",
+     "historical_analogue": "No history is available for the cross itself. Past reversals of crowded US dollar longs have tended to help high-beta currencies more than managed ones.",
+     "contrarian_case": "If the US tightening cycle ends in the first quarter, as most surveyed fund managers expect, investors would be paid to rotate into higher-yielding currencies. The Australian dollar would gain twice, from short covering and from carry, while Singapore's policy band would hold back its own currency."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.16,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Few G10 crosses set a deficit country against a surplus country so starkly. Australia's current account shortfall reached A$37.7bn in the September quarter, while Singapore's 2025 surplus was worth 16.7% of GDP. Direct trade adds to the contrast: on IMF figures Australia bought US$4.3bn more goods from Singapore in 2025 than it sold there. Iron ore, the largest Australian export, has dropped to its lowest in about four years, and the Reserve Bank's commodity index slipped 1.3% in December. The November goods balance, expected around 12 January, will show some of that damage. Singapore's own trade data have softened, with non-oil domestic exports down to S$21.4bn in November from S$30.6bn in October, which keeps confidence moderate. Oil near US$90 complicates the picture, since Australian gas exporters benefit and Singapore imports its energy.",
+    "key_bilateral_metrics": [
+     "Australian current account deficit A$37.7bn in the September quarter, A$32.8bn in June",
+     "Singapore current account surplus 16.7% of GDP in 2025",
+     "Bilateral goods trade 2025: Australian exports US$9.4bn, imports US$13.7bn, net -US$4.3bn",
+     "RBA commodity price index -1.3% m/m in December in SDR terms",
+     "Singapore non-oil domestic exports +28.3% y/y in November against 51.1% expected"
+    ],
+    "what_is_priced": "Lower iron ore and a record Australian deficit are known. A monthly goods deficit in Australia is not expected, and the run from a narrow October surplus into weaker December ore prices makes one possible.",
+    "citations": [
+     21,
+     22,
+     34,
+     35,
+     47,
+     48
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 62,
+    "evidence_type": "trade_balance",
+    "bilateral_analysis": "This is the strongest argument in the analysis. The Reserve Bank expects Australia's terms of trade to fall 4.9% over the year to June 2027, and the Treasury assumes iron ore will reach US$60 a tonne by the end of 2027. Those declines would arrive when the deficit is already a record, and two of its causes, data-centre equipment imports and interest on foreign debt, are slow to reverse. Singapore starts from the other end, with a surplus the International Monetary Fund judges substantially stronger than fundamentals warrant. Official opinion of that kind makes a policy-led weakening of the Singapore dollar unlikely. The bilateral channel reinforces the gap, because Australia depends on Singapore for roughly a quarter of its refined fuel. Risks to the view are US tariffs or chip licensing rules that cut into Singapore's exports, and an oil shock that raises the price of Australian gas.",
+    "key_bilateral_metrics": [
+     "RBA forecast: Australian terms of trade -4.9% over the year to June 2027",
+     "Australian Treasury assumption: iron ore US$60 a tonne by end-2027",
+     "Australian net primary income deficit A$24.7bn in the September quarter",
+     "IMF: Singapore's external position substantially stronger than fundamentals",
+     "Singapore supplies about 25% of Australia's fuel; Australia supplies about 32% of Singapore's LNG"
+    ],
+    "what_is_priced": "Forecasters expect lower iron ore. What looks under-priced is the combination: falling export prices on top of a record deficit, set against a surplus that should persist even if Singapore's export growth slows to single digits.",
+    "citations": [
+     21,
+     22,
+     32,
+     33,
+     48,
+     52
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish. Confidence is eight points higher strategically because terms-of-trade losses and external deficits build up over quarters, while a single month of trade data can mislead in either country.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "Australia exports iron ore, coal and LNG and imports most of its refined fuel. Iron ore is strongly positive for the currency; oil is mildly positive through gas pricing.",
+    "quote_commodity_profile": "Singapore imports its oil and gas and re-exports refined products. Higher oil and LNG prices are negative for the currency; iron ore has no meaningful effect.",
+    "net_effect_calculation": "Iron ore up: AUD ++, SGD 0, so the pair rises. Oil up: AUD +, SGD −, so the pair rises through trade, discounted for risk appetite. LNG up: AUD sometimes +, SGD −, so the pair rises. The oil result needs a discount, because Australia imports refined fuel from Singapore and because oil spikes caused by conflict also hurt risk appetite, which weighs on the Australian dollar.",
+    "scenario_oil_up_10pct": "Mildly positive for the pair through trade if supply-led and orderly; roughly neutral to negative if driven by renewed conflict that unsettles equities.",
+    "scenario_oil_down_10pct": "Mildly negative for the pair through trade, as Australian gas income falls and Singapore's import bill shrinks; partly offset if cheaper oil improves risk appetite.",
+    "dominant_commodity_driver": "Iron ore, because it moves only the Australian leg and is the commodity where supply is rising and Chinese demand is weak."
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.12,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Only one of the two central banks is due to set policy in the next four weeks, and any surprise from it is more likely to favour the Singapore dollar. The Monetary Authority of Singapore must publish by 29 January. In its 23 December inflation release it said core inflation should pick up in the first quarter, and November's 1.9% reading beat the 1.7% consensus. The forecaster survey showing 10.5% expecting a steeper band was conducted before that number. We put the chance at 18%, and nobody in the survey expected easing in January. The Reserve Bank speaks next on 9 February, outside the window; its December message was balanced, with the minutes describing cases for both tighter and looser policy. A hold in Singapore is still by far the likeliest result, so this is a skew and not a forecast of action, and confidence is set accordingly.",
+    "key_bilateral_metrics": [
+     "MAS core inflation 1.9% in November against a 1.7% consensus",
+     "Steeper Singapore band in January: 10.5% of forecasters, our estimate 18%",
+     "RBA vote on 8 December: 8-0 to hold, after 6-3 to raise on 3 November",
+     "Next RBA decision 9 February, with a Statement on Monetary Policy"
+    ],
+    "what_is_priced": "An unchanged Singapore band is about 90% expected. The gap between that and our 80% is the whole of the edge here, and it exists because the survey predates November's inflation surprise.",
+    "citations": [
+     1,
+     2,
+     10,
+     11,
+     12,
+     25,
+     46
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Beyond January the guidance picture evens out. On 9 February the Reserve Bank must rebuild its forecasts around a trade-weighted currency 6.6% below its November assumption, which raises projected inflation, and around weaker activity and cheaper oil, which lower it. We think the Bank is more likely to resist the priced cuts than to endorse them, which would help the pair. Governor Bullock has also said it is unclear whether another rise is needed. Singapore's message points to a long hold, with core inflation easing from mid-2027; 11.1% of forecasters expect a flatter band in July and UOB sees room for easing in the second half. Both of those lean slightly in the Australian dollar's favour. Against them stands the risk that a weak GDP report on 3 March pushes the Reserve Bank towards easing at its 23 March or May meetings. The pieces roughly cancel.",
+    "key_bilateral_metrics": [
+     "Trade-weighted Australian dollar 61.0 on 31 December against 65.3 assumed in the RBA's November forecasts",
+     "RBA forecast: trimmed mean 2.9% in December 2027",
+     "MAS survey: 94.4% expect no change in April; 11.1% expect a flatter band in July",
+     "RHB sees room for a steeper band in the first half; UOB expects no change through 2027"
+    ],
+    "what_is_priced": "Markets expect mid-year easing in Australia and an unchanged band in Singapore. The February forecasts may challenge the first and a weak first quarter may confirm it, so the expected value is close to zero.",
+    "citations": [
+     2,
+     3,
+     11,
+     12,
+     25,
+     32,
+     46
+    ]
+   },
+   "horizon_split": "The stance moves from Bearish to Neutral. The January statement in Singapore is the only policy announcement within four weeks and its risks lean one way; after that, two Australian decisions and a possible shift towards easing in Singapore balance the picture.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "The dated political risk in January belongs to Singapore. Washington has proposed duties of up to 20% on its goods after an investigation into industrial overcapacity, with comments due on 5 January and hearings from 25 January. Australia is not among the 14 economies targeted, so bad headlines would favour the pair. The undated risk belongs more to Australia. New US strikes on Iran would lift oil and gas prices, which helps Australian exporters, but would also damage risk appetite, which has tended to matter more for the Australian dollar. Final tariff action is not expected until after the hearings, and a 10% rate is available to Singapore if a deal is reached. Bilateral relations are close and add no friction. The two risks pull in opposite directions and neither has a clear probability edge.",
+    "key_bilateral_metrics": [
+     "Proposed US duty on Singapore goods: up to 20%, reducible to 10% with an agreement",
+     "US hearings begin 25 January; written comments due 5 January",
+     "Our estimate of renewed US strikes on Iran within four weeks: 15-20%"
+    ],
+    "what_is_priced": "The tariff proposal and its timetable have been public since 25 November. The Iran risk is visible in oil. We see neither as clearly under-priced in a way that gives the pair a direction.",
+    "citations": [
+     30,
+     31,
+     49
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "Over six months both currencies face events that could go well or badly. Singapore may settle its US tariff at 10% or face the full 20%, and new US licensing rules for advanced chips could redirect trade through its ports. Australia's exposure runs through China, where the National People's Congress opens on 5 March and is expected to set a growth target of about 4.5%. Stimulus aimed at construction would lift iron ore and the pair; another set of modest measures would not. In the Middle East, a settlement would cut energy prices and improve sentiment, with offsetting effects on the Australian dollar. The two countries signed a supply protocol in July and a supporting memorandum in November covering fuel and gas. It lowers the risk of disruption between them, though it is not yet in force. No scenario dominates.",
+    "key_bilateral_metrics": [
+     "China's National People's Congress opens 5 March; growth target expected near 4.5%",
+     "US tariff range for Singapore: 10% with an agreement, up to 20% without",
+     "Australia-Singapore essential supplies protocol signed 27 July 2026, awaiting domestic procedures"
+    ],
+    "what_is_priced": "Modest Chinese support and continued talks on Singapore's tariff are the working assumptions. Surprises are possible on both sides, and we cannot rank them with confidence.",
+    "citations": [
+     30,
+     31,
+     36,
+     53
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is slightly lower strategically because more open-ended events fall in the longer window, including the US tariff decision and China's policy meeting.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 64,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Sovereign risk does not separate these two currencies. Both governments hold the top rating from all three major agencies. Australia expects an underlying cash deficit of A$25.1bn in 2026-27, or 0.8% of GDP, with net debt of 18.9%. Singapore budgeted a surplus of 1.0% of GDP for its 2026 financial year, and its large gross debt is issued to fund investment, not spending. Singapore is plainly the stronger of the two, but the difference has not produced measurable demand for its currency against Australia's. No budget, rating review or major debt event falls in the next four weeks for either country; Singapore's budget comes on 12 February. The factor contributes nothing to the tactical score.",
+    "key_bilateral_metrics": [
+     "Australia: underlying cash deficit 0.8% of GDP and net debt 18.9% in 2026-27",
+     "Singapore: budgeted surplus 1.0% of GDP in the 2026 financial year",
+     "Both sovereigns rated AAA or equivalent by the three major agencies"
+    ],
+    "what_is_priced": "Neither government bond market carries a visible risk premium, and we see no reason for that to change in January.",
+    "citations": [
+     33,
+     42,
+     43,
+     44
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 60,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The fiscal gap should widen a little in Singapore's favour without becoming a currency driver. Strong growth probably left Singapore with a larger surplus than budgeted, which the 12 February statement should confirm. Australia's mid-year update has deficits rising to 1.4% of GDP in 2028-29 as tax receipts soften with the labour market. A federal budget is expected in May from a government that is polling poorly, so extra cost-of-living support is possible. Looser spending with inflation still above target would make the Reserve Bank slower to cut, which helps the Australian dollar through rates even as it weakens the fiscal position. Debt levels are low enough that rating agencies are unlikely to object. Those effects are small and of opposite sign, so the factor stays Neutral.",
+    "key_bilateral_metrics": [
+     "Australian deficit projected at 1.4% of GDP in 2028-29",
+     "Singapore 2026 financial-year surplus budgeted at S$8.54bn",
+     "Singapore budget 12 February; Australian federal budget expected in May"
+    ],
+    "what_is_priced": "Investors assume top ratings and prudent budgets in both countries. We agree, and see only a modest risk of a looser Australian budget in May.",
+    "citations": [
+     33,
+     42,
+     43,
+     44
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is slightly lower strategically because budgets in February and May fall inside the longer window.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 45,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "No listed options exist on the Singapore dollar, so there is no observable implied volatility or skew for this pair. The nearest evidence is in Australian dollar options against the US dollar. On 30 December those priced one-month volatility at 8.5% and charged about 1.2 points more for puts than for calls, a mild preference for protection against a weaker Australian dollar. The curve was flat out to three months, which means no single date was singled out. Singapore's leg behaves differently, because its currency is steered within a band and usually moves less than free-floating peers. Most of the variation in AUD/SGD therefore comes from the Australian side. That helps in choosing how to express a view but says little about direction. Price levels are set in the trade plan below, and the chart plays no part in this score.",
+    "key_bilateral_metrics": [
+     "AUD/SGD implied volatility: not available, as no exchange lists Singapore dollar options",
+     "AUD/USD at-the-money volatility 8.508% at about one month (CME, 30 December)",
+     "AUD/USD 25-delta risk reversal -1.198 points at about one month, puts over calls (CME, 30 December)"
+    ],
+    "what_is_priced": "Options on the Australian dollar lean modestly towards downside protection. That preference is already in the premium, and nothing comparable can be observed for the cross.",
+    "citations": [
+     23
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 45,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "The longer horizon offers no better evidence on structure. Australian dollar options expiring in about six months priced 8.66% volatility on 30 December, hardly different from one month, with a similar tilt towards puts. The market expects the present pace of movement to continue and does not pay extra for a collapse. Singapore's policy design should keep its currency's own swings small unless the band's slope, width or centre is changed. A policy change at the January or April statement would be the likeliest source of a new volatility regime on that side. For Australia the candidates are the February forecasts and the March growth data. With no options market on the cross and a flat curve on its more volatile leg, any directional claim from market structure would be guesswork, so the factor is Neutral at low confidence.",
+    "key_bilateral_metrics": [
+     "AUD/USD at-the-money volatility 8.66% at about six months (CME, 30 December)",
+     "AUD/USD 25-delta risk reversal -1.234 points at about six months (CME, 30 December)",
+     "Singapore dollar held close to the upper limit of its estimated 2% half-band through 2026 (UOB)"
+    ],
+    "what_is_priced": "A steady volatility regime is priced for the Australian leg and is implied by policy design for the Singapore leg. We have no basis to disagree with either.",
+    "citations": [
+     23
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral at the same low confidence, because the pair has no options market of its own at any maturity.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "No quoted volatility is available for AUD/SGD. Australian dollar options against the US dollar show a flat curve near 8.5% and a mild preference for puts, and the Singapore leg normally adds little volatility of its own. Pair price structure (context, not scored): Spot is below the 50-, 100- and 200-day averages and the 200-week average. First resistance is 0.84923-0.85217 (four touches) and first support is 0.83690-0.84370 (five touches), whose upper edge is 9 pips below spot. Twenty-day realised volatility is 6.58% and the average daily range is 47 pips.",
+    "directional_expression": "A bearish view is most directly held in spot or forwards, where the cost is known: about 2.8% a year on the money-market gap. That cost argues for modest size and for using the view around events instead of holding it passively.",
+    "event_timing_consideration": "The dates that matter most are 27 January for Australian quarterly inflation, the Singapore statement due by 29 January and the Reserve Bank's 9 February decision with new forecasts. Exposure should be reviewed before each.",
+    "liquidity_note": "AUD/SGD is a secondary cross usually priced through the US dollar. Liquidity is best in the Asian session and thins outside it, so spreads can widen around US data and at the start of the week."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.08,
+   "weight_adjustment_reason": "Adjusted from 0.11 and 0.12. Neither currency is the US dollar, so funding conditions reach the pair only through differences in sensitivity. The 0.04 removed is added to Policy & Rates.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "A stronger US dollar usually hurts the Australian dollar more than the Singapore dollar, because Singapore manages its currency against a basket. That makes US policy relevant here even though it touches neither leg directly. The Federal Reserve meets on 27 January, and a quarter-point rise was about 85% priced as of 23 December. By our own rule a move that widely expected is not a reason to sell the pair. What is open is the message on March, and it can go either way: a firm tightening bias would weigh on the Australian dollar, and a hint of a pause would release crowded US dollar positions. Funding itself is calm, with the secured overnight rate at 4.20% on 30 December. Higher US rates also pull Singapore's money-market rates up, which trims the Australian carry advantage slightly. The factor is balanced.",
+    "key_bilateral_metrics": [
+     "Federal funds target range 4.00-4.25% after the 9 December rise",
+     "About 85% priced for a further 25bp on 27 January (reported 23 December)",
+     "SOFR 4.20% on 30 December against overnight SORA 2.0935%"
+    ],
+    "what_is_priced": "The January rise is largely in the price. The tone on March is not, but its risks are two-sided given how many investors already hold US dollars.",
+    "citations": [
+     7,
+     37,
+     38,
+     41,
+     45
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": [
+     "rates",
+     "positioning"
+    ],
+    "bilateral_analysis": "Further out, the US dollar could help or hurt the pair depending on when the Federal Reserve stops. Most managers in the BofA December survey expected the last rise in the first quarter. An early end would weaken the US dollar and favour the Australian dollar over Singapore's, since a managed currency captures less of a broad rebound. Persistent US inflation would do the reverse and keep high-beta currencies under pressure. Liquidity is ample and year-end funding passed without strain, so a funding squeeze is not a base-case risk. Australian banks borrow offshore and would feel tighter dollar funding sooner than Singapore's surplus-backed system, which is a mild negative tail for the pair. Without a view on the end of the US cycle that differs from the market's, the stance is Neutral.",
+    "key_bilateral_metrics": [
+     "BofA December survey: 59% expect the Fed's cycle to end in the first quarter, 85% before July",
+     "BofA December survey: long US dollar the most crowded trade for the first time since January 2023",
+     "SOFR 4.20% on 30 December, with no sign of year-end strain"
+    ],
+    "what_is_priced": "Investors expect US tightening to finish by mid-year while remaining heavily long the US dollar. Those two positions offset each other for a pair in which the Australian leg has the higher sensitivity.",
+    "citations": [
+     41,
+     45
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is slightly lower strategically because the end date of US tightening is the deciding variable and cannot be placed with confidence.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "default_weight": 0.24,
+     "applied_weight": 0.28,
+     "reason": "Tactical and strategic: The money-market gap of about 276bp makes carry unusually important for this pair. The change applies at both horizons, and because the factor is Neutral it does not enlarge the directional score."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.11,
+     "applied_weight": 0.07,
+     "reason": "Tactical: AUD/SGD contains no US dollar leg. The tactical weight is cut from 0.11 to 0.07."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.12,
+     "applied_weight": 0.08,
+     "reason": "Strategic: AUD/SGD contains no US dollar leg. The strategic weight is cut from 0.12 to 0.08."
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 53,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.28,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.18,
+     "weighted_contribution": -0.0954
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.06,
+     "weighted_contribution": -0.0324
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.07,
+     "weighted_contribution": -0.035
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 64,
+     "conf_adj_score": 0.0,
+     "weight": 0.04,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 45,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": -0.1628,
+   "score_interpretation": "A score of -0.1628 is a mild Bearish reading, not far past the -0.10 threshold. Growth and inflation supply almost 60% of it, with guidance and the external balance providing the rest. Seven of ten factors are Neutral and none is Bullish, so the signal comes from a lack of opposing evidence as much as from the strength of the case.",
+   "rationale": "We expect AUD/SGD to drift lower over the next four weeks, with limited conviction. The weighted score is -0.1628, and the largest part comes from the contrast in activity: Singapore grew 6.1% over the year to the third quarter while Australia's flash composite index fell to 42.4 in December. The separate views on each currency reinforce one another here, because the Australian dollar is weak on its own account and the Singapore dollar is soft only against the US dollar. Policy and rates carries the heaviest weight, at 0.28, and is Neutral: the 276bp carry gap favours the Australian dollar but is fully known. What we think is not fully priced is the speed of Australia's slowdown and a somewhat higher chance, 18% against 10.5% in the official survey, that Singapore steepens its currency band. The first test is Singapore's advance GDP on 4 January, followed by Australian inflation on 6 January and jobs on 21 January. The decisive stretch runs from 27 January, when Australia's quarterly inflation and the Federal Reserve's decision fall on the same day, to the Singapore statement due by 29 January. An Australian trimmed mean of 1.0% or more on the quarter would be the clearest reason to abandon the view, since it would revive talk of a rate rise on 9 February. Conviction is 2 because the score is small, the carry cost of being short is about 19 pips a month, and the Singapore dollar already sits near the top of its estimated band. It is not lower because no factor points the other way.",
+   "g10_relative_ranking": "Among Australian dollar shorts this ranks behind AUD/USD, where the carry cost is only about a quarter as large and the US central bank is still raising rates. It ranks ahead of AUD/JPY on carry, which costs about 335bp a year there. Among ways to own the Singapore dollar it ranks behind SGD/CHF, which pays the holder.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "AUD/SGD 0.8370",
+     "timeframe": "By 2027-01-29 (four weeks)",
+     "conditions": [
+      "Singapore's advance GDP prints 5.3% or higher on 4 January",
+      "Australia's December-quarter trimmed mean is 0.8-0.9% q/q on 27 January",
+      "Australian unemployment is 4.8% or higher on 21 January",
+      "Singapore leaves its band unchanged or steepens it, and repeats its warning on first-quarter inflation"
+     ],
+     "path": "The target is 76 pips (-0.90%) below spot, at the lower edge of the five-touch support zone. We expect a slow and uneven decline: a likely failed test of 0.8490 in the first week, a mid-month drift into the 0.8370-0.8437 support zone as Australian trade and jobs data arrive, and completion most likely between 27 and 29 January."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "AUD/SGD 0.8600",
+     "conditions": [
+      "The December-quarter trimmed mean is 1.0% q/q or more",
+      "The Federal Reserve hints on 27 January that its cycle is ending, or tariff headlines turn against Singapore"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "AUD/SGD 0.8280",
+     "conditions": [
+      "The December-quarter trimmed mean is 0.7% q/q or less, with unemployment at 5.0% or more",
+      "Singapore steepens its band, or equities sell off on artificial-intelligence earnings or new strikes on Iran"
+     ]
+    }
+   },
+   "path_expectation": "We expect a slow and uneven decline. In the first week, Singapore's GDP and the Australian monthly CPI should keep spot between about 0.8400 and the 0.84923-0.85217 resistance zone. A test of 0.8490 in that period is likely, since it is less than one average day's range away, and we expect it to fail. Mid-month should bring a drift into the 0.8370-0.8437 support zone as Australian trade and jobs data arrive. The move is most likely to complete between 27 and 29 January. Realised volatility should stay near 6.5% until then and could rise in the final week. The shape is a grind lower with one meaningful bounce, not a break.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if: Singapore steepens its band by 29 January, or the December-quarter trimmed mean is 0.7% q/q or less and the pair closes below 0.8370",
+     "Increase to 4 if: both conditions for 3 are met, and the pair closes below 0.8330, the 52-week closing low, with Australian unemployment at 5.0% or more",
+     "Increase to 5 if: the conditions for 4 are met, and the futures-implied Australian cash rate after 22 June falls below 4.45%"
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if: Singapore's advance GDP is below 5.0% and the Australian monthly trimmed mean is 4.0% or more",
+     "Exit the view if: there are two consecutive daily closes above 0.8525",
+     "Exit the view if: the December-quarter trimmed mean is 1.0% q/q or more"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+76 pips / +0.90% for a short from 0.84456 (target 0.8370)",
+    "downside_case_loss": "-154 pips / -1.83% for a short from 0.84456 in the adverse case, which is the upside scenario at 0.8600",
+    "risk_reward_ratio": "0.5:1 (base payoff of 76 pips against the adverse case of 154 pips); the two tails are close to even at 1.1:1",
+    "expected_value": "For a short from 0.84456: base 50% × +76 = +38 pips; downside (0.8280) 25% × +166 = +41 pips; upside (0.8600) 25% × -154 = -38 pips. Expected value before carry +41 pips; carry cost over 28 days -18 pips; expected value after carry +23 pips.",
+    "asymmetry_assessment": "From spot the expectation is positive but worth only half an average day's range. Selling at 0.8490 raises the base-case gain to 120 pips, so entry level supplies most of the edge. Trade plan - Entry: Sell at 0.8490, at the lower edge of first resistance and just below the 25 December high of 0.8493. We do not sell at spot, which is 9 pips above support. If 0.8490 does not trade, there is no position. Target: 0.8370, a gain of 120 pips from entry. Exit if wrong: two consecutive daily closes above 0.8525. That is 35 pips from entry, but a test based on closes can overshoot, so plan for a loss of about 82 pips, which adds one average day's range. On that basis reward to risk is about 1.5:1. Size: Risking 0.5% of capital on an 82-pip loss supports a position of about half of capital. Conviction 2 does not justify more. Time limit: Halve any open position before the Australian CPI release on 27 January, and close the remainder by 2027-01-29."
+   }
+  },
+  "strategic": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 53,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.28,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": -1,
+     "confidence": 56,
+     "conf_adj_score": -0.56,
+     "weight": 0.1,
+     "weighted_contribution": -0.056
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.06,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 62,
+     "conf_adj_score": -0.62,
+     "weight": 0.16,
+     "weighted_contribution": -0.0992
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0.0,
+     "weight": 0.12,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 60,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 45,
+     "conf_adj_score": 0.0,
+     "weight": 0.03,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0.0,
+     "weight": 0.08,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": -0.1552,
+   "score_interpretation": "A score of -0.1552 is a mild Bearish reading that rests on two factors: the external balance at -0.0992 and growth and inflation at -0.0560. The other eight are Neutral. The case is narrow, and losing the external argument alone would return the stance to Neutral.",
+   "rationale": "Over one to six months we expect AUD/SGD to edge lower, driven by external accounts more than by interest rates. The score is -0.1552, and nearly two-thirds of it comes from the gap between Australia's record A$37.7bn quarterly deficit and a Singapore surplus worth 16.7% of GDP in 2025. That gap should persist: the Reserve Bank itself forecasts a 4.9% fall in the terms of trade over the year to June 2027, and Australia runs a goods deficit with Singapore directly. Growth adds to the case, since Westpac sees a 60% chance that Australian output shrank in the December quarter while forecasters expect 3.8% growth in Singapore in 2027. The views on the two currencies align, as the Singapore outlook is supported by its surplus and the Australian outlook is undermined by its deficit. Policy and rates, with the largest weight at 0.28, is Neutral: about 15bp of Australian easing is priced by June, and we expect slightly less. Carry is the main limit on the trade. Holding a short for six months costs about 1.4%, so a slow decline could be right on direction and still earn little. The key dates are the Reserve Bank's 9 February decision and forecasts, Australian GDP on 3 March, China's National People's Congress from 5 March and the 23 March decision. A Reserve Bank that firmly rejects rate cuts, or a US tightening cycle that ends early, would lift the pair and challenge the view. Conviction stays at 2 because only two factors carry the signal and the cost of waiting is high. It is above the minimum because external imbalances of this size rarely correct within two quarters.",
+   "g10_relative_ranking": "On fundamentals this is one of the cleaner Australian dollar shorts, since it sets a record deficit against one of the largest surpluses in the group. After carry it drops to the middle of the field, behind AUD/USD and AUD/NOK, where the cost of being short is far smaller. For owners of Singapore dollars, SGD/CHF remains the better vehicle because it earns carry.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "AUD/SGD 0.8250",
+     "timeframe": "By 2027-06-30 (six months)",
+     "conditions": [
+      "Australian current account deficits stay above A$30bn a quarter",
+      "December-quarter GDP on 3 March is flat or negative",
+      "Iron ore stays between US$75 and US$92 a tonne",
+      "Singapore keeps its band on the current slope through April"
+     ],
+     "path": "The target is 196 pips (-2.32%) below spot and just under the lower support zone. We expect three phases: January carries the pair towards 0.8370; the Reserve Bank's 9 February forecasts are the likeliest source of a rebound to 0.8500-0.8600; and from 3 March the national accounts and China's policy meeting take the pair to about 0.8320 by the end of March and 0.8250 by the end of June."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "AUD/SGD 0.8750",
+     "conditions": [
+      "The Reserve Bank's February forecasts reject the priced cuts",
+      "The US tightening cycle ends in the first quarter and crowded US dollar longs unwind",
+      "Singapore faces the full 20% US tariff, or its chip exports turn down"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "AUD/SGD 0.8050",
+     "conditions": [
+      "Australian GDP contracts and the Reserve Bank cuts by 4 May",
+      "Iron ore falls to US$70 a tonne or below, or equities sell off sharply"
+     ]
+    }
+   },
+   "path_expectation": "We expect three phases. January should carry the pair towards 0.8370. The Reserve Bank's 9 February forecasts are then the likeliest source of a rebound, because a weaker currency raises its inflation projections, and a recovery to 0.8500-0.8600 would be normal. From 3 March the national accounts and China's policy meeting should turn attention back to growth and trade, taking the pair to about 0.8320 by the end of March and 0.8250 by the end of June. Singapore's side can supply only a small part of that. With roughly 0.2% of room in the estimated band and about 0.6% of drift over six months, most of the 2.3% fall has to come from the Australian dollar. The shape is a choppy downward channel, and rallies should weaken as the 200-week average declines towards 0.868.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if: Australian GDP on 3 March is negative, and the futures-implied cash rate after 22 June falls below 4.60%",
+     "Increase to 4 if: the conditions for 3 are met, and iron ore holds below US$75 a tonne for four weeks, with a weekly close below 0.8279",
+     "Increase to 5 if: the Reserve Bank cuts by 4 May while Singapore steepens its band in January or April"
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if: the Reserve Bank's 9 February forecasts put the trimmed mean at 3.0% or more for December 2027",
+     "Decrease to 1 if: iron ore trades above US$95 a tonne for ten sessions",
+     "Exit the view if: there is one weekly close above 0.8690"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+196 pips / +2.32% for a short from 0.84456 (target 0.8250), before carry; about 80 pips after carry",
+    "downside_case_loss": "-304 pips / -3.60% for a short from 0.84456 in the adverse case, which is the upside scenario at 0.8750, before carry",
+    "risk_reward_ratio": "0.6:1 before carry (base payoff of 196 pips against the adverse case of 304 pips)",
+    "expected_value": "For a short from 0.84456: base 50% × +196 = +98 pips; downside (0.8050) 25% × +396 = +99 pips; upside (0.8750) 25% × -304 = -76 pips. Expected value before carry +121 pips; carry cost over six months -116 pips; expected value after carry +5 pips.",
+    "asymmetry_assessment": "The direction is favourable but the carry consumes almost all of it. On one-month compounded SORA the cost is about 130 pips and the expectation turns slightly negative. A short held passively from spot is not worth owning. Trade plan - Entry: Sell between 0.8500 and 0.8600, and only after the 9 February forecasts are published. If the pair falls without that rally, we take no strategic position. Target: 0.8250, a gain of about 300 pips from an average entry of 0.8550. Carry from 9 February to 30 June costs about 90 pips, leaving about 210. Exit if wrong: one weekly close above 0.8690, about 140 pips from average entry. Reward to risk after carry is about 1.5:1. Why two exit levels: The tactical exit, two consecutive daily closes above 0.8525, is deliberately tighter because that trade lasts four weeks. The six-month view is wrong only on one weekly close above 0.8690, the top of the five-touch resistance zone. Who benefits most: Singapore-based holders of Australian assets, and exporters who will sell Australian dollars anyway, can act on this view without needing it to beat carry by much."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "No survey consensus for AUD/SGD was found, and the two Singapore banks that publish forecasts disagree. UOB (4 December 2026) [23]: Q1 2027 0.85, Q2 2027 0.84, Q3 2027 0.83, Q4 2027 0.83. OCBC (1 December 2026) [24]: Q1 2027 0.91, Q2 2027 0.90, Q3 2027 0.91, Q4 2027 0.91.",
+   "bank_consensus_forecast_source": "UOB Global Economics & Markets Research, Quarterly Global Outlook 1Q 2027 (4 December 2026); OCBC Group Research, Research Monitor (1 December 2026). Two forecasts do not amount to a consensus.",
+   "our_tactical_view": "Bearish, 0.8370 by 2027-01-29",
+   "our_strategic_view": "Bearish, 0.8320 for Q1 2027 and 0.8250 for Q2 2027 (by 2027-06-30)",
+   "divergence_direction": "Below OCBC and in the same direction as UOB",
+   "divergence_magnitude": "Mid-year on UOB's numbers is 0.84, 150 pips above our target. On OCBC's it is 0.90, 750 pips above, and would require a 6.6% rise from spot.",
+   "why_we_differ": "OCBC's path needs the Australian dollar to recover against a resilient Singapore dollar, and it was published before December's flash PMI showed the sharpest fall in Australian output since May 2020. We give more weight to the external balance, where a record Australian deficit meets falling export prices, and less to the carry advantage, which is visible to everyone. We are close to UOB on direction, but note that its path implies a fall smaller than six months of carry. Timing: most of our gap to UOB opens in the first quarter, because we expect Australian activity data to disappoint sooner.",
+   "payoff_if_right": "A falling pair would reward Singapore-based holders who hedge Australian assets and exporters who sell Australian dollars forward. An outright short gains only to the extent that the fall exceeds about 1.4% over six months.",
+   "risk_if_wrong": "If OCBC's path is right, a short loses on spot and pays carry as well. The likeliest route is a Reserve Bank that rules out cuts in February combined with a softer US dollar and firmer iron ore."
+  },
+  "cross_horizon_consistency": {
+   "aligned": true,
+   "tactical_stance": "Bearish",
+   "strategic_stance": "Bearish",
+   "explanation": "Both horizons are Bearish at conviction 2, for partly different reasons. Over four weeks the case leans on activity data and on the skew of risks around Singapore's January statement. Over six months guidance evens out and the external balance takes over, helped by its larger weight. Growth contributes at both horizons.",
+   "inflection_point": "There is no change of direction, but 9 February to 3 March is when the basis of the view is tested: first by the Reserve Bank's new forecasts, then by Australian GDP.",
+   "trading_implication": "Keep positions modest and review them around the late-January releases. Given the carry cost, it makes sense to hold the strategic view more actively once the 9 February forecasts are known than to sit through them at full size. In practice that means closing the tactical short by 29 January, standing aside into the Reserve Bank meeting, and selling again only on a rally."
+  },
+  "forward_vs_spot": {
+   "current_spot": 0.84456,
+   "forward_1m": "0.8426 (-19 pips, -0.23%): indicative carry-adjusted level from the 276bp money-market gap, not a forward quote",
+   "forward_3m": "0.8388 (-58 pips, -0.69%): indicative carry-adjusted level from the 276bp money-market gap, not a forward quote",
+   "forward_6m": "0.8330 (-116 pips, -1.38%): indicative carry-adjusted level from the 276bp money-market gap, not a forward quote",
+   "expected_rate_3m": "0.8320",
+   "expected_rate_6m": "0.8250",
+   "edge_3m": "-68 pips (our 0.8320 against the carry-adjusted 0.8388). At 1M the gap is -56 pips (our 0.8370 against 0.8426).",
+   "edge_6m": "-80 pips (our 0.8250 against the carry-adjusted 0.8330). The implied depreciation is about 2.8% a year at every tenor. Our path is lower at each point, but the gap grows only from 56 to 80 pips between one and six months. The edge per unit of time is therefore greatest in the first month, which is why we favour a tactical position over a passive six-month one. On the 308bp measure the six-month gap narrows to about 66 pips."
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-04",
+   "event": "Singapore advance GDP estimate, fourth quarter of 2026",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "The official survey median is 5.5% y/y and we expect 5.7%. A stronger figure would keep a steeper currency band in play for the statement due by 29 January and support the Singapore dollar. A print below 5% would weaken the growth side of the case for a lower pair.",
+   "priced_in": "Partially",
+   "citations": [
+    11,
+    14
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "event": "Australian monthly CPI, November",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "Westpac looks for headline inflation of 4.4% and an unchanged 3.8% trimmed mean. Fuel prices eased, so the underlying measure matters more. A reading of 4.0% or above would revive the chance of a February rate rise and could carry the pair into 0.8492-0.8522; 3.6% or below would push it towards 0.8370.",
+   "priced_in": "Partially",
+   "citations": [
+    16
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "event": "Singapore non-oil domestic exports, December",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "November exports rose 28.3% when economists had looked for 51.1%, mainly because of a slump in pharmaceuticals. A rebound would confirm the strength of Singapore's surplus and weigh on the pair. A second large miss would suggest that chip licensing rules or US duties are starting to bite.",
+   "priced_in": "Not priced",
+   "citations": [
+    47
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "event": "Australian labour force, December",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "Unemployment was 4.8% in November, already above the 4.7% the Reserve Bank had forecast for the quarter. A rise to 5.0% or more would match the business surveys, bring rate cuts forward and lower the pair. A drop to 4.6% would undercut our growth view.",
+   "priced_in": "Partially",
+   "citations": [
+    19,
+    32
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "event": "US hearings begin on proposed tariffs of up to 20% on Singapore goods",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "Singapore is one of 14 economies facing new duties and Australia is not, so this is a risk to one leg only. Signs that the full rate will apply would hurt the Singapore dollar and lift the pair. Progress towards an agreement at 10% would remove that support.",
+   "priced_in": "Partially",
+   "citations": [
+    30,
+    31
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Australian CPI, December quarter",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "This is the most important Australian release before the 9 February decision. Westpac expects the trimmed mean to rise 0.9% on the quarter. A result of 1.0% or more would put a rate rise back on the table and end our tactical view. A result of 0.7% or less would bring an earlier cut into focus and open 0.8280.",
+   "priced_in": "Partially",
+   "citations": [
+    16,
+    46
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "US Federal Reserve decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Both",
+   "rationale": "A quarter-point rise was about 85% priced on 23 December, so the guidance matters more than the move. A clear bias towards March would hurt the Australian dollar more than the managed Singapore dollar. A hint that the cycle is ending would do the opposite by unwinding crowded US dollar positions.",
+   "priced_in": "Partially",
+   "citations": [
+    37,
+    38,
+    41
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "event": "Monetary Authority of Singapore policy statement (no later than this date; exact day not yet published)",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "We put 80% on no change, 18% on a slightly steeper band and 2% on a flatter one. Support for a January tightening among surveyed forecasters has doubled since September, to 10.5% from 5.3%, and that was before November inflation beat expectations. An increase would strengthen the Singapore dollar against most currencies, while a hold that repeats the inflation warning would lend it mild support.",
+   "priced_in": "Partially",
+   "citations": [
+    10,
+    11,
+    12,
+    25,
+    58
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "event": "Reserve Bank of Australia decision and Statement on Monetary Policy",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Base",
+   "rationale": "A hold is widely expected, which puts the focus on the new forecasts. A weaker trade-weighted currency raises projected inflation, so the Bank may lean against the cuts priced for mid-year and lift the pair towards our 0.8500-0.8600 selling area. A forecast of higher unemployment and lower inflation would instead endorse those cuts.",
+   "priced_in": "Partially",
+   "citations": [
+    4,
+    5,
+    32,
+    46
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "event": "Australian GDP, December quarter",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Westpac's model points to a small contraction and gives a 60% probability to a negative quarter, while most large banks still describe a soft landing. A fall in output would widen the growth gap with Singapore and bring rate cuts closer, with the Reserve Bank deciding less than three weeks later on 23 March.",
+   "priced_in": "Partially",
+   "citations": [
+    20,
+    46
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "event": "China's National People's Congress opens",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "Banks expect a growth target of about 4.5% and moderate policy support. A larger package aimed at property or infrastructure would raise demand for iron ore and help the Australian dollar far more than the Singapore dollar. Another cautious programme would leave Australia's export outlook unchanged.",
+   "priced_in": "Partially",
+   "citations": [
+    53
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "event": "Reserve Bank of Australia decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "This meeting has no forecast round but follows the GDP report and two further jobs reports. Futures on 1 January implied only about 4bp of easing by then. A cut would be a clear negative surprise for the pair, while a firm hold after weak data would show the Bank putting inflation first.",
+   "priced_in": "Partially",
+   "citations": [
+    5,
+    46
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "AUD/SGD makes two consecutive daily closes above 0.8525",
+   "new_stance": "Tactical stance turns Neutral",
+   "mechanism": "The pair would have cleared the band that capped every late-December rally, with no supplied resistance until 0.8628.",
+   "monitor_indicator": "AUD/SGD daily close against 0.8525",
+   "monitor_frequency": "Daily",
+   "probability_pct": 35
+  },
+  {
+   "condition": "Australia's December-quarter trimmed mean is 1.0% q/q or more",
+   "new_stance": "Tactical stance turns Neutral",
+   "mechanism": "A February rate rise would return to the curve while Singapore is still expected to hold, widening a carry gap that is already about 276bp.",
+   "monitor_indicator": "Trimmed mean on 27 January",
+   "monitor_frequency": "Quarterly",
+   "probability_pct": 25
+  },
+  {
+   "condition": "AUD/SGD makes one weekly close above 0.8690",
+   "new_stance": "Strategic stance turns Neutral",
+   "mechanism": "The pair would be above its 50-day average and the five-touch zone, showing that carry is outweighing the external balance.",
+   "monitor_indicator": "AUD/SGD weekly close against 0.8690",
+   "monitor_frequency": "Weekly",
+   "probability_pct": 30
+  },
+  {
+   "condition": "The futures-implied Australian cash rate after 22 June returns to 4.85% while Singapore leaves its band unchanged",
+   "new_stance": "Strategic stance turns Neutral",
+   "mechanism": "Shorts would pay full carry with no narrowing ahead.",
+   "monitor_indicator": "Implied rate, 4.70% on 1 January",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The United States confirms a 20% tariff on Singapore and non-oil domestic export growth falls below 10% y/y",
+   "new_stance": "Strategic stance turns Neutral",
+   "mechanism": "The surplus supporting the Singapore leg would shrink while Australia stays outside the measure.",
+   "monitor_indicator": "US tariff notices and monthly exports",
+   "monitor_frequency": "Monthly",
+   "probability_pct": 12
+  },
+  {
+   "condition": "Iron ore trades above US$95 a tonne for ten consecutive sessions",
+   "new_stance": "Strategic stance turns Neutral",
+   "mechanism": "Ore moves only the Australian leg and would reverse the largest contributor to the strategic score.",
+   "monitor_indicator": "Iron ore, US$88.11 on 31 December",
+   "monitor_frequency": "Daily",
+   "probability_pct": 12
+  },
+  {
+   "condition": "Singapore flattens its policy band in January or April",
+   "new_stance": "Strategic stance turns Neutral",
+   "mechanism": "The currency would lose its policy-led drift while still yielding far less than the Australian dollar.",
+   "monitor_indicator": "Monetary Authority of Singapore statements",
+   "monitor_frequency": "Quarterly",
+   "probability_pct": 5
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "AUD/SGD daily close",
+   "current_level": "0.84456 (31 December)",
+   "confirms_if": "A daily close below 0.8370",
+   "invalidates_if": "Two consecutive daily closes above 0.8525",
+   "bilateral_importance": "The cross has no options or futures market of its own, so price is the only direct reading of how the two legs are interacting.",
+   "source": "Daily closing prices described under Assumptions & Methodology",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "RBA cash rate less one-month compounded SORA",
+   "current_level": "About 308bp (30 December)",
+   "confirms_if": "Below 290bp",
+   "invalidates_if": "Above 325bp",
+   "bilateral_importance": "It is the running cost of being short this pair, and it can change through Singapore funding conditions without either central bank acting.",
+   "source": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Futures-implied RBA cash rate after the 22 June meeting",
+   "current_level": "4.70% (1 January)",
+   "confirms_if": "Below 4.60%",
+   "invalidates_if": "4.85% or higher",
+   "bilateral_importance": "Singapore has no policy rate to reprice, so almost all movement in relative rate expectations comes from this number.",
+   "source": "https://rbaratewatch.com/outlook/2027/",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Australian trimmed mean inflation",
+   "current_level": "3.8% y/y in October; 1.0% q/q in the September quarter (latest releases)",
+   "confirms_if": "0.8% q/q or less on 27 January",
+   "invalidates_if": "1.0% q/q or more on 27 January",
+   "bilateral_importance": "High inflation is the one Australian number that supports the currency against a low-inflation, low-yield partner.",
+   "source": "https://www.westpaciq.com.au/economics/2026/12/cpi-monthly-preview-15-december-2026",
+   "frequency": "Monthly and quarterly"
+  },
+  {
+   "indicator": "MAS core inflation",
+   "current_level": "1.9% y/y in November (latest release)",
+   "confirms_if": "2.0% or higher in December's reading",
+   "invalidates_if": "1.5% or lower",
+   "bilateral_importance": "In Singapore higher inflation leads to a stronger currency by design, so this acts on the pair through policy and not through yields.",
+   "source": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf",
+   "frequency": "Monthly"
+  },
+  {
+   "indicator": "Iron ore",
+   "current_level": "US$88.11 a tonne at the 31 December close [57]. Singapore front-month futures, on a different contract basis, were lower at US$83.60 on 30 December.",
+   "confirms_if": "Below US$84 a tonne",
+   "invalidates_if": "Above US$95 a tonne for ten consecutive sessions",
+   "bilateral_importance": "It drives the Australian leg and has no meaningful effect on Singapore, so it passes through to the cross undiluted.",
+   "source": "https://tradingeconomics.com/commodity/iron-ore",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Asset-manager net position in Australian dollar futures",
+   "current_level": "-83,602 contracts (28 December)",
+   "confirms_if": "Beyond -110,000 contracts",
+   "invalidates_if": "Smaller than -50,000 contracts with the pair above 0.8525",
+   "bilateral_importance": "It is the only regular positioning data for either leg, and the Australian side produces most of the pair's movement.",
+   "source": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?cftc_contract_market_code=232741&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=3",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "Singapore dollar's position in its policy band",
+   "current_level": "About 1.8% above the estimated mid-point (OCBC, 18 December; an older reading)",
+   "confirms_if": "Holds between 1.5% and 2.0% through the January statement",
+   "invalidates_if": "Falls below 1.0%",
+   "bilateral_importance": "It shows how much of any further fall in the pair can come from the Singapore leg. At present that is very little.",
+   "source": "https://finscans.com/news/2026/12/18/usdsgd-faces-downward-pressure-as-ocbc-targets-12870",
+   "frequency": "Irregular bank estimates"
+  }
+ ],
+ "assumptions": [
+  "Price data: Daily closing prices, 130 weekday sessions from 2026-07-03 to 2026-12-31, with spot of 0.84456 at the 31 December close. That is one day before the valuation date, which is a market holiday. Every level, distance and pip figure is measured from that spot.",
+  "Averages and zones: These are computed over the full history of 4,964 weekday sessions from 2007-12-24 to 2026-12-31. No weekend prices are included. Realised volatility is annualised on 252 trading days.",
+  "Support shortfall: Eight resistance zones but only two support zones had the minimum of two touches. We added 0.8200 as a round number without historical evidence behind it.",
+  "Touch counts: Counts combine weekly and monthly turning points, so one swing can be counted twice. The history also lists 1,019 weekly and 504 monthly observations. The monthly figure exceeds the roughly 229 months in the date range and we cannot reconcile it, so counts are best read as a ranking.",
+  "Direction and levels: The ten factor scores do not rely on how the pair has recently traded. Price data were used only for entries, targets, exits, scenarios and market description.",
+  "Horizons: The tactical horizon ends on 2027-01-29 and the strategic horizon on 2027-06-30.",
+  "Target cross-check: Our separate four-week expectations of 0.6400 for AUD/USD and 1.3080 for USD/SGD multiply to 0.8371, in line with the tactical target. The six-month equivalents, 0.6350 and 1.2950, give 0.8223, slightly below the strategic target of 0.8250.",
+  "Carry: Singapore has no policy interest rate, because its central bank steers a trade-weighted exchange rate. Carry is the Australian cash rate less overnight SORA and is indicative only. Year-end funding lifted the overnight rate, so one-month compounded SORA is the better guide to the underlying level.",
+  "Options: Implied volatility and a carry-to-implied-volatility ratio are not given because no exchange lists Singapore dollar options. Australian dollar option readings are CME observations of 30 December 2026, used as context.",
+  "Yields: Australian yields are from 23 December and Singapore yields from 31 December, so the two-year gap mixes dates. The only Australian 10-year figure in our rates data is a monthly value for November and is not quoted as a current level.",
+  "Policy dates: Reserve Bank dates follow the bank's published schedule. The Monetary Authority of Singapore gives only a latest date of 29 January 2027 for its next statement and has not published one for April.",
+  "Policy band: The slope, width and position of the Singapore dollar band are bank estimates that the authorities do not publish.",
+  "Trade figures: IMF data differ by reporting country. Singapore records US$16.9bn of exports to Australia and US$6.2bn of imports for 2025, against Australia's US$13.7bn and US$9.4bn. Both versions show Australia in deficit.",
+  "Singapore's surplus: Secondary reports put the third-quarter 2026 surplus at a record S$41.31bn. That was not confirmed at the Singapore Department of Statistics, so we rely on the IMF's 2025 ratio of 16.7% of GDP.",
+  "Australian releases: Inflation, GDP and employment figures come from bank and news reports of the official data. The next trade release, around 12 January, is an expected date.",
+  "Forecasts: UOB and OCBC figures date from early December 2026. Two forecasts do not amount to a consensus.",
+  "Probabilities: Scenario, event and invalidator probabilities are our judgement and are not derived from market prices."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "Statement by the Monetary Policy Board: Monetary Policy Decision, 8 December 2026",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 2,
+   "title": "Minutes of the Monetary Policy Meeting of the Monetary Policy Board, 7-8 December 2026",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 3,
+   "title": "Media Conference, Monetary Policy Decision, 8 December 2026 (Governor Bullock)",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/speeches/2026/mc-gov-2026-12-08.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 4,
+   "title": "RBA Rate Tracker, February 2027",
+   "publisher": "ASX",
+   "url": "https://www.asx.com.au/markets/trade-our-derivatives-market/futures-market/rba-rate-tracker",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 5,
+   "title": "RBA cash rate outlook 2027: futures-implied rate after each meeting",
+   "publisher": "RBA Rate Watch",
+   "url": "https://rbaratewatch.com/outlook/2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "Statistical Table F2: Capital Market Yields, Government Bonds, daily",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 7,
+   "title": "Domestic Interest Rates (SORA and compounded SORA)",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 8,
+   "title": "SGS Benchmark Prices and Yields",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://eservices.mas.gov.sg/statistics/fdanet/BenchmarkPricesAndYields.aspx",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 9,
+   "title": "MAS Monetary Policy Statement, October 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/news/monetary-policy-statements/2026/mas-monetary-policy-statement-14oct26",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 10,
+   "title": "Advance Release Calendar",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 11,
+   "title": "Survey of Professional Forecasters, December 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/-/media/mas-media-library/monetary-policy/mas-survey-of-professional-forecasters/2026/survey-writeup-dec-2026-web.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 12,
+   "title": "Consumer Price Developments in November 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 13,
+   "title": "Performance of the Singapore economy in the third quarter of 2026",
+   "publisher": "Ministry of Energy, Trade and Industry, Singapore",
+   "url": "https://www.singstat.gov.sg/files/b02be060-682d-41bf-8a76-5dd2f98c89b3.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 14,
+   "title": "Notice: advance GDP estimates for the fourth quarter of 2026 on 4 January 2027",
+   "publisher": "Singapore Department of Statistics",
+   "url": "https://www.singstat.gov.sg/files/c52f67c4-87ce-44a9-bdbd-114353f365e7.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 15,
+   "title": "October 2026 CPI: inflation and fuel prices",
+   "publisher": "Commonwealth Bank of Australia",
+   "url": "https://www.commbank.com.au/articles/newsroom/2026/11/october-2026-cpi-inflation-fuel-prices.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 16,
+   "title": "CPI monthly preview, 15 December 2026",
+   "publisher": "Westpac IQ",
+   "url": "https://www.westpaciq.com.au/economics/2026/12/cpi-monthly-preview-15-december-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "title": "Australia's Private Sector Records Sharpest Drop Since May 2020",
+   "publisher": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/australia-s-private-sector-records-sharpest-drop-since-may-2020",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 18,
+   "title": "Australia's economy grows 0.3% in September quarter",
+   "publisher": "Bernama / Xinhua",
+   "url": "https://www.bernama.com/en/news.php?id=2642517",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 19,
+   "title": "Australia jobs data: unemployment rate 4.8%, expected 4.9%, prior 4.9%",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 20,
+   "title": "Australia's economy losing momentum as Westpac tips negative GDP growth in December quarter",
+   "publisher": "The Nightly",
+   "url": "https://thenightly.com.au/business/australias-economy-losing-momentum-as-westpac-tips-negative-gdp-growth-in-december-quarter-c-23317371",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 21,
+   "title": "Balance of Payments and International Investment Position, Australia, September 2026",
+   "publisher": "Australian Bureau of Statistics",
+   "url": "https://www.abs.gov.au/statistics/economy/international-trade/balance-payments-and-international-investment-position-australia/latest-release",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 22,
+   "title": "IMF Executive Board concludes 2026 Article IV consultation with Singapore (PR 26/253)",
+   "publisher": "International Monetary Fund",
+   "url": "https://www.imf.org/en/news/articles/2026/07/20/pr26253-singapore-imf-executive-board-concludes-2026-article-iv-consultation",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 23,
+   "title": "Quarterly Global Outlook 1Q 2027",
+   "publisher": "UOB Global Economics & Markets Research",
+   "url": "https://www.uob.com.sg/assets/web-resources/research/pdf/QGO-1Q2027.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 24,
+   "title": "Research Monitor, 1 December 2026",
+   "publisher": "OCBC Group Research",
+   "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/gbc/pdf/research%20monitor/research%20monitor%20(1dec26).pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 25,
+   "title": "Economists reiterate MAS hold call after November core inflation beats expectations",
+   "publisher": "The Business Times via Longbridge",
+   "url": "https://longbridge.com/en/news/309584596",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 26,
+   "title": "Traders in Financial Futures, Australian dollar (CME), futures only",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?cftc_contract_market_code=232741&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=3",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 27,
+   "title": "Commitments of Traders legacy report, Australian dollar (CME), futures only",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?cftc_contract_market_code=232741&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=3&$select=report_date_as_yyyy_mm_dd,open_interest_all,noncomm_positions_long_all,noncomm_positions_short_all,comm_positions_long_all,comm_positions_short_all,change_in_noncomm_long_all,change_in_noncomm_short_all",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 28,
+   "title": "Bears maintain grip on oil-importing Asian currencies as crude prices bite: Reuters poll",
+   "publisher": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/bears-maintain-grip-on-oilimporting-asian-currencies-as-crude-prices-bite-reuters-poll-4926515",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 29,
+   "title": "OCBC estimate of the Singapore dollar's position in its policy band, 18 December 2026",
+   "publisher": "FinScans (reporting OCBC)",
+   "url": "https://finscans.com/news/2026/12/18/usdsgd-faces-downward-pressure-as-ocbc-targets-12870",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 30,
+   "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity",
+   "publisher": "Office of the United States Trade Representative",
+   "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 31,
+   "title": "US: USTR Proposes Section 301 Tariffs on 14 Economies Over Structural Excess Capacity",
+   "publisher": "Baker McKenzie",
+   "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 32,
+   "title": "Statement on Monetary Policy, November 2026",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/publications/smp/2026/nov/pdf/statement-on-monetary-policy-2026-11.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 33,
+   "title": "Mid-Year Economic and Fiscal Outlook 2026-27",
+   "publisher": "Australian Treasury",
+   "url": "https://budget.gov.au/content/myefo/download/myefo-2026-27.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 34,
+   "title": "Iron ore gains ground on short covering, but downward pressure lingers",
+   "publisher": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453899/iron-ore-gains-ground-on-short-covering-but-downward-pressure-lingers",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 35,
+   "title": "Index of Commodity Prices, December 2026",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/statistics/frequency/commodity-prices/2026/icp-1226.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 36,
+   "title": "SAFTA news: Protocol and Memorandum of Understanding on Essential Supplies",
+   "publisher": "Department of Foreign Affairs and Trade, Australia",
+   "url": "https://www.dfat.gov.au/trade-and-investment/safta-news",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 37,
+   "title": "Federal Reserve issues FOMC statement, 9 December 2026",
+   "publisher": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 38,
+   "title": "Dollar near 21-month high as Fed rate-hike bets build",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/dollar-price-today-federal-reserve-forex-euro.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 39,
+   "title": "CBOE Volatility Index: VIX (VIXCLS)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2025-12-20",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 40,
+   "title": "ICE BofA US Corporate Index Option-Adjusted Spread (BAMLC0A0CM)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2025-12-20",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 41,
+   "title": "Global investors stay bullish in December despite AI fears: BofA survey",
+   "publisher": "Reuters via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 42,
+   "title": "Another ratings agency affirms Australia's AAA credit rating",
+   "publisher": "Treasurer of Australia",
+   "url": "https://ministers.treasury.gov.au/ministers/jim-chalmers-2022/media-releases/another-ratings-agency-affirms-australias-aaa-credit",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 43,
+   "title": "Fitch affirms Singapore at 'AAA'; outlook stable",
+   "publisher": "Slipcase (Fitch Ratings release)",
+   "url": "https://www.slipcase.com/view/fitch-affirms-singapore-at-aaa-outlook-stable.604025",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 44,
+   "title": "Analysis of Revenue and Expenditure, Financial Year 2026",
+   "publisher": "Ministry of Finance, Singapore",
+   "url": "https://isomer-user-content.by.gov.sg/137/1f5609f8-a729-4fdb-aa82-0ad22b6a3c32/fy2026_analysis_of_revenue_and_expenditure_2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 45,
+   "title": "Secured Overnight Financing Rate data",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/5.json",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 46,
+   "title": "Monetary Policy Board meeting schedule 2027",
+   "publisher": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 47,
+   "title": "Singapore's non-oil exports grow 28.3% in November (Enterprise Singapore and Department of Statistics data)",
+   "publisher": "N Globe News",
+   "url": "https://nglobenews.com/en/article/singapore-nodx-november-28-percent-electronics-ai-2026-12-17",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 48,
+   "title": "Direction of Trade Statistics: Australia and Singapore goods trade, 2025",
+   "publisher": "International Monetary Fund",
+   "url": "https://data.imf.org/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 49,
+   "title": "Iran says it is ready for war as Trump weighs strikes",
+   "publisher": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 50,
+   "title": "NAB tips 4 cuts in 2027, starting in May",
+   "publisher": "The Adviser",
+   "url": "https://www.theadviser.com.au/borrower/49400-nab-tips-4-cuts-in-2027-starting-in-may",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 51,
+   "title": "China's factory activity contracts for a third straight month",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 52,
+   "title": "Singapore, Australia To Keep LNG And Diesel Trade Steady, Working On Binding Agreement",
+   "publisher": "Bernama",
+   "url": "https://www.bernama.com/en/world/news.php?id=2543418",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 53,
+   "title": "China: further policy support expected in 2027 - ABN AMRO",
+   "publisher": "FXStreet (reporting ABN AMRO)",
+   "url": "https://www.fxstreet.com/news/china-further-policy-support-expected-in-2027-abn-amro-202612171448",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 54,
+   "title": "Statistics on who invests in Australia",
+   "publisher": "Department of Foreign Affairs and Trade, Australia",
+   "url": "https://www.dfat.gov.au/trade/trade-and-investment-data-information-and-publications/foreign-investment-statistics/statistics-on-who-invests-in-australia",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 55,
+   "title": "Statistics on where Australia invests",
+   "publisher": "Department of Foreign Affairs and Trade, Australia",
+   "url": "https://www.dfat.gov.au/trade/trade-and-investment-data-information-and-publications/foreign-investment-statistics/statistics-on-where-australia-invests",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 56,
+   "title": "Singapore Dollar: Range-bound consolidation persists against US Dollar, 26 November 2026",
+   "publisher": "FXStreet (reporting UOB)",
+   "url": "https://www.fxstreet.com/news/singapore-dollar-range-bound-consolidation-persists-against-us-dollar-uob-202611261914",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 57,
+   "title": "Iron Ore: price, chart and historical data",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/commodity/iron-ore",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 58,
+   "title": "Economists raise 2027 Singapore full-year growth forecast to 3.8% in latest MAS poll",
+   "publisher": "Longbridge",
+   "url": "https://longbridge.com/en/news/308792570",
+   "date_accessed": "2027-01-01"
+  }
+ ]
+}

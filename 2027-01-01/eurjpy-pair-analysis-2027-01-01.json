@@ -1,0 +1,1815 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "EURJPY",
+  "base_currency": "EUR",
+  "quote_currency": "JPY",
+  "valuation_date": "2027-01-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "2027-01-01",
+  "quote_dossier_date": "2027-01-01"
+ },
+ "pair_convention": {
+  "spot_reference": "EUR/JPY 171.83",
+  "spot_explanation": "EUR/JPY is quoted as yen per euro, so 171.83 (close of 31 December 2026) means 1 EUR = 171.83 JPY. Rising = EUR strengthening vs JPY; falling = EUR weakening vs JPY.",
+  "bullish_means": "pair RISES (EUR strengthens vs JPY)",
+  "bearish_means": "pair FALLS (EUR weakens vs JPY)",
+  "base_dossier_tactical_stance": "Bearish EUR, conviction 2 (score -0.2422), driven by rates and incoming data",
+  "quote_dossier_tactical_stance": "Bearish JPY, conviction 2 (score -0.2030), driven mainly by the Federal Reserve and therefore largely a dollar view"
+ },
+ "executive_summary": "We are Bearish on EUR/JPY on both horizons: conviction 1 for the next four weeks, conviction 2 for one to six months. The pair closed 2026 at 171.83 yen per euro on 31 December, its lowest close in 52 weeks, after falling 1.41% in one month, 3.05% in three months and 7.46% in six. The common story for both currencies is the dollar, and it largely cancels here: the euro and the yen are each weak against a Federal Reserve expected to hike on 27 January. What remains is a contrast that neither currency shows alone. Inflation is slowing in the euro area and rising in Japan, Japan's current account surplus is 4.8% of GDP against 1.4% and falling in the euro area, and France votes on 11 and 25 April. The European Central Bank still pays 125bp more than the Bank of Japan, so a short position costs about 1.4% a year on the futures roll. We expect 170.50 by 29 January and 167.50 by 9 April, against a published consensus of 173.00 for end-March. The caveat is price: after the late-December fall a short opened at 171.83 pays less than it risks, so we would sell only on a recovery into 172.34-173.39. The first test is the euro-area inflation print on 6 January, where 3.7% or more would take the four-week view to Neutral.",
+ "market_context": {
+  "spot": 171.83,
+  "performance_1m": "-1.41%",
+  "performance_3m": "-3.05%",
+  "performance_6m": "-7.46%",
+  "performance_1y": "-7.30%",
+  "range_52w_low": 171.51,
+  "range_52w_high": 187.96,
+  "range_52w_percentile": 2,
+  "valuation_assessment": "OECD purchasing power parity implies 144.9 yen per euro, so the euro is about 18.6% expensive against the yen. The trade-weighted picture agrees: the yen's real effective index stood at 67.18 in November, within 3% of its July record low, while the euro's was 101.82 in October, mid-range for the past three years. The gap is wide but has persisted for years, so it sizes the potential move and says nothing about timing. The current level prices a policy gap narrowing from 125bp to roughly 90bp by December 2027. It does not visibly price a French election discount in the currency.",
+  "positioning": {
+   "base_cftc_net": "28 December 2026: leveraged funds short 84,354 euro contracts, the largest short in five years; asset managers long 238,972 euro contracts (about USD 31.5bn)",
+   "base_cftc_percentile": null,
+   "quote_cftc_net": "28 December 2026: leveraged funds short 40,599 yen contracts, the middle of their five-year range; asset managers short 29,329 yen contracts (about USD 2.3bn)",
+   "quote_cftc_percentile": null,
+   "net_pair_implication": "Speculators are short both legs against the dollar, which mutes the signal for the cross, while real money prefers the euro to the yen. Japanese bond flows lean the same way, with a limit. October's balance-of-payments figures support the rotation story: German government debt drew JPY687bn from Japan, while French debt saw a second month of net sales [60]. That is a move within the euro area, which changes the bonds held and not necessarily the currency exposure. A Mizuho Securities strategist is also reported to see tolerance on French risk: outright sales become likely only once the French-German ten-year spread passes 200bp, above a working range of roughly 150-200bp [61]. We could not confirm that report at its origin. If it is right, our own 165-175bp forecast would bring more hedging, not forced selling.",
+   "crowding_assessment": "The pair trade itself is not crowded"
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_down",
+   "support_levels": [
+    155.58,
+    157.94,
+    164.53,
+    160.64,
+    162.82
+   ],
+   "resistance_levels": [
+    185.03,
+    172.86,
+    181.29,
+    186.4
+   ],
+   "key_moving_averages": "All averages are simple averages of trading-day closes. 50-day 174.79 (spot 1.7% / 296 pips below); 100-day 177.59 (spot 3.2% / 576 pips below); 200-day 181.34 (spot 5.2% / 951 pips below); 200-week 167.67 (spot 2.5% / 416 pips above). The averages are in full bearish order, with spot below the 50-day, the 50-day below the 100-day and the 100-day below the 200-day. The 200-week average is the main structural reference below the market. Spot has stayed above it, and it is rising by about 18 pips a week. If spot stood still, the two would meet in about 23 weeks, in early June, and probably somewhat later because the average should slow as older, higher prices drop out. By 9 April it would be near 170.20 at the current pace, so our 167.50 target requires a break of a rising long-term average, not just a drift towards it.",
+   "chart_pattern": "Downtrend with lower highs and lower lows. Closing highs have stepped down from 187.42 (29 July) to 185.79 (20 August), 180.80 (24 September), 177.86 (4 November), 175.35 (9 December) and 173.58 (28 December). Closing lows have followed, from 180.92 (3 August) to 175.58 (23 October), 173.32 (23 November) and 171.83 (31 December). Resistance zones ranked by touch count: 184.29-185.78 (6 touches, +7.68%), 172.34-173.39 (2, +0.60%), 181.27-181.30 (2, +5.50%), 186.13-186.67 (2, +8.48%). Support zones ranked by touch count: 154.98-156.18 (6 touches, -9.46%), 157.19-158.70 (4, -8.08%), 163.78-165.27 (3, -4.25%), 159.87-161.41 (3, -6.51%), 162.01-163.63 (2, -5.24%). Distances are to the middle of each band. The strong levels on both sides are far away. The nearest resistance has only two touches, and no tested support zone lies between spot and 165.27, a gap of 656 pips. The references inside that gap are the 31 December low of 171.51, the round number at 170.00 and the 200-week average. One published chart reading sees more support here than our zones do: FX Empire's monthly chart places the floor of a rising channel at 170-172, with the 50-month average near 166 exposed if it gives way [67]. The 14-day average true range is 92 pips, which is the measure of a normal day.",
+   "psychological_levels": [
+    170.0
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": 7.24,
+   "iv_3m": 7.146,
+   "iv_percentile": null,
+   "rv_1m": 5.2,
+   "rv_vs_iv": "Realised volatility is 5.20% over 20 days and 5.52% over 60 days. Implied volatility exceeds realised by about 2.0 points at the front and 1.6 points at three months. There is no listed option on this cross, so the implied figures are estimates built from euro and yen options with a realised correlation of 0.48, all observed on 30 December. This method tends to run low, so treat them as a floor.",
+   "risk_reversals": "Skew has been steady since the autumn stress: downside protection carried a premium of 2.44 points at the end of September, 1.80 at the end of October and 1.81 on 30 November [45][66]. We found no reported option barrier near spot.",
+   "vol_term_structure": "The estimated curve is flat: 7.24% at about five weeks, 7.146% at about three months and 7.33% at about six months. The latest direct quotes we found are a month old: Saxo's sheet for 30 November had the cross at 7.45% for one month, 7.75% for three and 8.20% for six [45]. That upward slope suggests dealers may already charge a small premium for the spring, which our flat estimated curve does not capture.",
+   "vol_regime": "A low-volatility downtrend with a risk of sudden moves. No ranked history of implied volatility was available for this cross."
+  },
+  "recent_regime": "The pair's second half divides into two sharp falls and a long slide. Joint US-Japanese yen buying took the pair from 187.42 to 180.92 in three sessions to 3 August, and it fell again in early September after a full recovery. Since October it has lost ground steadily through French bond stress, a third ECB hike and a Bank of Japan hike, none of which reversed it. The last three sessions of December took it from 173.58 to 171.83, as the euro fell to a year low against the dollar while the yen held near 163. The closing range over 52 weeks is 171.83 to 187.59, so on closing prices spot is at the very bottom of that range (0th percentile), and on intraday prices it is at the 2nd percentile. From the 29 July close of 187.42 the fall is 8.3%.",
+  "citations": [
+   "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
+   "https://longbridge.com/en/news/308103068",
+   "https://www.fxempire.com/forecasts/article/japanese-yen-forecast-2027-fed-hikes-could-push-usd-jpy-to-175-1655399",
+   "https://fxowebtools.saxobank.com/otc.html",
+   "https://newsletter.crossvolresearch.com/p/why-is-the-euro-falling-eur-jpy-france-cross-currency-basis"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 2.75,
+  "quote_policy_rate": 1.5,
+  "rate_differential_bps": 125,
+  "annualised_carry_bps": 135.9,
+  "pair_3m_iv": 7.146,
+  "pair_3m_iv_source": "Triangle estimate built from euro and yen options with a realised correlation of 0.48, observed 30 December 2026 and measured at 99.7 days. There is no listed option on this cross; the method tends to understate volatility, so the figure is likely a floor. The report does not name the venue of the underlying options.",
+  "carry_to_vol_ratio": 0.175,
+  "carry_regime": "carry not compensating - positive for a long position but thin",
+  "breakeven_move": "On the futures roll, a long position can absorb a fall of about 0.10% over four weeks or 0.34% over three months before carry is erased. A short position pays the same amounts. That is about 18 pips over four weeks and 58 pips over three months, both less than one normal day's range of 92 pips.",
+  "forward_points": {
+   "1m": "about -19 pips (171.64)",
+   "3m": "about -58 pips (171.25)",
+   "6m": "about -117 pips (170.66)"
+  },
+  "carry_assessment": "Positive for a long position but thin. At 0.175 times estimated three-month volatility, and lower if true volatility is higher, carry slows a fall in the pair without offering real protection against one. It failed in 2026, when the pair lost 7.30% over the year against a policy gap of 125bp. The 0.175 ratio is calculated on the 125bp policy gap, not on the futures roll of 135.9bp a year (30 December) that a long position earns. Forward points are derived from the futures roll and are not dealer quotes. The roll combines the interest gap with the cross-currency basis and is not the policy-rate gap."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.24,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.24,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "rates",
+    "bilateral_analysis": "The ECB deposit rate is 2.75% and the Bank of Japan's target is 1.50%, a gap of 125bp in the euro's favour. Each bank raised by 75bp during 2026, so that gap ended the year where it began. Neither is expected to move in the next four weeks. Swaps gave a Bank of Japan hike on 22 January about a 16% chance on 30 December, and a hold is expected from the ECB on 4 February. We put the January hike nearer 10% and an ECB move on 18 March at 40%, against roughly 50% priced on 28 December. Those two differences are worth only 1-3bp each and pull in opposite directions. Carry favours the euro, but it amounts to about 0.1% over four weeks, too little to set a direction.",
+    "key_bilateral_metrics": [
+     "Policy rates: ECB 2.75% (30 December), Bank of Japan 1.50% (28 December); gap +125bp",
+     "Two-year yields on 31 December: Germany 3.07%, Japan 1.94%; gap about 113bp",
+     "Ten-year yields on 31 December: Germany 3.29%, Japan 2.785%; gap about 50bp",
+     "Bank of Japan hike on 22 January: about 16% priced on 30 December",
+     "ECB hike on 18 March: about 50% priced on 28 December"
+    ],
+    "what_is_priced": "Holds on 22 January and 4 February are close to fully priced, and the 18 March decisions fall outside this horizon. We see no meaningful gap between our path and the market's over four weeks.",
+    "citations": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 42,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Much of the narrowing in the rate gap is already in the price. Forwards on 17 December had the ECB peaking near 2.96% by July and easing slightly by year-end, while the Bank of Japan is priced to reach about 2.00% by December. Our Bearish stance rests only on what remains. We put 50% on no further ECB hike, 40% on one and 10% on two, an expected peak near 2.90% and about 5-7bp below those forwards. Core inflation of 2.4% and negotiated wages tracking 2.7% support that view. On the yen side, 47 of 65 economists polled in early December saw 1.75% by end-March, and Daiwa expects March followed by a move to 2%. Both banks decide on 18 March, so a Japanese hike beside an ECB hold would cut the gap to 100bp in one day. The edge is small and carry works against it, hence the low confidence.",
+    "key_bilateral_metrics": [
+     "ECB peak implied by forwards on 17 December: about 2.96% by July 2027, then 9bp lower by year-end",
+     "Bank of Japan implied rate for December 2027: about 2.00%",
+     "47 of 65 economists saw the Bank of Japan at 1.75% by end-March 2027 (poll of 1-9 December)",
+     "Our ECB distribution to mid-year: 50% no hike, 40% one, 10% two",
+     "Policy gap on 18 March: 100bp if only Japan hikes, 150bp if only the ECB does"
+    ],
+    "what_is_priced": "The market already prices the gap falling from 125bp to roughly 90bp by December 2027. Our difference is 5-7bp on the ECB peak, plus the chance that Japan moves on 18 March and not 28 April.",
+    "citations": [
+     1,
+     2,
+     3,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "horizon_split": "Neutral tactically and Bearish strategically. The next two meetings are priced as holds, so nothing changes the gap within four weeks. The 18 March decisions, both on the same day, are where a lower ECB peak and an earlier Japanese hike could appear together.",
+   "carry_analysis": {
+    "reference": "The full carry calculation is in the bilateral_carry_analysis section."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Inflation is moving in opposite directions. Euro-area HICP slowed to 3.7% in November with core at 2.4%, and Spain's December flash then dropped 0.7 points to 3.4%. Japan's core CPI rose to 2.6% in November, and Tokyo's December reading reached 3.1%. Business surveys diverge too: the euro-area composite PMI missed at 51.3 with France at 46.0, while Japan's Tankan index for large manufacturers climbed to +27. We expect the euro-area flash on 6 January at 3.3-3.5%, which would weaken the case for an ECB hike on 18 March. Japan's national CPI on 22 January should show core near 3%. Japanese households are the weak spot, since third-quarter GDP shrank 0.2% and consumption fell, which limits confidence.",
+    "key_bilateral_metrics": [
+     "Euro-area HICP 3.7% in November (October 4.0%); core 2.4% (October 2.6%)",
+     "Spain HICP flash 3.4% in December, down 0.7 points",
+     "Japan core CPI 2.6% in November (October 2.2%); Tokyo core 3.1% in December",
+     "Euro-area composite PMI 51.3 in December against 52.0 expected; France 46.0",
+     "Third-quarter GDP: euro area +0.4% q/q, Japan -0.2% q/q"
+    ],
+    "what_is_priced": "ECB pricing of about 50% for March was reported on 28 December, before Spain's figure on 30 December. A euro-area print at or below 3.4% is therefore not fully reflected. Japanese core CPI near 3% largely is.",
+    "citations": [
+     6,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Beyond the next few weeks the inflation gap stops giving a clear signal. Eurosystem staff see euro-area inflation peaking at 3.9% in the first quarter and falling to 2.4% by the fourth as energy comparisons turn favourable. Japan's published core rate will also fall, because the food consumption-tax cut on 1 April removes about 1.3 points by the Bank of Japan's estimate. Both central banks will therefore have a softer headline number to point to. Growth leans slightly to the euro, with 1.4% projected for 2027 against a Bank of Japan median of 0.7% for the fiscal year. Wages lean to the yen: Japanese unions are seeking about 6%, while the ECB's tracker shows negotiated pay near 2.7%. These forces roughly cancel.",
+    "key_bilateral_metrics": [
+     "Eurosystem staff HICP: 3.9% in Q1 2027, 2.4% in Q4 2027; core 2.8% for the year",
+     "Japan food-tax cut from 1 April: about -1.3 points on published core CPI",
+     "2027 growth: euro area 1.4% (Eurosystem staff), Japan 0.7% (Bank of Japan, fiscal 2027)",
+     "Wages: Japanese union demand about 6%, euro-area negotiated pay tracker 2.7%"
+    ],
+    "what_is_priced": "Falling inflation in both economies is the consensus forecast. The unpriced item is Japan's first spring wage tally, expected in late March, which could move this factor either way.",
+    "citations": [
+     2,
+     7,
+     15,
+     18,
+     19,
+     20
+    ]
+   },
+   "horizon_split": "Bearish tactically and Neutral strategically. January's releases should show euro-area inflation falling while Japan's rises. From April the Japanese tax cut and euro-area energy comparisons pull both published rates lower, which removes the contrast.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.12,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": "Tactical weight raised by 0.02: this cross is moderately sensitive to global risk appetite, more so than the euro or yen against the dollar in 2026. Strategic weight unchanged.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Equity volatility is calm, with the VIX at 16.82 on 30 December against a 2026 average of 18.70. That gives no push in either direction. The usual pattern is that the yen gains on the euro when equities fall, and ING still describes this cross as tied to growth and risk sentiment. The link was unreliable in 2026, because the year's sell-offs came with rising US yields and dearer oil, which hurt Japan as an energy importer. A shock led by technology shares would probably favour the yen. One led by oil would hurt both currencies. With calm markets and two opposite stress cases, the differential effect over four weeks is unclear.",
+    "key_bilateral_metrics": [
+     "VIX 16.82 on 30 December; 2026 average 18.70, closing high 35.89 on 20 November",
+     "Dollar-yen fell on 60% of risk-off days when US two-year yields fell, but on 12% when they rose",
+     "Euro-dollar's 60-day correlation with the S&P 500: -0.11, close to zero"
+    ],
+    "what_is_priced": "Equity volatility prices an orderly January. Neither currency carries an obvious risk premium linked to equities, and we have no reason to expect a different outcome within four weeks.",
+    "citations": [
+     21,
+     22
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Over several months the yen has more to gain from a risk shock than the euro, but only under one condition. It tends to rally when equities fall and US yields fall with them, which requires the Federal Reserve to have finished hiking. That is possible by spring and not yet visible. A deeper fall in technology shares would fit that pattern, and would also prompt European investors to bring money home, which supports the euro and dilutes the effect on the cross. A renewed energy shock would weaken both currencies. Continued equity gains would favour the euro through demand for carry. The balance tilts slightly to the yen in the tails, but not enough to score.",
+    "key_bilateral_metrics": [
+     "VIX peaks in 2026: 31.05 on 27 March (Iran war) and 35.89 on 20 November (technology sell-off)",
+     "S&P 500 technology sector: -16.5% in the fourth quarter of 2026",
+     "Federal Reserve hike on 27 January: more than 85% priced on 31 December"
+    ],
+    "what_is_priced": "Markets price continued equity calm and give the yen little credit as a hedge. That could prove wrong once US rates peak, but the timing is too uncertain to support a stance.",
+    "citations": [
+     21,
+     22,
+     23
+    ]
+   },
+   "horizon_split": "Neutral on both horizons, with slightly lower confidence strategically because the yen's response to stress depends on whether US rates have peaked by then.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.08,
+   "weight_adjustment_reason": "Strategic weight raised by 0.02: Japanese investors hold about JPY23trn of French bonds, a direct channel between the two currencies that matters in a French election year. Tactical weight unchanged.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Futures positions as of 28 December do not point one way for the cross. Leveraged funds were short 84,354 euro contracts, the largest short in five years, and also short 40,599 yen contracts. Both are mainly bets on the dollar, so a dollar setback would lift both currencies and leave the cross little changed. Asset managers were long 238,972 euro contracts and short 29,329 yen contracts, which amounts to a real-money preference for the euro. That holding is exposed if euro news disappoints, but nothing in January obviously forces it out. The extreme euro short argues for a rebound and the large asset-manager long argues against one.",
+    "key_bilateral_metrics": [
+     "Leveraged funds, 28 December: EUR -84,354 contracts, JPY -40,599 contracts",
+     "Asset managers, 28 December: EUR +238,972 contracts, JPY -29,329 contracts",
+     "Asset managers' yen position swung from +90,546 on 24 November to -29,329",
+     "Approximate size: euro asset-manager long USD 31.5bn, yen asset-manager short USD 2.3bn"
+    ],
+    "what_is_priced": "Speculators already hold a bearish euro view against the dollar. There is no comparable extreme in the yen, so positioning offers no clear contrarian signal for the cross itself.",
+    "citations": [
+     24,
+     25,
+     65
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 45,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Japanese holdings of French debt are the flow most specific to this pair. Bloomberg estimated them at about JPY23trn in July, 6.6% of Japan's foreign bonds and well above index weight. MUFG's reading of balance-of-payments data shows net sales of French debt across 2025 and 2026 alongside purchases of German and Italian bonds. So far this is rotation within the euro area and not a full withdrawal. With Japan's ten-year yield near 2.8%, some of the money could go home or be hedged more heavily as the April election approaches, and either step means buying yen against euros. The euro long held by asset managers adds potential supply. Japanese households buying foreign equities, and foreign demand for euro-area bonds, work the other way and cap confidence.",
+    "key_bilateral_metrics": [
+     "Japanese holdings of French bonds: about JPY23trn (USD 145bn) in July 2026, 6.6% of foreign bond holdings",
+     "Japanese net transactions, 2025 to early October 2026: France -JPY356bn, Germany +JPY658bn, Italy +JPY775bn",
+     "Euro asset-manager long of 238,972 contracts, about 94,000 above the 3 November low",
+     "Foreign net purchases of euro-area debt: EUR 677bn in the 12 months to October 2026"
+    ],
+    "what_is_priced": "French bond spreads already reflect some foreign selling. What is not evident in the currency is higher hedging or repatriation by Japanese holders before the vote, and option volatility shows no premium for that period.",
+    "citations": [
+     24,
+     25,
+     26,
+     27,
+     28,
+     62
+    ]
+   },
+   "horizon_split": "Neutral tactically and Bearish strategically. Futures positions offset each other over four weeks. Over several months the larger and slower bond holdings matter more, and the French election gives Japanese investors a dated reason to cut or hedge.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Muted. Leveraged funds are short both currencies against the dollar, while asset managers favour the euro over the yen.",
+     "unwind_trigger": "A euro-area inflation print on 6 January well above 3.7% would squeeze euro shorts. Official yen buying would hit anyone short yen.",
+     "historical_analogue": "August 2024, when positions funded in yen were cut abruptly and the yen rose across the board. Yen shorts are far smaller today, so a repeat on that scale is less likely. For scale, CrossVol Research measures the 2024 episode at 11.1% on this pair, spread over 17 sessions [65].",
+     "contrarian_case": "The crowd is short the euro at a five-year extreme. If inflation surprises higher and March ECB pricing recovers, those shorts would cover while the yen has no similar short base to squeeze. That would lift the cross against our lean."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Mildly negative for the pair: asset managers hold a large euro long and Japanese institutions hold far more French debt than index weight. The incentive to hold French debt has thinned. MUFG's October work finds almost no yield left over Japanese government bonds for a holder who pays to remove the currency risk [62].",
+     "unwind_trigger": "French polling that points to a run-off between the far right and far left, or a French downgrade during the campaign.",
+     "historical_analogue": "In 2024 Japanese investors sold about JPY4.7trn of French debt, far more than they sold of German or Italian bonds.",
+     "contrarian_case": "Japanese investors have so far moved from France into Germany and Italy and have not left the euro. If that continues, the election changes the mix of their bonds and not their currency exposure, and our flow argument would fail."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.16,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "trade_balance",
+    "bilateral_analysis": "Both economies import their energy and both trade balances have worsened. The euro area ran a goods deficit of EUR 18.3bn in October, and Japan's November deficit was JPY1.22trn. Brent rose about 7% to USD 90.33 on 31 December as Washington weighed new strikes on Iran. Dearer oil normally hurts Japan more than Europe, which would lift the pair. Europe's particular weakness is gas, with storage only 54.55% full on 29 December, so a wider supply shock would reach the euro too. Direct trade is close to balanced, with euro-area exports to Japan of USD 65.1bn and imports of USD 62.5bn in 2025. Neither side has a clear advantage over four weeks.",
+    "key_bilateral_metrics": [
+     "Euro-area goods balance: -EUR 18.3bn in October 2026",
+     "Japan goods balance: -JPY1,222bn in November 2026",
+     "Brent USD 90.33 on 31 December, up 7.1% on the day",
+     "EU gas storage 54.55% full on 29 December",
+     "Euro-area goods trade with Japan in 2025 (IMF): exports USD 65.1bn, imports USD 62.5bn, net +USD 2.7bn"
+    ],
+    "what_is_priced": "The oil move of 31 December was public before the year-end close. A decision to resume strikes is not priced, but its effect on this cross is ambiguous because oil hurts Japan more and gas hurts Europe more.",
+    "citations": [
+     29,
+     30,
+     31,
+     32
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 47,
+    "evidence_type": [
+     "trade_balance",
+     "valuation"
+    ],
+    "bilateral_analysis": "Japan has the stronger external position, and the gap is growing. Its current account surplus was JPY32.95trn in the year to October, 4.8% of GDP. The euro area's shrank to 1.4% of GDP from 1.8% a year earlier. Japan's surplus comes from investment income, much of it kept abroad, so it produces less yen buying than its size suggests. Energy forecasts help: analysts polled by Reuters in December see Brent averaging USD 82.33 in 2027, and cheaper oil helps Japan more. Europe must also refill depleted gas storage after its ban on Russian LNG contracts. On OECD purchasing power parities the euro is about 19% expensive against the yen. That gap is no timing signal, but it adds to the downside if rates and politics turn.",
+    "key_bilateral_metrics": [
+     "Current account, 12 months to October 2026: Japan 4.8% of GDP, euro area 1.4%",
+     "Euro-area surplus: EUR 223bn, down from EUR 288bn a year earlier",
+     "OECD purchasing power parity implies 144.9 yen per euro, so the euro is about 18.6% above it",
+     "Reuters poll for Brent in 2027: average USD 82.33, against USD 90.33 on 31 December"
+    ],
+    "what_is_priced": "Official forecasts still assume the euro area's external surplus stabilises. We expect it to slip towards 1.0% of GDP by the second quarter as winter energy costs are booked, which is weaker than those forecasts.",
+    "citations": [
+     27,
+     29,
+     31,
+     33,
+     34,
+     35
+    ]
+   },
+   "horizon_split": "Neutral tactically and Bearish strategically. The year-end oil jump hurts Japan first and offsets the euro area's weak trade data for now. Over several months Japan's larger surplus and lower expected oil prices favour the yen, unless the Iran conflict escalates.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "Importer of oil and gas. Oil up is negative for the euro; European gas up is distinctly negative, especially with storage low.",
+    "quote_commodity_profile": "Importer of almost all its energy. Oil up is strongly negative for the yen, and Asian LNG up is also strongly negative.",
+    "net_effect_calculation": "Oil up: euro negative, yen strongly negative, so the pair tends to rise. European gas up alone: euro negative, yen little changed, so the pair tends to fall. Asian LNG up alone: yen strongly negative, so the pair tends to rise. A Gulf disruption raises all three, and the net effect is a modest rise in the pair, reduced by Europe's low gas storage. Falling energy prices reverse each step and favour the yen.",
+    "scenario_oil_up_10pct": "Mildly positive for the pair: the yen loses more than the euro, though higher gas prices would offset part of the move.",
+    "scenario_oil_down_10pct": "Mildly negative for the pair: Japan's import bill falls by more relative to its economy, which favours the yen.",
+    "dominant_commodity_driver": "Crude oil, with European gas as the main offset this winter"
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.12,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "The two banks sound different, but markets have listened. The Bank of Japan said on 18 December that it will keep raising rates, and it now watches the exchange rate more closely as a source of inflation. The ECB commits to nothing beyond the next meeting, and Governor Stournaras said on 24 December that a February pause is very likely. That contrast favours the yen in principle. In practice, a hold from each bank is what investors already expect. Japan speaks first, on 22 January with new forecasts, and the ECB follows on 4 February at President Lagarde's last meeting. The ECB's account of its December meeting, due on 21 January, could surprise in either direction.",
+    "key_bilateral_metrics": [
+     "Bank of Japan vote on 18 December: 7-2 for the hike, with both dissenters preferring to hold",
+     "ECB: no commitment to a rate path; February pause called very likely on 24 December",
+     "Sequence: ECB account 21 January, Bank of Japan 22 January, ECB decision 4 February"
+    ],
+    "what_is_priced": "Guidance and pricing agree for both banks' next meetings. The Outlook Report on 22 January and the ECB account on 21 January carry two-way risk that we cannot assign a direction to.",
+    "citations": [
+     1,
+     4,
+     9,
+     36,
+     37
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Both banks face changes in leadership that weaken their guidance. At the ECB, Pablo Hernandez de Cos becomes president on 8 February, and 18 March is his first decision. He is seen as cautious, but markets already assume no more than one further hike. At the Bank of Japan, the two most hawkish board members leave on 23 July, and the two newest members have already voted against hikes. That could bring hikes forward to March, April or June while the current majority holds, or make the promise of further hikes less believable. ING argues the ECB would tolerate a weaker currency more readily than Japan would, which leans towards the yen. The opposing uncertainties keep us Neutral.",
+    "key_bilateral_metrics": [
+     "New ECB president from 8 February; first decision 18 March",
+     "Bank of Japan terms of Takata and Tamura end 23 July 2027",
+     "Bank of Japan forecast rounds: 22 January and 28 April",
+     "Economists' median for the Bank of Japan at end-2027: 2.0%, in line with market pricing"
+    ],
+    "what_is_priced": "Markets assume a cautious ECB and a Bank of Japan that stops near 2%. Both match what the banks have signalled, so guidance adds no edge until the 18 March decisions.",
+    "citations": [
+     7,
+     8,
+     22,
+     36,
+     38
+    ]
+   },
+   "horizon_split": "Neutral on both horizons. Confidence is lower strategically because both institutions change key decision-makers during the period.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.08,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.08,
+   "weight_adjustment_reason": "Raised by 0.03 on both horizons: official yen buying is a live risk in January, and the French presidential election falls inside the strategic window. Each affects one side of this pair directly.",
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 48,
+    "evidence_type": [
+     "geopolitics",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "The main one-sided risk in January is official yen buying. Japan spent JPY27.1trn supporting its currency in 2026, and the yen ended the year within about one yen per dollar of its July low. Finance Minister Katayama promised decisive action on 11 December. We put the chance of intervention or a rate check by end-January at 30%. Such action targets the dollar but lifts the yen against every currency, including the euro. There are limits: Reuters reported on 16 December that US participation now looks less likely, and strategists expect any effect to fade. Renewed strikes on Iran, which we put at 20-25%, would hurt both currencies. No euro event in January offers a comparable boost to the pair.",
+    "key_bilateral_metrics": [
+     "Japanese intervention in 2026: JPY27.1trn over six days, none recorded from 4 August to 28 December",
+     "Our probability of intervention or a rate check by end-January: 30%",
+     "Our probability of renewed major US strikes on Iran within a month: 20-25%",
+     "Bank of Japan decision with Outlook Report: 22 January"
+    ],
+    "what_is_priced": "Dollar-yen options on 30 December charged about 1.5 points more for yen calls, so some intervention risk is priced. The low overall level of volatility suggests a sudden official move is not.",
+    "citations": [
+     31,
+     39,
+     40,
+     41
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "France votes on 11 and 25 April, and the risk falls on the euro alone. The Ifop poll of 14-16 December put Marine Le Pen first with 31.5% and Jean-Luc Melenchon second with 19%. She led every run-off tested, though only by 51-49 against David Lisnard. French ten-year bonds yielded about 145bp more than German ones on 30 December, below October's peak near 175bp. We expect that spread to return to 165-175bp before the first round. The yen is a natural destination in a euro-area scare, and Japan's own politics have no event of similar weight before summer. A mainstream winner would reverse much of this after 25 April. US tariff action on Japan, possible from February, is a smaller offset.",
+    "key_bilateral_metrics": [
+     "French election: first round 11 April, run-off 25 April; sponsorship deadline 5 March",
+     "Ifop, 14-16 December: Le Pen 31.5%, Melenchon 19%, Lisnard 17%",
+     "French-German ten-year spread: 145bp on 30 December; 2026 high about 175bp on 22 October",
+     "Estimated pair volatility on 30 December: 7.24% at five weeks, 7.15% at 14 weeks"
+    ],
+    "what_is_priced": "The bond spread prices a generic election premium but not a run-off between the far right and far left. Estimated option volatility is no higher for the period covering the first round than for January, so currency markets show no visible premium.",
+    "citations": [
+     42,
+     43,
+     44,
+     45
+    ]
+   },
+   "horizon_split": "Bearish on both horizons for different reasons. In January the risk is a sudden gain in the yen from official action. From March the risk is a loss in the euro from French politics, which is dated and larger, so confidence is higher.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 54,
+    "evidence_type": [
+     "macro_data",
+     "rates"
+    ],
+    "bilateral_analysis": "Neither side faces a fiscal trigger in January. France adopted its 2027 budget in mid-December with a deficit target of 5.0% of GDP, which removes the risk of a government collapse this month. Japan's cabinet approved a record JPY151.7trn budget on 25 December, with new borrowing kept near JPY40trn. Ratings on both sovereigns are unchanged, and Fitch's next review of France is expected only by end-February. French ten-year yields remain about 145bp above German ones, and Japan's ten-year yield of 2.785% is below its October high. Both problems are known and funded for now, so the fiscal comparison does not move the pair over four weeks.",
+    "key_bilateral_metrics": [
+     "France: 2027 deficit target 5.0% of GDP; European Commission forecast 5.4%",
+     "Japan: fiscal 2027 budget JPY151.7trn, new bonds JPY39.5trn",
+     "French-German ten-year spread 145bp on 30 December",
+     "Japan ten-year yield 2.785% on 31 December; October high 3.111%"
+    ],
+    "what_is_priced": "Both budgets are public and reflected in bond yields. No rating decision or fiscal vote that could change the comparison is due inside the four-week window.",
+    "citations": [
+     5,
+     44,
+     46,
+     47,
+     48
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "macro_data",
+     "rates"
+    ],
+    "bilateral_analysis": "Fiscal risk weighs on both currencies and the effects largely cancel. France has a deficit above 5% of GDP, negative outlooks at Fitch and S&P, and candidates from both flanks who oppose consolidation. Japan has gross debt near 199% of GDP, a record budget and a food-tax cut costing about JPY4trn a year, while its central bank is buying fewer bonds. For the euro area as a whole the debt ratio is far lower, at about 90% of GDP, but the stress is concentrated in its second-largest issuer. Japan's ratings carry stable outlooks. We score the French election under event risk and avoid counting it again here. On fiscal grounds alone, neither currency has a clear edge.",
+    "key_bilateral_metrics": [
+     "Gross debt 2026: Japan 199.4% of GDP (IMF), euro area 89.6%, France 119.2% (European Commission)",
+     "2027 deficits: France 5.4% of GDP, Japan 2.1%, euro area 3.6%",
+     "France: A+ with negative outlook at Fitch and S&P",
+     "Japan food-tax cut: about JPY4trn a year for two years from 1 April"
+    ],
+    "what_is_priced": "Bond markets price French fiscal weakness through the spread to Germany and Japanese risk through high long-dated yields. A downgrade of France during the campaign is not priced, and nor is a second Japanese spending package.",
+    "citations": [
+     19,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51
+    ]
+   },
+   "horizon_split": "Neutral on both horizons. January has no fiscal event. Over several months France and Japan each carry a deteriorating budget story, and the two offset in the cross.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "This factor is judged here on options and not on the pair's chart; trend and price levels are covered in the trade plan below. Estimated at-the-money volatility was 7.24% at about five weeks on 30 December. That figure combines euro and yen options with realised correlation, so it is an estimate and probably too low. It points to ordinary conditions despite two central bank meetings and live intervention risk. Saxo's option report of 30 November, the latest dated quote we found, showed protection against a fall in the pair costing 1.81 points more than exposure to a rise. That skew is a standing feature of yen crosses, so it shows demand for insurance and not a fresh directional view.",
+    "key_bilateral_metrics": [
+     "Estimated volatility at 36.8 days: 7.24% (30 December; an estimate, likely a floor)",
+     "One-month 25-delta risk reversal: -1.81 on 30 November 2026, a month old and not a current reading",
+     "Correlation used in the volatility estimate: 0.48"
+    ],
+    "what_is_priced": "Options price a normal month with a standing premium for downside protection. That premium already reflects intervention risk in part, so the skew is not a separate reason to expect a fall.",
+    "citations": [
+     45
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "The estimated volatility curve is almost flat, at 7.15% for about three months and 7.33% for about six. A period containing two joint or back-to-back central bank decisions and a French presidential election would normally carry a visible premium. Its absence suggests that options are cheap relative to the calendar, even allowing for an estimate that tends to run low. This is a view on the size of moves and not their direction. The skew favoured downside protection out to one year in the 30 November report, which fits hedging of yen strength. With no new directional information from options, the factor stays Neutral.",
+    "key_bilateral_metrics": [
+     "Estimated volatility at 99.7 days: 7.146%; at 190.7 days: 7.332% (30 December; estimates)",
+     "Three-month 25-delta risk reversal: -1.83 on 30 November 2026",
+     "Six-month 25-delta risk reversal: -1.72 on 30 November 2026"
+    ],
+    "what_is_priced": "The curve prices the spring as no more eventful than January. We think that understates the range of outcomes around 18 March and the French vote, without favouring either direction.",
+    "citations": [
+     45
+    ]
+   },
+   "horizon_split": "Neutral on both horizons at equal confidence. Options show steady demand for downside protection but no change in conviction, and volatility looks low for the events ahead.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "Estimated volatility near 7.1-7.3% across maturities is low for a calendar with central bank decisions, intervention risk and a French election. The true figures may be somewhat higher. Implied one-standard-deviation range on the 7.24% estimate: about 168.40-175.30 over four weeks (context for levels, not scored).",
+    "directional_expression": "A bearish view held through spot or forwards pays about 1.4% a year in carry. Defined-risk option structures suit it better, because the favourable outcomes are likely to be sudden and the cost of waiting is steady.",
+    "event_timing_consideration": "Short-dated positions should cover 6 and 22 January. For the strategic view, maturities beyond 11 April capture the French first round, which the volatility curve does not appear to price.",
+    "liquidity_note": "This is a liquid major cross in normal hours. Early January trading is thinner, and official yen buying can open gaps, so stops may fill poorly."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": "Reduced by 0.05 on both horizons: neither leg is the dollar, so US funding conditions reach this pair only indirectly and mostly cancel between the two currencies.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Dollar funding is orderly and affects both currencies in a similar way. The secured overnight rate was 4.20% on 30 December, only slightly above the rate the Federal Reserve pays on reserves. A US hike on 27 January is more than 85% priced and would raise the cost of dollars for European and Japanese borrowers alike. Japanese institutions are somewhat more exposed, since hedging dollar assets costs them nearly 3% a year, against roughly 1.6% implied by euro futures. That difference follows from interest rates and does not signal stress. The ECB's year-end dollar operation drew only USD 346.5m, which shows little shortage in Europe. The net effect on the cross is small.",
+    "key_bilateral_metrics": [
+     "Secured overnight financing rate: 4.20% on 30 December",
+     "Futures-implied cost against the dollar on 30 December: yen about 296bp a year, euro about 160bp",
+     "ECB year-end dollar operation: USD 346.5m allotted",
+     "Federal Reserve hike on 27 January: more than 85% priced on 31 December"
+    ],
+    "what_is_priced": "The January US hike is largely in the price for both legs. A surprise hold would weaken the dollar against the euro and the yen together, with an unclear effect on the cross.",
+    "citations": [
+     23,
+     52,
+     53
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "rates",
+    "bilateral_analysis": "The dollar's path matters here mainly through which currency responds more when US rates peak. The yen probably would, because its weakness in 2026 followed US two-year rates closely and high hedging costs have discouraged Japanese investors from buying yen protection. A peak would lower those costs over time. The euro would gain as well, since the dollar is widely held and the euro is heavily shorted. The timing is uncertain: Federal Reserve officials' December median still pointed to 4.6% for end-2027. A third consideration is the US debt limit, expected to bind in February, which would first ease and later tighten dollar funding. None of this gives the cross a reliable direction yet.",
+    "key_bilateral_metrics": [
+     "Federal Reserve median projection for end-2027: 4.6%, against a current midpoint of 4.125%",
+     "Dollar-yen's 60-session correlation with US two-year swap rates: 0.66 (mid-December)",
+     "Yen cost against the dollar implied by futures on 30 December: about 296bp a year"
+    ],
+    "what_is_priced": "Markets price further US tightening into spring. An earlier peak would probably help the yen slightly more than the euro, but we do not forecast one with enough confidence to score it.",
+    "citations": [
+     22,
+     54,
+     55
+    ]
+   },
+   "horizon_split": "Neutral on both horizons. The dollar affects both legs, and the difference between them becomes useful only when there is clearer evidence that US rates have peaked.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "default_weight": 0.1,
+     "applied_weight": 0.12,
+     "reason": "Tactical: The cross is moderately sensitive to global risk appetite."
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "default_weight": 0.05,
+     "applied_weight": 0.08,
+     "reason": "Tactical: Official yen buying is a live and one-sided risk in January."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.11,
+     "applied_weight": 0.06,
+     "reason": "Tactical: Neither leg is the dollar, so funding conditions mostly cancel."
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "default_weight": 0.06,
+     "applied_weight": 0.08,
+     "reason": "Strategic: Large Japanese holdings of French bonds link the two currencies directly."
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "default_weight": 0.05,
+     "applied_weight": 0.08,
+     "reason": "Strategic: The French presidential election affects only the euro side of the pair."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.12,
+     "applied_weight": 0.07,
+     "reason": "Strategic: Neither leg is the dollar, so funding conditions mostly cancel."
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Bearish",
+   "conviction": 1,
+   "overall_confidence": 50,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.24,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.18,
+     "weighted_contribution": -0.09
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.12,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.1,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 48,
+     "conf_adj_score": -0.48,
+     "weight": 0.08,
+     "weighted_contribution": -0.0384
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 54,
+     "conf_adj_score": 0,
+     "weight": 0.04,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.1284,
+   "score_interpretation": "A score of -0.1284 is Bearish for the pair, but only just beyond the -0.10 threshold. Two factors supply all of it and eight are Neutral. Inflation and growth alone contribute -0.09, so the stance depends heavily on January's data. With default weights the score would be -0.114, so the weight changes do not decide the outcome. If the euro-area inflation print on 6 January removes the inflation signal, the score falls to about -0.04 and the stance becomes Neutral.",
+   "rationale": "The four-week view is Bearish for EUR/JPY at the lowest conviction, resting on incoming data and event risk. At the applied weights, policy and rates (0.24) and inflation and growth (0.18) matter most, and only the second has a direction. The score of -0.1284 is a lean and not a strong call. Our standalone views are negative on both currencies, but each reflects dollar strength and a Federal Reserve expected to hike on 27 January. That pressure falls on both legs and largely cancels in the cross. What remains is a difference in data: inflation is falling in the euro area and rising in Japan. Spain's December figure came after the latest reported pricing of a 50% chance of an ECB hike on 18 March. A euro-area print of 3.3-3.5% on 6 January would probably lower that probability. The second driver is the risk that Tokyo buys yen, which we put at 30% by the end of January. Several things argue against more conviction. Holds from the Bank of Japan on 22 January and the ECB on 4 February are already priced, carry pays holders of the pair, and speculative euro shorts are at a five-year extreme. Oil is a further threat, because renewed conflict with Iran would normally hurt the yen more than the euro. The likeliest course is a slow drift lower with limited follow-through, interrupted by sharp moves if Tokyo acts. Dates to watch are 6 January for euro-area inflation, 21 January for the ECB account, 22 January for the Bank of Japan and Japanese CPI, and 27 January for the Federal Reserve. Conviction would rise if euro-area inflation came in at 3.3% or lower and the Bank of Japan's new forecasts pointed to a March hike. It would disappear if inflation held at 3.7% or above.",
+   "g10_relative_ranking": "Among short-euro positions over four weeks, EUR/JPY ranks behind EUR/USD and EUR/GBP. Those shorts earn carry and face central banks priced to hike soon, whereas a short here pays about 125bp a year. It ranks ahead of short EUR/AUD and EUR/SEK, where the other central bank is leaning towards cuts or a long hold. Among long-yen positions it is cleaner than selling USD/JPY, which runs directly into the expected US hike.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/JPY 170.50",
+     "timeframe": "By 2027-01-29 (four weeks)",
+     "conditions": [
+      "Euro-area inflation prints 3.3-3.5% on 6 January",
+      "The Bank of Japan holds on 22 January and keeps a March hike open",
+      "Tokyo limits itself to warnings with USD/JPY below 164",
+      "Brent holds USD 80-95"
+     ],
+     "path": "A rebound towards 172.34-173.39 in the first week is likely as year-end flows clear. An inflation reading in our range on 6 January should return the pair to 171.50 by mid-month. The Bank of Japan decision on 22 January is the next push, and 170.50 by 29 January is only 133 pips from spot, about one and a half normal days. We expect the round number at 170.00 to slow the fall."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/JPY 174.50",
+     "conditions": [
+      "Inflation prints 3.7% or more and March ECB pricing rises above 70%",
+      "Or Brent passes USD 100 and Tokyo tolerates USD/JPY above 164"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/JPY 168.00",
+     "conditions": [
+      "Official yen buying, or a Bank of Japan hike on 22 January",
+      "Inflation at or below 3.2% removes most of the March ECB hike"
+     ]
+    }
+   },
+   "path_expectation": "Spot starts at a 52-week closing low with little tested support beneath it, so a rebound towards 172.34-173.39 in the first week is likely as year-end flows clear. The 6 January print decides whether that rebound fades. A reading in our range should return the pair to 171.50 by mid-month. The Bank of Japan decision on 22 January is the next push, and 170.50 by 29 January is only 133 pips from spot, about one and a half normal days. We expect the round number at 170.00 to slow the fall. Realised volatility should stay near 5-6% unless Tokyo acts, in which case most of the move would come in one or two sessions. The downside case, also dated to 2027-01-29 like the upside case, assumes a fall of about 2.2%, less than the 3.5% of 30 July-3 August, because yen shorts are far smaller now. Its probability is below our 30% for official action because a rate check alone may not move the cross that far.",
+   "conviction_ladder": {
+    "current": 1,
+    "increase_conditions": [
+     "Increase to 2 if: euro-area inflation is 3.3% or lower on 6 January; and the Bank of Japan's forecasts on 22 January, excluding the food-tax cut, are revised up; and March ECB hike pricing falls below 40%.",
+     "Increase to 3 if: the conditions for 2 are met and Tokyo intervenes or the Bank of Japan hikes on 22 January."
+    ],
+    "decrease_conditions": [
+     "Move to Neutral if: euro-area inflation is 3.7% or more on 6 January.",
+     "Move to Neutral if: the exit rule is met, which is two consecutive daily closes above 173.60."
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+133 pips / +0.77% from spot before carry. To 170.50 after 18 pips of carry: 115 pips (0.67%) from 171.83, or 192 pips (1.11%) from 172.60.",
+    "downside_case_loss": "-267 pips / -1.55% from spot to 174.50 without an exit (adverse case for a short). Loss at 173.60 after 18 pips of carry: 195 pips (1.13%) from 171.83, or 118 pips (0.68%) from 172.60.",
+    "risk_reward_ratio": "0.6 to 1 from 171.83; 1.6 to 1 from 172.60",
+    "expected_value": "From spot: (0.50 × 133) + (0.25 × 383) - (0.25 × 267) - 18 = about +78 pips (0.45%)",
+    "asymmetry_assessment": "The expected value is positive only because the downside case is large. The likeliest outcome does not pay for its risk at 171.83, which is why the plan waits for a better price."
+   }
+  },
+  "strategic": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 48,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": -1,
+     "confidence": 42,
+     "conf_adj_score": -0.42,
+     "weight": 0.24,
+     "weighted_contribution": -0.1008
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0,
+     "weight": 0.1,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": -1,
+     "confidence": 45,
+     "conf_adj_score": -0.45,
+     "weight": 0.08,
+     "weighted_contribution": -0.036
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 47,
+     "conf_adj_score": -0.47,
+     "weight": 0.16,
+     "weighted_contribution": -0.0752
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0,
+     "weight": 0.12,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.08,
+     "weighted_contribution": -0.0432
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.03,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.2552,
+   "score_interpretation": "A score of -0.2552 is moderately Bearish for the pair. Four factors point down, six are Neutral and none points up. Breadth does more work than depth: three of the four carry confidence below 50, and only event risk is above it. Without the policy-rate factor the score would still be about -0.15, so the view does not depend on the small rate edge. With default weights it would be -0.23.",
+   "rationale": "The one-to-six-month view is Bearish for EUR/JPY at conviction 2. Policy and rates (0.24) and the external balance (0.16) carry the most weight and both lean towards the yen. The score of -0.2552 comes from several modest arguments pointing the same way and not from one strong one. Rates contribute most, but much of the expected narrowing is priced, and our edge is only 5-7bp on the ECB's peak plus an earlier Japanese hike. The external balance is sturdier, with a surplus of 4.8% of GDP in Japan against 1.4% and falling in the euro area. French politics supplies the timing. The election on 11 and 25 April affects only the euro, and the leading candidate is ahead in every run-off tested. It also touches a link specific to this pair, because Japanese investors hold about JPY23trn of French bonds and may hedge or sell some before the vote. Our standalone euro view is Bearish and our yen view is Neutral with a negative tilt that comes largely from the dollar, so the cross is clearer than either currency alone. Bank forecasts cluster slightly above the current rate for end-March. We differ because we see little election premium in the currency and expect a lower ECB peak. The likeliest course is a gradual fall that gathers pace from early March into the French first round, followed by a partial recovery if a mainstream candidate wins. Key dates are 4 February for the ECB, 18 March when both banks decide, 11 and 25 April for France, 28 April for the Bank of Japan and 29 April for the ECB. Conviction is not higher because carry costs about 1.25-1.4% a year, the rate edge is thin, and an oil shock would hurt Japan more. It is not lower because four independent arguments agree and none points the other way.",
+   "g10_relative_ranking": "Among short-euro positions over this horizon, EUR/JPY ranks near the top, alongside EUR/CHF as a hedge for the French election. It costs 125bp a year to hold, against 275bp for EUR/CHF. EUR/USD pays carry and ranks ahead on that measure, but depends more on the Federal Reserve. Among long-yen positions it is preferable to selling USD/JPY, where the carry cost is about twice as large.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/JPY 167.50",
+     "timeframe": "By 2027-04-09 (about three months, the last close before the French first round)",
+     "conditions": [
+      "The ECB does not hike on 18 March",
+      "The Bank of Japan hikes on 18 March or clearly signals 28 April",
+      "The French-German spread widens to 165-175bp",
+      "Brent averages USD 80-92"
+     ],
+     "path": "A slow drift in a 169.50-173.50 range through February while both central banks wait, then a faster fall from around the 5 March sponsorship deadline through the 18 March decisions to the first round, taking the pair through the rising 200-week average, which would be near 170.20 by early April. Beyond the vote we expect a partial recovery to 168.50 by 2027-06-30. A mainstream win would lift the pair further than that, and a result hostile to fiscal consolidation would leave it near the downside case."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/JPY 176.00",
+     "conditions": [
+      "The ECB hikes on 18 March while Japan holds",
+      "Or a single centre-right candidate leads Le Pen in run-off polls and the French spread falls below 120bp"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/JPY 164.50",
+     "conditions": [
+      "Polls point to a Le Pen-Melenchon run-off with the spread above 200bp",
+      "Or an equity fall led by technology shares pulls US yields lower",
+      "Japan hikes on 18 March"
+     ]
+    }
+   },
+   "path_expectation": "We expect three phases. The first, through February, is a slow drift in a 169.50-173.50 range while both central banks wait. The second starts around the 5 March sponsorship deadline, when the candidate list is fixed and the election discount begins to build, and runs through the 18 March decisions to the first round. That phase should take the pair through the rising 200-week average, which would be near 170.20 by early April, and a weekly close below it would bring in trend-following sellers. Rebounds of 150-250 pips are normal within this decline, and those that stall below 173.39 fit the view. The third phase is a partial recovery after 25 April if the result is benign. Volatility should rise from March. The upside and downside cases are also dated to 2027-04-09 (about three months).",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if: the French-German spread closes above 165bp before 5 March; or the Bank of Japan hikes on 18 March and the ECB does not.",
+     "Increase to 4 if: both conditions for 3 are met and the pair posts a weekly close below its 200-week average."
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if: March ECB hike pricing rises above 70% while Japanese pricing for April slips; or the French spread closes below 120bp for ten sessions.",
+     "Move to Neutral if: the ECB hikes on 18 March without Japan; or the exit rule is met, which is two consecutive daily closes above 175.40."
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+433 pips / +2.5% from spot before carry. To 167.50 after 63 pips of carry: 370 pips (2.15%) from 171.83, or 467 pips (2.70%) from 172.80.",
+    "downside_case_loss": "-417 pips / -2.4% from spot to 176.00 (adverse case for a short). Loss at 175.40 after 63 pips of carry: 420 pips (2.44%) from 171.83, or 323 pips (1.87%) from 172.80.",
+    "risk_reward_ratio": "0.9 to 1 from 171.83; 1.4 to 1 from 172.80",
+    "expected_value": "From spot: (0.50 × 433) + (0.25 × 733) - (0.25 × 417) - 63 = about +232 pips (1.35%)",
+    "asymmetry_assessment": "Favourable in expectation, because the adverse case is no larger than the base case and a French shock extends the fall. Carry takes about 15% of the base payoff."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "Consensus as published by MUFG (December): 173.00 end-March 2027, 173.00 end-June, 174.00 end-September, 173.50 end-December. MUFG (December): 170.60, 171.60, 172.50, 174.80. ING (15 December): 172, 176, 178, 180.",
+   "bank_consensus_forecast_source": "MUFG Research, Monthly Foreign Exchange Outlook, December 2026 (published consensus and MUFG's own forecasts) [56]; ING Think forecasts, FX table updated 15 December 2026 [57]",
+   "our_tactical_view": "Bearish, conviction 1: 170.50 by 29 January 2027",
+   "our_strategic_view": "Bearish, conviction 2: 168.00 at end-March, 167.50 by 9 April, 168.50 at end-June 2027; end-September and end-December not forecast",
+   "divergence_direction": "Below consensus, and closest to MUFG's path for the first quarter. Consensus for end-March stands about 0.7% above the 31 December rate, while we expect the pair to be below that rate. We are not alone on direction: a move to roughly 170 during 2027 was Citi's call in early October, with European market stress as the accelerator [63]. Even ING, whose year-end number is the highest here, judged in November that the larger risk lay on the downside [22].",
+   "divergence_magnitude": "Our end-March figure is 500 pips (2.9%) below consensus and 260 pips below MUFG",
+   "why_we_differ": "We put more weight on French political risk and on the external balance. Most forecasts assume the euro recovers as the year goes on, and ING's path rises by about 2% in the second quarter, when France votes. We think the election discount is likely to build first, because the front-runner leads every run-off tested and option volatility shows no premium for the period. We also expect the ECB to peak slightly below market pricing. The consensus figures date from early December and may not reflect the latest inflation data. The bond market has started to move our way. Passing the French budget on 18 December brought no relief: the spread over Germany was about 134bp that day and 145bp by 30 December [44][64].",
+   "payoff_if_right": "The pair falls while consensus expects a small rise, and the move is likely to come mostly between early March and mid-April.",
+   "risk_if_wrong": "A mainstream French front-runner, or an ECB hike on 18 March without one from Japan, would lift the pair towards consensus while a short position pays carry. At 173.00 a short from 171.83 would lose 117 pips plus about 58 pips of carry by end-March."
+  },
+  "cross_horizon_consistency": {
+   "aligned": true,
+   "tactical_stance": "Bearish",
+   "strategic_stance": "Bearish",
+   "explanation": "Both horizons are Bearish, but for different reasons. January's lean comes from diverging inflation data and the risk of official yen buying. The longer view rests on the external balance, a slightly lower ECB peak, Japanese bond flows and the French election. Event risk is the only factor that is Bearish on both. The strategic view would survive a neutral January.",
+   "inflection_point": "The period from the 18 March decisions to the French run-off on 25 April, after which a mainstream win would remove much of the case.",
+   "trading_implication": "Keep January exposure small and treat the 6 January inflation print as the first test. Build the larger position towards early March, and reassess it before the 25 April run-off. If the tactical position is stopped out by two consecutive daily closes above 173.60, the strategic view still stands until two consecutive daily closes above 175.40. Tactical trade plan: sell at 172.60, inside the 172.34-173.39 resistance band, with no position at 171.83; exit if wrong on two consecutive daily closes above 173.60; target 170.50; expiry 2027-01-29, cancelling the order if unfilled or if euro-area inflation prints 3.7% or more on 6 January; risk 0.25% of capital, a notional of about 0.4 times capital. The tactical exit level sits above both the resistance band and the 28 December closing high of 173.58, 1.9 average days from spot. It is deliberately tighter than the strategic exit, because a conviction-1 view does not justify a wider loss. A sudden official move in the yen would help this position, so the gap risk comes from euro-area data and oil. Strategic trade plan: sell at 172.80, half after the 6 January print if it is 3.5% or lower, half from 1 March as the election approaches; exit if wrong on two consecutive daily closes above 175.40; target 167.50; halve any open position by 9 April, before the first round, and close the rest by 23 April unless the run-off is Le Pen against Melenchon; risk 0.50% of capital, a notional of about 0.3 times capital, with no more than 0.75% at risk across both horizons. The strategic exit level sits above the 50-day average of 174.79 and the 9 December closing high of 175.35, 3.9 average days from spot. Two closes above it would break the run of lower highs that has held since July."
+  },
+  "forward_vs_spot": {
+   "current_spot": 171.83,
+   "forward_1m": "171.64 (-19 pips, -0.11%); our expected rate 170.50, edge -114 pips",
+   "forward_3m": "171.25 (-58 pips, -0.34%)",
+   "forward_6m": "170.66 (-117 pips, -0.68%)",
+   "expected_rate_3m": "168.00",
+   "expected_rate_6m": "168.50",
+   "edge_3m": "-325 pips (expected minus forward). The forwards already imply a slightly lower euro, which is the carry a short position pays. Our expected rate is below the forward at every tenor, and the edge is largest at three months, just before the French first round.",
+   "edge_6m": "-216 pips (expected minus forward). The edge shrinks by six months because we expect part of the election discount to unwind while carry keeps accumulating."
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-06",
+   "event": "Euro-area flash HICP for December",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "We expect 3.3-3.5% after 3.7% in November, following Spain's sharp slowdown. A print in that range would reduce the chance of an ECB hike on 18 March and lower German short-dated yields, which weakens the euro against a yen whose central bank is still tightening. A reading of 3.7% or more would remove most of the tactical case.",
+   "priced_in": "Partially",
+   "citations": [
+    6,
+    10,
+    11
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "event": "ECB account of the December meeting",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The ECB has not disclosed how the December vote split. Evidence of several members opposing the hike would weaken expectations for 18 March and push the pair lower. Evidence that members wanted to do more would do the opposite. It arrives a day before the Bank of Japan decision, so the two could reinforce each other.",
+   "priced_in": "Not priced",
+   "citations": [
+    36
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "event": "Bank of Japan decision with Outlook Report; Japan national CPI for December",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "A hold is widely expected, so the information lies in the new forecasts and in comments on the exchange rate. Higher inflation forecasts excluding the April food-tax cut would support a hike on 18 March and strengthen the yen. A surprise hike would be a large shock for the pair. Cautious language focused on the tax cut is the main risk to this view.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    3,
+    37
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Federal Reserve decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Both",
+   "rationale": "A hike is more than 85% priced and would weigh on the euro and the yen together, so the first effect on the cross should be small. The indirect effect matters more: a hike that pushes the yen lower against the dollar raises the chance of official yen buying, which would pull EUR/JPY down. A surprise hold would lift both currencies.",
+   "priced_in": "Fully",
+   "citations": [
+    23,
+    40
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "event": "ECB decision, President Lagarde's last meeting",
+   "expected_impact": "Neutral",
+   "which_leg_affected": "Base",
+   "rationale": "A hold at 2.75% is expected, and a departing president is unlikely to commit her successor. The pair would move only if the statement clearly favours or rules out a hike on 18 March. January's euro-area inflation flash, due on 2 February, will shape the tone and may matter more than the decision itself.",
+   "priced_in": "Fully",
+   "citations": [
+    4,
+    9
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "event": "Japan fourth-quarter GDP, first estimate",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Japan's economy shrank 0.2% in the third quarter. A second contraction would give cautious board members a reason to delay the next hike beyond 18 March, which would weaken the yen and lift the pair. A rebound, which most forecasters expect, would keep a March hike in play and support the Bearish view.",
+   "priced_in": "Partially",
+   "citations": [
+    16
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "event": "Fitch review of France, expected by end-February (exact date not confirmed)",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Fitch rates France A+ with a negative outlook. A downgrade during the campaign would widen French bond spreads and could prompt Japanese holders of French debt to cut or hedge their exposure, which would mean selling euros for yen. An affirmation would bring only modest relief, because the election is still ahead.",
+   "priced_in": "Partially",
+   "citations": [
+    26,
+    49
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "event": "French presidential sponsorship deadline",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The deadline settles who can stand. A single strong centre-right candidate would reduce the risk of a run-off between the two extremes and lift the euro. A crowded centre would raise that risk and widen French spreads. This is the point from which we expect the election discount in the pair to build.",
+   "priced_in": "Not priced",
+   "citations": [
+    42,
+    43
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "ECB and Bank of Japan decisions on the same day",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Both",
+   "rationale": "This is the most important scheduled date for the pair. A Japanese hike beside an ECB hold would cut the policy gap from 125bp to 100bp in one day. An ECB hike with no move from Japan would widen it to 150bp and contradict our view. If both hike, the gap is unchanged and guidance decides the reaction.",
+   "priced_in": "Partially",
+   "citations": [
+    6,
+    8
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "event": "French presidential election, first round",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "December polling had Le Pen first and Melenchon second. A run-off between them would be the worst outcome for French bonds and probably for the euro, with the yen and the Swiss franc the likely beneficiaries. We expect caution before the vote to weigh on the pair, and estimated option volatility shows no extra premium for it.",
+   "priced_in": "Partially",
+   "citations": [
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "event": "French presidential election, run-off",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "This is close to a two-way outcome for the euro. Victory for a mainstream candidate would remove much of the political discount and could lift the pair quickly, ending the main strategic argument. Victory for a candidate opposed to fiscal consolidation would widen French spreads and extend the fall. Exposure should be reviewed before the vote.",
+   "priced_in": "Not priced",
+   "citations": [
+    42,
+    43
+   ]
+  },
+  {
+   "date": "2027-04-28",
+   "event": "Bank of Japan decision with Outlook Report",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "This is the fallback date for a hike to 1.75% if the Bank does not move on 18 March. It will have the spring wage results and new forecasts in hand. A hike that is already expected would do little by itself, so the reaction depends on whether the Bank signals a further move before two hawkish members leave in July.",
+   "priced_in": "Partially",
+   "citations": [
+    7,
+    8
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "event": "ECB decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The meeting falls four days after the French run-off. If French bonds are under stress, attention will turn to ECB support for the market, which would probably weaken the euro. If the vote passes calmly, the focus returns to whether a last hike is needed by June, which would be modestly supportive.",
+   "priced_in": "Partially",
+   "citations": [
+    38,
+    42
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "Euro-area flash inflation on 6 January prints 3.7% or more",
+   "new_stance": "Tactical Neutral",
+   "mechanism": "The inflation contrast with Japan supplies -0.09 of the -0.1284 score and record euro shorts would cover with no matching yen short to squeeze.",
+   "monitor_indicator": "Eurostat flash HICP, 3.7% headline",
+   "monitor_frequency": "Once, 6 January",
+   "probability_pct": 20
+  },
+  {
+   "condition": "The pair posts two consecutive daily closes above 173.60",
+   "new_stance": "Tactical Neutral",
+   "mechanism": "It would clear the 172.34-173.39 resistance band and the 28 December high, showing that buyers absorbed the late-December fall.",
+   "monitor_indicator": "EUR/JPY daily close, 173.60",
+   "monitor_frequency": "Daily",
+   "probability_pct": 30
+  },
+  {
+   "condition": "The pair posts two consecutive daily closes above 175.40",
+   "new_stance": "Strategic Neutral",
+   "mechanism": "It would clear the 50-day average and the 9 December high, ending the run of lower highs since July.",
+   "monitor_indicator": "EUR/JPY daily close, 175.40",
+   "monitor_frequency": "Daily",
+   "probability_pct": 30
+  },
+  {
+   "condition": "The ECB hikes on 18 March and the Bank of Japan does not",
+   "new_stance": "Strategic Neutral",
+   "mechanism": "The policy gap would widen to 150bp, reversing the largest contribution to the score and raising the carry cost of a short.",
+   "monitor_indicator": "Both policy statements, gap of 150bp",
+   "monitor_frequency": "Once, 18 March",
+   "probability_pct": 20
+  },
+  {
+   "condition": "The French-German ten-year spread closes below 120bp for ten sessions and two polls show Le Pen below 50% in the run-off",
+   "new_stance": "Strategic Neutral",
+   "mechanism": "The election discount and the reason for Japanese holders to hedge French debt would both fade.",
+   "monitor_indicator": "Ten-year spread and run-off polls",
+   "monitor_frequency": "Daily for the spread, weekly for polls",
+   "probability_pct": 20
+  },
+  {
+   "condition": "Brent trades above USD 110 for two weeks",
+   "new_stance": "Strategic Neutral",
+   "mechanism": "Japan's import bill rises by more than the euro area's, cancelling the external-balance argument, unless European gas rises even faster.",
+   "monitor_indicator": "Brent, USD 110",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The Bank of Japan uses the food-tax cut on 22 January to signal a pause and a hike by 28 April falls below 50% in market pricing",
+   "new_stance": "Strategic conviction to 1",
+   "mechanism": "An earlier Japanese hike is half of our rate edge.",
+   "monitor_indicator": "Outlook Report and overnight swap pricing, 50%",
+   "monitor_frequency": "Once on 22 January, then weekly",
+   "probability_pct": 20
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "Market-implied probability of an ECB hike on 18 March",
+   "current_level": "about 50% (28 December 2026)",
+   "confirms_if": "below 40% after the 6 January inflation print",
+   "invalidates_if": "above 70%",
+   "bilateral_importance": "Japan decides on the same day, so this probability and the Japanese one together set the policy gap for the spring",
+   "source": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "German minus Japanese two-year yield",
+   "current_level": "about 113bp, 3.07% against 1.94% (31 December 2026)",
+   "confirms_if": "below 100bp",
+   "invalidates_if": "above 130bp",
+   "bilateral_importance": "It removes the US rate story that dominates each currency alone and isolates the gap this pair trades on",
+   "source": "https://tradingeconomics.com/germany/government-bond-yield",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "French-German ten-year spread",
+   "current_level": "145bp (30 December 2026)",
+   "confirms_if": "above 165bp before 5 March",
+   "invalidates_if": "below 120bp for ten sessions",
+   "bilateral_importance": "Japanese investors hold about JPY23trn of French bonds, so stress in France can become yen buying as well as euro selling",
+   "source": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "USD/JPY and official yen buying",
+   "current_level": "162.95 (31 December 2026); no operation recorded from 4 August to 28 December",
+   "confirms_if": "a fall of 250 pips or more in one session from above 163",
+   "invalidates_if": "a weekly close above 165 with no official response",
+   "bilateral_importance": "Intervention aimed at the dollar lifts the yen against the euro too, and took this pair down 3.5% in three sessions last summer",
+   "source": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/foreign_exchange_intervention_operations.csv",
+   "frequency": "Daily by price; monthly for official data"
+  },
+  {
+   "indicator": "Japanese net transactions in French and German government bonds",
+   "current_level": "net seller of French debt and a JPY687bn buyer of German debt in October 2026 (published 8 December; the latest month we found)",
+   "confirms_if": "French sales continue without matching purchases elsewhere in the euro area",
+   "invalidates_if": "purchases of German and Italian debt fully offset French sales for a further two months",
+   "bilateral_importance": "This separates money leaving the euro from money moving within it, which decides whether the flow argument holds",
+   "source": "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
+   "frequency": "Monthly"
+  },
+  {
+   "indicator": "Asset managers' net euro futures position",
+   "current_level": "+238,972 contracts (28 December 2026)",
+   "confirms_if": "below 200,000",
+   "invalidates_if": "above 270,000",
+   "bilateral_importance": "Real money is long the euro and short the yen, so a reduction would push both legs in our direction",
+   "source": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "Brent crude",
+   "current_level": "USD 90.33 (31 December 2026)",
+   "confirms_if": "below USD 80",
+   "invalidates_if": "above USD 110 for two weeks",
+   "bilateral_importance": "Both economies import oil, but the yen reacts more, so oil works against a short in this pair",
+   "source": "https://bdnews24.com/business/vffw7a1k3j",
+   "frequency": "Daily"
+  }
+ ],
+ "assumptions": [
+  "Price data: Recent price action uses 130 weekday sessions from 2026-07-03 to 2026-12-31. Moving averages and daily statistics draw on 4,964 weekday sessions from 2007-12-24 to 2026-12-31, and no weekend prices are included. Support and resistance zones also use 1,019 weekly and 504 monthly observations. The monthly count is longer than the daily history, so it must come from an earlier starting point.",
+  "Spot: 171.83036 at the 31 December 2026 close, one day before the valuation date. Every level, distance and percentage is measured from it. No view here rests on how EUR/JPY has recently traded, and chart commentary on the pair found during research informs levels only.",
+  "Averages and zones: Moving averages are simple averages of trading-day closes. Zone distances are measured to the middle of each band.",
+  "Horizons and probabilities: Strategic means one to six months. Probabilities for central bank moves, intervention, Iran, the French spread and each scenario are our judgements unless a source is named.",
+  "Volatility: Three-month volatility of 7.146% is an estimate built from euro and yen options and realised correlation, because we have no listed option on this cross. It is measured at 99.7 days. The method tends to understate volatility, so the true carry-to-volatility ratio is probably lower than 0.175.",
+  "Option quotes: The latest dated option skew and direct volatility quotes we found for EUR/JPY are from 30 November 2026. They are context only and carry no directional weight.",
+  "Carry and forwards: The 135.9bp futures roll includes the cross-currency basis as well as the interest gap. The carry ratio uses the 125bp policy gap. Forward points apply the roll at a flat rate. No quote for the EUR/JPY cross-currency basis was found.",
+  "Bond yields: The ten-year yield series with official monthly averages showed 3.30% for Germany and 2.64% for Japan in November, a gap of 66bp. The text uses year-end market quotes, which give about 50bp [5][59].",
+  "ECB pricing: Sources differ by date: about 60% for March was reported on 24 December and about 50% on 28 December. We use the later figure. The forward-implied ECB peak dates from 17 December, before that decision, and is older than we would like [58].",
+  "Bank of Japan pricing: This comes from a rate-probability service dated 30 December. We could not confirm it against an exchange or dealer quote.",
+  "Japanese bond flows: The estimate of Japanese holdings of French bonds refers to July 2026, and the cumulative transaction data run to early October. The latest monthly figures cover October. The Mizuho view on a 200bp threshold was seen only in a republished report and is unconfirmed.",
+  "Inflation forecast: No published consensus for the 6 January euro-area inflation figure was found. Our 3.3-3.5% range is our own estimate.",
+  "Bilateral trade: Figures are IMF data for 2025. Partner reports differ: Japan reports imports of USD 73.9bn from the euro area and exports of USD 57.5bn to it, a larger deficit than the euro-area data imply.",
+  "Dates: The Fitch review date and the timing of Japan's first spring wage tally are inferred from past practice and are not confirmed.",
+  "Weights: Three weights were changed on each horizon, none by more than 0.05. Both stances would be the same with default weights.",
+  "Formatting note: The report does not state dossier dates, so both are set to the valuation date. Support and resistance levels are the midpoints of the report's zones. CFTC and implied-volatility percentiles are null because the report gives no numeric percentile."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "Statement on Monetary Policy, 18 December 2026",
+   "publisher": "Bank of Japan",
+   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 2,
+   "title": "Monetary policy statement and press conference, 17 December 2026",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 3,
+   "title": "Bank of Japan interest rate forecast, as of 30 December 2026",
+   "publisher": "BlueGamma",
+   "url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-japan-interest-rate-forecast",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 4,
+   "title": "ECB monetary policy decisions, 17 December 2026 (press release copy)",
+   "publisher": "Banca d'Italia",
+   "url": "https://www.bancaditalia.it/media/bce-comunicati/documenti/2026/ecb-mp261217-en.pdf?language_id=1",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 5,
+   "title": "Japan government bond yields",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/japan/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "Euro zone yields hold steady, all eyes on fallout from U.S. strikes on Cuba (Reuters, 28 December 2026)",
+   "publisher": "BNN Bloomberg (Reuters)",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 7,
+   "title": "BOJ to raise rates in December and twice more to reach 2% next year (Reuters poll, 9 December 2026)",
+   "publisher": "WTVB (Reuters)",
+   "url": "https://wtvbam.com/2026/12/09/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 8,
+   "title": "BOJ rate hikes won't stop at 1.75%, says Daiwa: March next, then 2%",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/central-banks/boj-rate-hikes-won-t-stop-at-1-75-says-daiwa-march-next-then-2/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 9,
+   "title": "ECB likely to pause rate hikes at next meeting, Stournaras says (Reuters, 24 December 2026)",
+   "publisher": "WTVB (Reuters)",
+   "url": "https://wtvbam.com/2026/12/24/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 10,
+   "title": "Annual inflation down to 3.7% in the euro area, November 2026 (final)",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 11,
+   "title": "Flash estimate of the Consumer Price Index, December 2026",
+   "publisher": "Instituto Nacional de Estadistica",
+   "url": "https://ine.es/dyngs/Prensa/en/adIPC1226.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 12,
+   "title": "Euro zone growth slows to six-month low in December (Reuters, 16 December 2026)",
+   "publisher": "Euronext Live (Reuters)",
+   "url": "https://live.euronext.com/en/financial-news/euro-zone-growth-slows-six-month-low-december-new-orders-confidence-improve-pmi",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 13,
+   "title": "National Consumer Price Index, November 2026 (Japanese)",
+   "publisher": "Statistics Bureau of Japan",
+   "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/zenkoku.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 14,
+   "title": "Tokyo Consumer Price Index, December 2026 (Japanese)",
+   "publisher": "Statistics Bureau of Japan",
+   "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 15,
+   "title": "Tankan, December 2026",
+   "publisher": "Bank of Japan",
+   "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 16,
+   "title": "Japan's Q3 GDP contracts more than initially estimated on weak exports (Reuters, 8 December 2026)",
+   "publisher": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/08/japan039s-q3-gdp-contracts-more-than-initially-estimated-on-weak-exports",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "title": "GDP and employment, third quarter of 2026",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 18,
+   "title": "Eurosystem staff macroeconomic projections for the euro area, December 2026",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 19,
+   "title": "Japan passes two-year food tax cut (Reuters, 14 December 2026)",
+   "publisher": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/news/world/2026/12/14/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 20,
+   "title": "Outlook for Economic Activity and Prices, October 2026",
+   "publisher": "Bank of Japan",
+   "url": "https://www.boj.or.jp/en/mopo/outlook/gor2610a.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 21,
+   "title": "CBOE Volatility Index (VIXCLS)",
+   "publisher": "FRED, Federal Reserve Bank of St. Louis",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2025-12-20&coed=2026-12-31",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 22,
+   "title": "G10 FX Outlook 2027: It's hard to look beyond the Fed",
+   "publisher": "ING Think",
+   "url": "https://think.ing.com/articles/g10-fx-outlook-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 23,
+   "title": "Stock market live updates, 31 December 2026",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 24,
+   "title": "Traders in Financial Futures, futures only, Chicago Mercantile Exchange",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 25,
+   "title": "Traders in Financial Futures, futures only, historical data",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 26,
+   "title": "French Bonds at Risk of More Japanese Selling on Outsized Stake (5 October 2026)",
+   "publisher": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-10-05/french-bonds-at-risk-of-more-japanese-selling-on-outsized-stake",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 27,
+   "title": "Euro area monthly balance of payments, October 2026 (ECB press release copy)",
+   "publisher": "Banque de France",
+   "url": "https://www.banque-france.fr/system/files/2026-12/ecb-press-release_20261218_Euro-area-monthly-balance-of-payments-October-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 28,
+   "title": "FX Daily Snapshot, 2 October 2026",
+   "publisher": "MUFG Research",
+   "url": "https://mufgresearch.com/fx/fx-daily-snapshot-02-october-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 29,
+   "title": "Euro area international trade in goods, October 2026",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/6-16122026-ap",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 30,
+   "title": "Value of Exports and Imports, November 2026",
+   "publisher": "Japan Customs",
+   "url": "https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026115e.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 31,
+   "title": "Oil surges 7% as Trump weighs resuming Iran strikes (1 January 2027)",
+   "publisher": "bdnews24",
+   "url": "https://bdnews24.com/business/vffw7a1k3j",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 32,
+   "title": "EU gas storage tracker, winter 2026",
+   "publisher": "Voltstack",
+   "url": "https://voltstack.energy/insights/eu-gas-storage-tracker-winter-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 33,
+   "title": "Balance of Payments, October 2026",
+   "publisher": "Ministry of Finance, Japan",
+   "url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/bp202610.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 34,
+   "title": "Oil prices jump 7% as Trump considers fresh strikes on Iran (1 January 2027)",
+   "publisher": "The Nation (Thailand)",
+   "url": "https://www.nationthailand.com/news/world/40075289",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 35,
+   "title": "Annual purchasing power parities and exchange rates",
+   "publisher": "OECD",
+   "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN10@DF_TABLE4,2.0/A.JPN...........?startPeriod=2023",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 36,
+   "title": "Monetary policy accounts (index and publication dates)",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/accounts/html/index.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 37,
+   "title": "Summary of Opinions, December 2026 meeting",
+   "publisher": "Bank of Japan",
+   "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 38,
+   "title": "Pablo Hernandez de Cos appointed President of the European Central Bank",
+   "publisher": "European External Action Service",
+   "url": "https://www.eeas.europa.eu/delegations/chile/pablo-hernandez-de-cos-appointed-president-european-central-bank_en",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 39,
+   "title": "Foreign exchange intervention operations",
+   "publisher": "Ministry of Finance, Japan",
+   "url": "https://www.mof.go.jp/english/policy/international_policy/reference/feio/foreign_exchange_intervention_operations.csv",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 40,
+   "title": "Explainer: Japan's yen intervention dilemma (Reuters, 16 December 2026)",
+   "publisher": "KFGO (Reuters)",
+   "url": "https://kfgo.com/2026/12/16/explainer-japans-yen-intervention-dilemma-when-to-act-and-will-it-work/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 41,
+   "title": "Yen nears 163 per dollar as markets weigh intervention risk (28 December 2026)",
+   "publisher": "The Nation (Thailand)",
+   "url": "https://www.nationthailand.com/business/economy/40075170",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 42,
+   "title": "Presidentielle 2027: calendrier, dates, candidats, vote",
+   "publisher": "Toute l'Europe",
+   "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 43,
+   "title": "Ifop-Fiducial presidential voting intentions, 14-16 December 2026",
+   "publisher": "Sud Radio (Ifop)",
+   "url": "https://www.sudradio.fr/wp-content/uploads/2026/12/123025-Resultats-detailles-sondage-presidentielle-16-dec-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 44,
+   "title": "OAT / Bund spread, 30 December 2026 (Banque de France and Bundesbank data)",
+   "publisher": "Ideal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 45,
+   "title": "FX Options Analytics: volatilities and risk reversals, 30 November 2026",
+   "publisher": "Saxo Bank",
+   "url": "https://fxowebtools.saxobank.com/otc.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 46,
+   "title": "Autumn 2026 Economic Forecast",
+   "publisher": "European Commission",
+   "url": "https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 47,
+   "title": "Japan's cabinet approves record budget (Reuters, 25 December 2026)",
+   "publisher": "Zawya (Reuters)",
+   "url": "https://www.zawya.com/en/economy/japans-cabinet-approves-record-budget-raising-sustainability-questions-3229309",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 48,
+   "title": "France's 2027 budget adopted after 14 no-confidence motions rejected (19 December 2026)",
+   "publisher": "Euronews",
+   "url": "https://euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 49,
+   "title": "Fitch revises France's outlook to negative, affirms at A+",
+   "publisher": "EconomyNext",
+   "url": "https://economynext.com/fitch-revises-frances-outlook-to-negative-affirms-at-a-288898/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 50,
+   "title": "S&P revises outlook on France to negative, affirms A+ (27 November 2026)",
+   "publisher": "Cbonds",
+   "url": "https://cbonds.com/news/4198251/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 51,
+   "title": "General government gross debt, Japan",
+   "publisher": "International Monetary Fund",
+   "url": "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/JPN",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 52,
+   "title": "Secured Overnight Financing Rate data",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/25.json",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 53,
+   "title": "US dollar liquidity-providing operation, settlement 17 December 2026",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/mopo/implement/omo/html/20260111.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 54,
+   "title": "FOMC Summary of Economic Projections, 9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 55,
+   "title": "USD/JPY 2027 outlook: all roads lead to the Fed (16 December 2026)",
+   "publisher": "StoneX",
+   "url": "https://www.stonex.com/en-gb/news-and-analysis/usd-jpy-2027-outlook-all-roads-lead-to-the-fed-2026-12-16/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 56,
+   "title": "Monthly Foreign Exchange Outlook, December 2026",
+   "publisher": "MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 57,
+   "title": "Forecasts (FX table updated 15 December 2026)",
+   "publisher": "ING Think",
+   "url": "https://think.ing.com/forecasts/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 58,
+   "title": "Markets price in two ECB hikes by March, easing after summer (Reuters, 17 December 2026)",
+   "publisher": "Yahoo Finance (Reuters)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/markets-price-two-ecb-hikes-081928813.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 59,
+   "title": "Germany government bond yields",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/germany/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 60,
+   "title": "Japan Investors Buy Most German Sovereign Bonds in 20 Months (8 December 2026)",
+   "publisher": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 61,
+   "title": "Mizuho: Japanese Investors to Sell French Government Bonds if Spread Exceeds 200 Basis Points (8 December 2026; republished, origin not confirmed)",
+   "publisher": "Longbridge",
+   "url": "https://longbridge.com/en/news/308103068",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 62,
+   "title": "FX Focus: From Energy Shock to Fiscal Shock: What's Hurting the EUR (7 October 2026)",
+   "publisher": "MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/fx-focus-from-energy-shock-to-fiscal-shock-whats-hurting-the-eur-7-october-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 63,
+   "title": "Citi sees limited upside for EUR/JPY amid intervention expectations (October 2026)",
+   "publisher": "Investing.com",
+   "url": "https://www.investing.com/news/forex-news/citi-sees-limited-upside-for-eurjpy-amid-intervention-expectations-93CH-4940266",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 64,
+   "title": "The OAT-Bund Spread Explained: France, Germany, and Sovereign Risk (updated 25 December 2026)",
+   "publisher": "CrossVol Research",
+   "url": "https://newsletter.crossvolresearch.com/p/the-oat-bund-spread-explained-france",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 65,
+   "title": "EUR/USD and EUR/JPY Forecast: The Euro Keeps Falling While FX Volatility Sleeps",
+   "publisher": "CrossVol Research",
+   "url": "https://newsletter.crossvolresearch.com/p/eur-usd-eur-jpy-forecast-euro-falling-fx-volatility",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 66,
+   "title": "Why the Euro Is Falling Against the Yen: French Stress Has Reached Dollar Funding",
+   "publisher": "CrossVol Research",
+   "url": "https://newsletter.crossvolresearch.com/p/why-is-the-euro-falling-eur-jpy-france-cross-currency-basis",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 67,
+   "title": "Japanese Yen Forecast 2027: Fed Hikes Could Push USD/JPY to 175",
+   "publisher": "FX Empire",
+   "url": "https://www.fxempire.com/forecasts/article/japanese-yen-forecast-2027-fed-hikes-could-push-usd-jpy-to-175-1655399",
+   "date_accessed": "2027-01-01"
+  }
+ ]
+}

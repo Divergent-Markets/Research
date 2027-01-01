@@ -1,0 +1,1857 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "EURSGD",
+  "base_currency": "EUR",
+  "quote_currency": "SGD",
+  "valuation_date": "2027-01-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "Not stated in the report",
+  "quote_dossier_date": "Not stated in the report"
+ },
+ "pair_convention": {
+  "spot_reference": "EUR/SGD 1.37523",
+  "spot_explanation": "EUR/SGD at 1.37523 (31 December 2026 close) means 1 EUR = 1.37523 SGD. Rising = EUR strengthening vs SGD; falling = SGD strengthening vs EUR.",
+  "bullish_means": "pair RISES (EUR strengthens vs SGD)",
+  "bearish_means": "pair FALLS (EUR weakens vs SGD)",
+  "base_dossier_tactical_stance": "Bearish, conviction 2, scored mainly against the US dollar",
+  "quote_dossier_tactical_stance": "Bearish against the US dollar, conviction 2, with the Singapore dollar expected to outperform the euro"
+ },
+ "executive_summary": "EUR/SGD closed 2026 at 1.37523, meaning one euro buys 1.37523 Singapore dollars; that is the lowest close of the past 52 weeks, after falls of 1.97% in one month, 4.20% in three, 6.90% in six and 8.40% in twelve. The stance is Bearish on both horizons at conviction 2, with weighted scores of -0.1458 (tactical) and -0.1724 (strategic). Both currencies are weak against the US dollar, so the cross turns on relative evidence, and that favours Singapore: core inflation is rising there (1.9%) and falling in the euro area (2.4%), growth is 6.1% against 1.3%, and the current account surplus is 16.7% of GDP against 1.4%. Yield is the exception, because the euro earns roughly 65-100bp more and a short position pays that away. We expect 1.3670 by 2027-01-29 and 1.3530 by 2027-06-30, with a low near 1.3450 around the French first round on 11 April. The view is better than the entry: the pair fell 151 pips in the last four sessions of the year and has no computed support beneath it, so we would sell a rebound to 1.3830 and not the year-end low. The main threat is the US dollar leg, because leveraged funds hold a five-year record euro short going into a Federal Reserve meeting on 27 January at which an increase is about 85% priced. The tactical view ends on two consecutive daily closes above 1.3930, and the strategic view on two consecutive daily closes above 1.4040.",
+ "market_context": {
+  "spot": 1.37523,
+  "performance_1m": "-1.97%",
+  "performance_3m": "-4.20%",
+  "performance_6m": "-6.90%",
+  "performance_1y": "-8.40%",
+  "range_52w_low": 1.37523,
+  "range_52w_high": 1.51247,
+  "range_52w_percentile": 0,
+  "valuation_assessment": "Valuation gives conflicting signals and is not a timing tool here. On purchasing-power parity the euro is rich against the Singapore dollar: World Bank parity implies EUR/SGD at 1.1807 and IMF parity implies 1.096, both far below spot. Such measures overstate undervaluation for a high-income city economy. Real effective exchange rates point the other way. The BIS index for the euro area was 101.82 in October, at the 38th percentile of readings since January 2024. Singapore's was 115.05 in November, at the 88th percentile and within 0.5% of its record. The current level therefore already contains a cheap euro and a fully valued Singapore dollar on a trade-weighted basis, which limits how far we set the strategic target.",
+  "positioning": {
+   "base_cftc_net": "28 December 2026: leveraged funds net short 84,354 contracts, the largest short in five years; asset managers net long 238,972; legacy non-commercial position net short 85,679, at the 19th percentile of one year and the 4th percentile of five",
+   "base_cftc_percentile": 19,
+   "quote_cftc_net": "No CFTC contract exists for the Singapore dollar. The last survey reading, -0.32 on a -3 to +3 scale, dates from 1 October 2026 and is old; it showed a small long in the currency",
+   "quote_cftc_percentile": null,
+   "net_pair_implication": "The implied position is short EUR/SGD, almost entirely through the euro leg. The crowding is in fast money, while the larger real-money euro long is potential supply later in the strategic window.",
+   "crowding_assessment": "Crowded on the short side through the euro leg (fast money at a five-year extreme); no measurable crowding in the Singapore dollar"
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_down",
+   "support_levels": [
+    1.37,
+    1.36,
+    1.35
+   ],
+   "resistance_levels": [
+    1.3991,
+    1.41985,
+    1.43658,
+    1.451,
+    1.4659,
+    1.48235,
+    1.4981,
+    1.5128
+   ],
+   "key_moving_averages": "Simple averages of trading-day closes, stacked bearishly with spot below all of them: 50-day 1.41024 (spot -2.48%, -350 pips), 100-day 1.43475 (-4.15%, -595 pips), 200-day 1.45937 (-5.77%, -841 pips), 200-week 1.46174 (-5.92%, -865 pips). The 200-week average is almost flat, falling 0.6 pips a week, and the pair last closed a week above it 14 weeks ago. On that slope it would drop only about 16 pips in six months. Convergence will not come from the average moving towards price, so the gap is a measure of how stretched the decline is and not a dated setup.",
+   "chart_pattern": "Each rebound in December closed lower than the one before: 1.40632 on 9 December, 1.40061 on the 15th, 1.39599 on the 17th and 1.39232 on the 22nd. Chasing the low finds no encouragement at UOB, whose chart work treated the slide as stretched with spot still at 1.4040 and used a falling weekly trendline at 1.4210 as its test for relief [20]. Resistance bands (the resistance_levels field holds the lower edge of each), with touches and distance from spot to the middle of the band: 1.39910-1.40314 (3 touches, +259 pips, +1.88%); 1.41985-1.42700 (3, +482 pips, +3.50%); 1.43658-1.45024 (10, +682 pips, +4.96%); 1.45100-1.46412 (5, +823 pips, +5.99%); 1.46590-1.47555 (7, +955 pips, +6.94%); 1.48235-1.49442 (6, +1,132 pips, +8.23%); 1.49810-1.50887 (4, +1,283 pips, +9.33%); 1.51280-1.51641 (3, +1,394 pips, +10.13%). The ten-touch band at 1.4366-1.4502 is the dominant structure but lies outside both horizons. The three-touch band at 1.3991-1.4031 matters most because it is the first computed resistance above spot, and the strategic exit sits just beyond it. No computed support band exists below spot: nothing beneath the market has two or more turning points in the price history back to December 2007. The support levels are untested round numbers, which are weaker evidence than a tested band: 1.3700 (-52 pips, -0.38%), 1.3600 (-152 pips, -1.11%) and 1.3500 (-252 pips, -1.83%). The 14-day average true range is 61 pips, or 0.44% of spot; the four-session fall from 1.39031 to 1.37523 was about 2.5 normal days. We found no credible report of option barriers in this pair.",
+   "psychological_levels": [
+    1.37,
+    1.36,
+    1.35
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": null,
+   "iv_3m": null,
+   "iv_percentile": null,
+   "rv_1m": 4.66,
+   "rv_vs_iv": "A variance risk premium cannot be stated because no implied volatility exists for this pair on any exchange. Realised volatility is 4.66% over 20 days and 4.02% over 60 days, so movement has picked up as the pair made new lows. The 20-day figure gives a one-month, one-standard-deviation range of about 185 pips either side of spot.",
+   "risk_reversals": "Not available for EUR/SGD because the Singapore dollar has no listed option. On the euro leg only, CME euro-dollar options on 30 December showed a 25-delta risk reversal near -0.97 volatility points.",
+   "vol_term_structure": "Not available for EUR/SGD. On the euro leg only, CME euro-dollar options on 30 December showed 7.09% at about five weeks and 6.70% at three months.",
+   "vol_regime": "Low realised volatility but picking up: 4.66% over 20 days against 4.02% over 60 days as the pair made new lows"
+  },
+  "recent_regime": "The pair has been in a persistent decline since the 20 August close of 1.48597, losing 7.45% to year-end. The dominant story is a strong US dollar that hurts a freely floating euro more than a currency managed against a basket. Euro-positive events have not lasted: the ECB increase on 17 December lifted the pair 46 pips on the day, and the whole gain was gone by the next close. Singapore's inflation surprise on 23 December coincided with a 33-pip fall, which shows the cross does respond to news from its quote leg. Spot is 6 pips above the 52-week intraday low of 1.3746 set on 31 December (intraday range 1.3746 to 1.52175) and at the 0th percentile on both closing and intraday measures. EUR/USD fell 2.71%, 6.01%, 7.63% and 9.48% over one, three, six and twelve months, while USD/SGD rose 0.75%, 1.92%, 0.79% and 1.19%. The Singapore dollar also lost ground to the US dollar at every horizon, so the euro leg accounts for more than the whole decline. Over one and three months EUR/SGD fell by about 70% as much as EUR/USD, which makes the pair a damped version of the euro-dollar trade.",
+  "citations": [
+   "https://www.uob.com.sg/assets/web-resources/research/pdf/QGO-1Q2027.pdf",
+   "https://www.cftc.gov/dea/futures/financial_lf.htm"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 2.75,
+  "quote_policy_rate": 2.0935,
+  "rate_differential_bps": 66,
+  "annualised_carry_bps": 66,
+  "pair_3m_iv": null,
+  "pair_3m_iv_source": null,
+  "carry_to_vol_ratio": null,
+  "carry_regime": "carry not compensating: positive for the euro but not working. Spot losses of 8.40% over one year overwhelmed the income, and the estimated 1.25% annual appreciation of Singapore's band is at least as large as the yield earned.",
+  "breakeven_move": "66-98bp a year is worth about 91-135 pips a year, or 8-11 pips a month. One normal day of 61 pips equals five to eight months of carry.",
+  "forward_points": {
+   "1m": "-9 pips (indicative outright 1.3743, about -0.8% annualised; not a tradable quote)",
+   "3m": "-27 pips (indicative outright 1.3726, about -0.8% annualised; not a tradable quote)",
+   "6m": "-52 pips (indicative outright 1.3701, about -0.8% annualised; not a tradable quote)"
+  },
+  "carry_assessment": "Annualised carry is +66bp for a euro holder (ECB deposit rate 2.75% minus overnight SORA 2.0935% on 30 December 2026), or about +98bp on one-month compounded SORA of 1.7692%. A short EUR/SGD position pays this. Singapore has no policy rate, so overnight SORA is used for the quote leg. No implied-volatility ratio can be calculated. On 60-day realised volatility of 4.02% the ratio is 0.16 on the overnight gap and 0.24 on the compounded gap. Both are low. Direction of travel: year-end funding pressure inflated the overnight rate. A SORA level of 1.45%, the first-quarter figure in OCBC's 1 December table [21], would widen the gap to 130bp with no ECB move. The carry is positive for the euro but not working: spot losses of 8.40% over one year overwhelmed the income, and the estimated 1.25% annual appreciation of Singapore's band is at least as large as the yield earned. No forward quote or listed future was available for EUR/SGD. The forward figures combine the euro-dollar futures roll with interest-parity estimates for USD/SGD. They are indicative and not tradable points."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.24,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.24,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 53,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "The rate gap favours the euro, but little in it is unpriced. The ECB deposit rate is 2.75%, while overnight SORA, Singapore's money-market reference, was 2.0935% for 30 December, a gap of about 66bp. Measured against one-month compounded SORA of 1.7692% the gap is about 98bp, because year-end funding pressure inflated the overnight fixing. As that pressure fades in January the euro's yield advantage should widen without any central bank acting, which helps the pair at the margin. The offset is on the ECB side: a hold on 4 February is expected, and we put a hike on 18 March at 40% against about 50% in market pricing on 28 December. Singapore has no policy rate, so its tightening comes through the slope of the trade-weighted band, which banks estimate at about 1.25% a year. That drift is of similar size to the yield the euro earns, so the two roughly cancel and the factor carries no direction.",
+    "key_bilateral_metrics": [
+     "ECB deposit rate 2.75% (in force since 23 December 2026) against overnight SORA 2.0935% (30 December): about +66bp for the euro",
+     "One-month compounded SORA 1.7692% (30 December): underlying gap about +98bp",
+     "Two-year yields: Germany 3.084% (30 December) against Singapore 2.08% (31 December), about +100bp",
+     "Ten-year yields: Germany 3.29% (30 December) against Singapore 2.29% (31 December), about +100bp",
+     "ECB hike on 18 March: about 50% priced on 28 December; our estimate 40%"
+    ],
+    "what_is_priced": "A February ECB hold is priced and March was close to a coin toss on 28 December. Our 10-point disagreement on March is worth only 2-3bp of front-end yield, too small to give the factor a sign.",
+    "citations": [
+     1,
+     10,
+     11,
+     12,
+     17,
+     18,
+     19
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "Over one to six months both policy paths look short and well flagged. Money markets expect one more ECB increase in 2027, which would take the deposit rate to 3.00%; MUFG places it in March, while UOB judged in early December that the hurdle for going beyond 2.75% had risen sharply. In Singapore, 94.4% of forecasters surveyed by the Monetary Authority expect no change in April and 11.1% look for a flatter slope in July. A euro holder therefore earns roughly 65-100bp a year, against an appreciating band estimated at 1.25% a year across the whole basket. Those figures nearly offset one another, so yield alone does not justify owning the pair, nor does it justify selling it. The gap would move if the ECB raised rates on both 18 March and 29 April, which we consider unlikely, or if Singapore steepened the slope. Without either event the differential is stable, understood and already reflected in market rates, which makes Neutral the honest score.",
+    "key_bilateral_metrics": [
+     "Priced ECB path: one further 25bp increase in 2027, to 3.00% (30 December)",
+     "MAS survey: 94.4% expect no change in April 2027; 11.1% expect a flatter slope in July",
+     "Estimated slope of the Singapore dollar band 1.25% a year (UOB estimate; MAS does not publish it)",
+     "Ten-year yield gap about +100bp in the euro's favour at end-December"
+    ],
+    "what_is_priced": "Markets assume a 3.00% ECB peak and an unchanged Singapore band through the first half. We broadly agree with both, which leaves no rate surprise to score in either direction.",
+    "citations": [
+     12,
+     15,
+     17,
+     18,
+     19,
+     20,
+     49
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral with near-identical confidence. The near term has a small euro-positive drift from falling SORA and a small euro-negative gap on March pricing; over six months the yield gap and the band's drift offset one another.",
+   "carry_analysis": {
+    "reference": "See bilateral_carry_analysis. ECB deposit rate 2.75% minus overnight SORA 2.0935% (30 December 2026).",
+    "annualised_carry_bps": 66,
+    "carry_regime": "Positive for euro holders but thin. The estimated 1.25% a year appreciation of the Singapore dollar's trade-weighted band is at least as large as the income earned.",
+    "breakeven_move": "About 0.66% a year, or roughly 0.05% a month, on the overnight gap; about 0.98% a year on compounded SORA. The cushion is too small to protect a long euro position from an adverse surprise.",
+    "note": "This is an indicative money-market gap, not a tradable forward differential. On one-month compounded SORA it is about 98bp."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 56,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The two data flows are moving apart. Euro-area core inflation slowed to 2.4% in November and the headline to 3.7%, while Spain's December harmonised rate dropped 0.7 points to 3.4%. We expect the euro-area flash on 6 January at 3.3-3.5%, which would leave the fourth-quarter average below the 3.8% forecast in the early-December Reuters poll. Activity is softening too: the December composite PMI was 51.3 against 52.0 expected, with France at 46.0. In Singapore, core inflation rose to 1.9% in November from 1.5%, above the 1.7% consensus, and third-quarter output grew 6.1% on the year. The advance fourth-quarter estimate on 4 January has a 5.5% survey median, and we look for a modest beat at 5.7%. Softer euro data trim the odds of an ECB move on 18 March, while firmer Singapore data raise the chance of a steeper band by 29 January, and both channels push the pair lower. The main risk is timing: ECB staff still see headline inflation peaking at 3.9% in the first quarter.",
+    "key_bilateral_metrics": [
+     "Core inflation, November: euro area 2.4% (October 2.6%) against Singapore 1.9% (October 1.5%)",
+     "Headline inflation, November: euro area 3.7% against Singapore 2.3%",
+     "GDP, third quarter, year on year: euro area 1.3% against Singapore 6.1%",
+     "Euro-area composite PMI 51.3 in December against 52.0 expected; France 46.0",
+     "Singapore fourth-quarter GDP survey median 5.5%; our estimate 5.7%"
+    ],
+    "what_is_priced": "Spain's figure is known and March ECB odds have already slipped to about 50%, so part of the disinflation is priced. A euro-area print at or below 3.4% and a Singapore growth beat are not, and we found no published consensus for the euro-area release.",
+    "citations": [
+     3,
+     6,
+     7,
+     8,
+     11,
+     15,
+     16,
+     25,
+     26,
+     46,
+     47,
+     52
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The growth gap stays wide over six months, but forecasters already have it in their numbers. Singapore's survey median for 2027 is 3.8%, down from about 6.0% in 2026, against 1.4% for the euro area in the ECB staff projections and 1.2% from the Commission. The gap therefore narrows from its 2026 extreme even though Singapore remains far ahead. Inflation converges as well: ECB staff see the headline falling to 2.4% by the fourth quarter, and the Monetary Authority expects Singapore's core rate to ease from mid-year after a first-quarter rise. Singapore's expansion is also narrow, resting on electronics and artificial-intelligence hardware, and 87.5% of surveyed forecasters name a bursting of that bubble as a downside risk. Lower energy prices would repair euro-area real incomes, which would help the euro through growth while hurting it through rates. With the level favouring Singapore and the direction of change favouring the euro, we see no unpriced signal at this horizon.",
+    "key_bilateral_metrics": [
+     "2027 GDP forecasts: Singapore 3.8% (survey median) against euro area 1.4% (ECB staff) and 1.2% (Commission)",
+     "Singapore growth slows from about 6.0% in 2026; official 2027 range 2.5-4.5%",
+     "2027 inflation: euro area 3.1% (ECB staff) against Singapore core 1.9% (survey median)",
+     "87.5% of surveyed forecasters cite an AI bubble burst as a downside risk for Singapore"
+    ],
+    "what_is_priced": "Consensus already has Singapore growing more than two points faster than the euro area in 2027 and inflation easing in both. We do not disagree with either forecast by enough to take a side.",
+    "citations": [
+     3,
+     15,
+     16,
+     25,
+     39
+    ]
+   },
+   "horizon_split": "Bearish in the near term, Neutral beyond it. January's releases are lopsided against the euro and partly unpriced. Over six months the growth gap is consensus and narrowing, so the same data lose their power to surprise.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Neither currency is a clean risk proxy, so broad market mood gives the pair little direction. The VIX stood at 16.82 on 30 December, a calm reading, although the S&P 500 finished December with a fourth consecutive monthly loss. The euro has had almost no link to US equities in recent months, and the Singapore dollar behaves as a low-beta currency that tends to hold up best inside Asia. Two shocks matter, and they point in opposite directions. Renewed US strikes on Iran would raise energy costs for both economies, with Europe more exposed through gas. A disorderly fall in technology shares would hit Singapore's exports and equity market harder, while Europe could see capital return from US assets. With volatility subdued and the two tail risks offsetting, we do not assign a sign.",
+    "key_bilateral_metrics": [
+     "VIX 16.82 on 30 December 2026",
+     "S&P 500 down for a fourth straight month in December",
+     "Top tail risks in the December fund manager survey: AI bubble and an AI hyperscaler credit event",
+     "Brent ended the year above USD 87 after a sharp rise on 31 December"
+    ],
+    "what_is_priced": "Equity volatility prices a quiet January. That may prove too relaxed, but a repricing would not favour one leg clearly until the source of the stress is known.",
+    "citations": [
+     32,
+     44,
+     50,
+     51
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 49,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Over six months the source of any stress matters more than its size. A slump in AI investment would strike Singapore through electronics exports, bank earnings and local equities, and could bring forward a flatter currency band, all of which would lift the pair. A European sovereign scare around the French vote would do the opposite, because Singapore carries AAA ratings and attracts defensive capital within its region. An energy shock would hurt both, with the euro area more vulnerable on gas and Singapore more exposed on oil and liquefied natural gas. Singapore's managed band also dampens swings in its currency, so more of the adjustment in any episode would fall on the euro leg. The direction of that adjustment depends on an event we cannot forecast. Political and fiscal risk in France is scored separately below, so counting it here would double up. We therefore leave this factor at Neutral with below-average confidence.",
+    "key_bilateral_metrics": [
+     "87.5% of MAS survey respondents cite an AI bubble burst as a downside risk",
+     "81.3% of the same respondents cite Middle East escalation",
+     "Singapore rated AAA with a stable outlook; France rated A+ with negative outlooks at S&P and Fitch",
+     "VIX 16.82 on 30 December 2026"
+    ],
+    "what_is_priced": "Markets assign little premium to either an AI downturn or a European sovereign scare in this pair. We agree that both are possible and cannot say which would arrive first.",
+    "citations": [
+     15,
+     32,
+     37,
+     38,
+     41,
+     51
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is slightly lower over six months because the outcome depends on whether the next stress begins in technology shares or in European sovereign debt.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.06,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 45,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Positioning is the one near-term factor that leans against a lower pair. CFTC data for 28 December show leveraged funds net short 84,354 euro contracts, the largest short in five years. No Singapore dollar contract is reported, and the last survey reading we could find, from 1 October, showed only a small long in the currency. The crowding is therefore on the euro side, and a dollar setback would force more buying of euros than of Singapore dollars. The Singapore dollar also has little room to outperform its basket: OCBC's estimate on 18 December put it about 1.8% above the middle of a band assumed to be 2% wide on each side. Against this, asset managers still hold a net long of 238,972 euro contracts, so not every investor is positioned for weakness. The squeeze risk is real but needs a trigger, most plausibly a Federal Reserve hold on 27 January, which is why confidence is only 45.",
+    "key_bilateral_metrics": [
+     "Leveraged funds net short 84,354 euro contracts (28 December 2026), a five-year extreme",
+     "Asset managers net long 238,972 euro contracts (28 December 2026)",
+     "Singapore dollar: no CFTC contract; last survey reading -0.32 on a -3 to +3 scale (1 October 2026), a small long",
+     "Trade-weighted Singapore dollar about 1.8% above the band's estimated mid-point (OCBC, 18 December)",
+     "Long US dollar the most crowded trade in the December fund manager survey"
+    ],
+    "what_is_priced": "Fast money is already committed to a weaker euro, so further bad euro news has fewer new sellers. What is not priced is a dollar-negative surprise, which would lift the euro by more than the Singapore dollar.",
+    "citations": [
+     31,
+     32,
+     33,
+     48
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Over a longer window the two large euro positions offset. The leveraged short can be covered within weeks, but the asset-manager long of 238,972 contracts is bigger and becomes potential supply as the French election approaches. Foreign investors bought a net EUR 677bn of euro-area debt in the twelve months to October, a strong inflow that would be tested by wider French spreads. On the Singapore side, demand from a large external surplus and from wealth-management inflows is persistent, yet much of it is recycled abroad by the public sector and the band caps how far it can move the currency. Long-term investment links are deep in both directions: EU direct investment in Singapore was EUR 250bn at end-2024 and Singapore's in the EU EUR 274bn. Those stocks are close to balanced and change slowly. We find no reliable evidence that either currency is over-owned against the other, so the factor does not earn a direction.",
+    "key_bilateral_metrics": [
+     "Net foreign purchases of euro-area debt EUR 677bn in the 12 months to October 2026",
+     "Asset-manager net euro long 238,972 contracts against a leveraged-fund short of 84,354 (28 December)",
+     "EU direct investment stock in Singapore EUR 250bn; Singapore's in the EU EUR 274bn (end-2024)"
+    ],
+    "what_is_priced": "A speculative euro short is in place, but a reduction of real-money euro holdings ahead of the French vote is not. Short-covering and that potential selling are of comparable weight.",
+    "citations": [
+     5,
+     30,
+     31
+    ]
+   },
+   "horizon_split": "Bullish at low confidence in the near term, because only the record speculative short can move quickly. Over six months the larger asset-manager long becomes the swing position and cancels that support.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Short euro and roughly flat Singapore dollar. The pair's implied position is short, driven almost entirely by the euro leg.",
+     "unwind_trigger": "A Federal Reserve hold on 27 January, a euro-area inflation print on 6 January at or above 3.8%, or a clear de-escalation with Iran that lowers gas prices.",
+     "historical_analogue": "No positioning history exists for this pair because the Singapore dollar has no reported futures. The nearest guide is the euro leg: the legacy speculative short was cut from 157,791 contracts on 3 November to 85,679 by 28 December without reviving the currency.",
+     "contrarian_case": "The crowd is short euros at a five-year extreme just as a January Federal Reserve hike is almost fully priced, and the Singapore dollar sits near the top of its managed band. If the dollar disappoints, euro shorts have to buy back while the Singapore dollar cannot rise much further against its basket."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Mixed. Leveraged shorts and asset-manager longs in the euro offset, and there is no measurable position in the Singapore dollar.",
+     "unwind_trigger": "For shorts, a signal from the Federal Reserve in March that its hikes are complete. For longs, a French run-off between the two political extremes.",
+     "historical_analogue": "The 2017 French election is the closest political parallel: the euro carried a discount into the first round and recovered once a mainstream candidate won. The leading candidate trailed in run-off polls then and leads in them now.",
+     "contrarian_case": "Bank forecasts for the pair sit at or slightly above the year-end rate, so a recovery is the forecasters' consensus while traders are positioned the other way. If French risk fades and the chip cycle turns, both the euro discount and the Singapore premium would shrink at the same time."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.09,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.19,
+   "weight_adjustment_reason": "Adjusted from 0.06 and 0.16. Raised by 0.03 on both horizons. The pair joins an economy with a current account surplus near 17% of GDP to one whose surplus has slipped to 1.4%, and Singapore's currency band is the channel through which that surplus reaches the exchange rate.",
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": "trade_balance",
+    "bilateral_analysis": "Near-term trade news is worse for the euro, though Singapore's latest month was also soft. The euro area's customs-basis goods balance was a deficit of EUR 18.3bn in October against a surplus a year earlier, and the current account surplus for the month shrank to EUR 3bn. November trade figures on 15 January are likely to show another sizeable deficit. Gas is the swing item: the Dutch benchmark rose to about EUR 66 per megawatt-hour on 31 December on reports of possible strikes on Iran, with EU storage only about 55% full. Singapore posted a record S$41.3bn current account surplus in the third quarter, but non-oil domestic export growth slowed to 28.3% in November, far below forecasts, and shipments to the EU fell 16.3% on the year. Direct trade favours the euro slightly, since the euro area sells more to Singapore than it buys. That flow is small beside the overall balances, so the factor leans against the pair at moderate confidence.",
+    "key_bilateral_metrics": [
+     "Euro-area goods balance -EUR 18.3bn in October 2026 (October 2025: +EUR 11.8bn)",
+     "Singapore current account +S$41.3bn in the third quarter of 2026, a record",
+     "Singapore non-oil domestic exports +28.3% in November against 51.1% expected; to the EU -16.3%",
+     "Direct goods trade, 2025 (IMF): euro-area exports to Singapore $29.5bn, imports $18.4bn, net +$11.0bn",
+     "Dutch gas about EUR 65.8 per megawatt-hour on 31 December; EU storage 54.55% on 29 December"
+    ],
+    "what_is_priced": "Gas prices near EUR 66 assume a winter without further supply losses, and monthly euro-area trade data attract little attention. Singapore's surplus is well known. The unpriced element is how quickly the euro area's own cushion is eroding.",
+    "citations": [
+     5,
+     9,
+     23,
+     27,
+     28,
+     29
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 57,
+    "evidence_type": "trade_balance",
+    "bilateral_analysis": "This is the strongest argument for a lower pair. The euro area's current account surplus fell to 1.4% of GDP in the twelve months to October from 1.8% a year earlier, and we expect it to approach 1.0% by the second quarter as winter energy imports are booked. Official forecasts are more hopeful: the Commission has about 2% for 2027 on its own definition. Singapore ran a surplus of 16.7% of GDP in 2025, and the first three quarters of 2026 were larger still. The IMF judged that position substantially stronger than fundamentals warrant, which makes a weaker currency hard for the authorities to defend. Transmission is gradual: Singapore answers sustained inflows with an appreciating band instead of a sudden revaluation. The direct balance, in which the euro area sells Singapore about $11bn more goods than it buys, softens the case without changing it. A US-Iran settlement or a slump in chip exports would be the quickest ways to weaken this view.",
+    "key_bilateral_metrics": [
+     "Euro-area current account 1.4% of GDP in the 12 months to October 2026 (1.8% a year earlier)",
+     "Singapore current account 16.7% of GDP in 2025; +S$41.3bn in the third quarter of 2026",
+     "Commission goods terms of trade for the euro area: -1.4% in 2026 and -0.5% in 2027",
+     "Singapore-reported goods trade with the euro area, 2025 (IMF): exports $32.9bn, imports $39.7bn",
+     "EU-Singapore services trade EUR 82.9bn in 2024"
+    ],
+    "what_is_priced": "The size of Singapore's surplus is known and its band already reflects it. The gap we see is on the euro side, where forecasters assume a steadier surplus than the recent monthly run-rate supports.",
+    "citations": [
+     5,
+     9,
+     23,
+     24,
+     30,
+     39
+    ]
+   },
+   "horizon_split": "Bearish on both horizons, with higher confidence strategically. One weak month of Singapore exports clouds the near term, while the cumulative gap between the two external positions dominates over six months.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "Large net importer of oil and natural gas. Higher oil is negative for the euro, and higher Dutch gas prices are the more damaging shock because storage is low.",
+    "quote_commodity_profile": "Net importer of oil and liquefied natural gas with a large refining and trading sector. Higher oil and Asian gas prices are negative for the Singapore dollar.",
+    "net_effect_calculation": "Step 1, oil up: negative for the euro and negative for the Singapore dollar, so the two effects largely cancel. Step 2, European gas up: negative for the euro with no direct rule for the Singapore dollar, so the pair falls. Step 3, Asian liquefied gas up: negative for the Singapore dollar, which partly offsets step 2 because the two gas markets compete for the same cargoes. Net result: close to neutral for oil alone, and mildly bearish for the pair when the shock runs through European gas.",
+    "scenario_oil_up_10pct": "Roughly neutral to slightly lower. Both economies lose on import costs, and the euro area would probably lose more if gas rose alongside oil.",
+    "scenario_oil_down_10pct": "Roughly neutral to slightly higher. Both gain, with the euro area benefiting more if gas fell too and the trade deficit narrowed.",
+    "dominant_commodity_driver": "European natural gas, because it affects the euro area directly and storage was only about 55% full on 29 December."
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.09,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.14,
+   "weight_adjustment_reason": "Adjusted from 0.07 and 0.12. Raised by 0.02 on both horizons. Singapore sets policy through its exchange rate, so what the Monetary Authority says about its band bears directly on this pair in a way that guidance about an interest rate does not.",
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "The two central banks lean differently into January. The ECB has signalled patience: Governor Stournaras said on 24 December that a February pause was very likely, and the December statement avoided any commitment on the path. Singapore's authorities said on 23 December that core inflation should strengthen in the first quarter, with risks still tilted upward. Their next policy statement is due no later than 29 January, before the ECB decides on 4 February. Only 10.5% of forecasters in the December survey expected a steeper band, but replies were collected before November core inflation beat consensus. We put the chance at 18%. No respondent expected a flatter slope in January, so the plausible surprise runs one way, towards a stronger Singapore dollar. October is a caution, since the authority held when most economists expected it to tighten. The edge is a small gap in probabilities, which keeps confidence at 50.",
+    "key_bilateral_metrics": [
+     "MAS statement due no later than 29 January 2027; 10.5% of forecasters expect a steeper slope, our estimate 18%",
+     "UOB put the chance of a January slope increase at 30% in its 14 October note",
+     "ECB decision 4 February 2027: a hold is expected after the 17 December increase",
+     "Singapore core inflation 1.9% in November, above the 1.7% consensus"
+    ],
+    "what_is_priced": "A Singapore hold is about 90% expected and an ECB pause is taken as given. The unpriced part is the extra probability of a steeper Singapore band after the November inflation surprise.",
+    "citations": [
+     1,
+     2,
+     10,
+     13,
+     14,
+     15,
+     16,
+     19,
+     46
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Further out, guidance and expectations line up on both sides. The Monetary Authority has described a first-quarter rise in inflation followed by easing from the middle of the year, and forecasters have adopted that story almost completely. UOB expects an unchanged slope through 2027 with some scope for a reduction late in the year, while RHB sees room for one increase in the first half. The ECB changes leadership in February, and the 18 March decision will be the first under Pablo Hernandez de Cos. Staff had assumed a stronger euro in December than today's rate, so an updated inflation path could support a further increase even as falling energy costs argue against it. That leaves the March meeting balanced, with 29 April as the next chance to act. Both institutions are credible and neither is expected to depart from its stated course. With no gap between words and pricing, the factor adds nothing to the score.",
+    "key_bilateral_metrics": [
+     "MAS survey for April 2027: 94.4% no change, 5.6% steeper; July: 11.1% flatter",
+     "ECB decisions on 18 March and 29 April 2027, the first two under the new president",
+     "December ECB staff projections assume EUR/USD at 1.10 for 2027-29, above the year-end rate of 1.05455",
+     "MAS projection for 2027 core inflation: 1.5-2.5%"
+    ],
+    "what_is_priced": "Markets assume one more ECB increase and an unchanged Singapore band through mid-year. Our central case matches both, so credibility and guidance offer no edge over six months.",
+    "citations": [
+     3,
+     11,
+     12,
+     15,
+     16,
+     47,
+     53
+    ]
+   },
+   "horizon_split": "Bearish near term and Neutral beyond. The January statement can plausibly surprise only towards a firmer Singapore dollar, whereas over six months a late easing of the slope balances that risk.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "January's event risks fall on both legs. Singapore faces US hearings from 25 January on proposed tariffs of up to 20%, and a licence requirement for advanced chips was announced in November; bad news on either would lift the pair. The euro area is exposed to a US decision on Iran, which would raise gas prices while storage is low. That shock would hurt Singapore too, as an importer of oil and gas, so its net effect on the pair is smaller than its effect on either currency against the dollar. France adopted its 2027 budget on 18 December, which removes the risk of a government collapse this month. There is no bilateral dispute between the two economies: a free trade agreement has applied since 2019 and a digital trade agreement since February 2026. Trade risk for Singapore and energy risk for Europe are of similar weight over four weeks, so we hold the factor at Neutral.",
+    "key_bilateral_metrics": [
+     "US tariff hearings affecting Singapore begin 25 January 2027; proposed ceiling 20%",
+     "Dutch gas rose about 3% on 31 December on reports of possible strikes on Iran",
+     "French 2027 budget adopted on 18 December 2026",
+     "EU-Singapore digital trade agreement in force since 1 February 2026"
+    ],
+    "what_is_priced": "Energy markets reacted to the Iran reports on 31 December, while the tariff hearings have drawn little attention. The two risks pull the pair in opposite directions and neither is clearly larger.",
+    "citations": [
+     28,
+     30,
+     42,
+     43,
+     54
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 54,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "The French presidential election gives the strategic window an asymmetric political risk on the euro side. Voting takes place on 11 and 25 April, and candidate sponsorships close on 5 March. Ifop's mid-December poll had Marine Le Pen on 31.5% in the first round and ahead in every run-off it tested, with Jean-Luc Melenchon second. A contest between those two would be the hardest outcome for French bonds. Singapore has no comparable domestic event, and its politics are stable. Its external risks are real, but the tariff proposal could be reduced through negotiation and the chip rules work case by case. Singapore is also a natural destination for defensive capital within Asia if European risk rises. We expect the political discount to build from early March and to peak before the first round. A single centre-right candidate who polls ahead of Le Pen would remove most of the argument.",
+    "key_bilateral_metrics": [
+     "French election: first round 11 April 2027, run-off 25 April 2027; sponsorship deadline 5 March",
+     "Ifop, 14-16 December 2026: Le Pen 31.5%, Melenchon 19%, Lisnard 17%",
+     "Run-off polling: Le Pen leads Lisnard 51-49 and Melenchon 66-34",
+     "French ten-year spread over Germany about 145bp on 30 December 2026"
+    ],
+    "what_is_priced": "A French spread of about 145bp prices some election risk. It does not price a run-off between the two political extremes, and euro options show no clear premium for the April dates.",
+    "citations": [
+     34,
+     35,
+     36,
+     42,
+     43
+    ]
+   },
+   "horizon_split": "Neutral near term and Bearish strategically. January's risks are split between US trade policy for Singapore and energy for Europe, while the French election falls only inside the longer window and weighs on the euro alone.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 56,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The gap in sovereign strength is wide, but nothing this month is likely to change how it is priced. Singapore budgeted a surplus of S$8.54bn, about 1% of GDP, for the 2026 financial year and holds AAA ratings. The Commission puts the euro-area deficit at 3.6% of GDP in 2027 with debt at 90.5%. France has passed its budget, and the next review by Fitch is expected only by the end of February. Singapore's own Budget on 12 February also falls outside a four-week window. French bonds yielded about 145bp more than German ones on 30 December, below the October peak of about 175bp. Heavy German issuance in January may push euro-area yields up slightly, which is not a negative for the currency while auctions are well covered. The difference in credit quality is structural and known, so it contributes nothing to a one-month view.",
+    "key_bilateral_metrics": [
+     "Singapore overall fiscal surplus S$8.54bn, 1.0% of GDP, budgeted for financial year 2026",
+     "Euro-area deficit 3.6% of GDP and debt 90.5% of GDP in 2027 (Commission)",
+     "French ten-year spread over Germany about 145bp on 30 December 2026",
+     "Singapore AAA with a stable outlook (Fitch, April 2026); France A+ with a negative outlook"
+    ],
+    "what_is_priced": "Markets treat Singapore as close to risk-free and France as a weaker credit than its neighbours. We agree, and see no scheduled fiscal event in January that would alter it.",
+    "citations": [
+     36,
+     37,
+     39,
+     40,
+     41,
+     54
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": [
+     "macro_data",
+     "geopolitics"
+    ],
+    "bilateral_analysis": "Over six months French public finances become a live issue, while Singapore's remain a source of stability. The Commission expects a French deficit of 5.4% of GDP in 2027 against the government's 5.0% target, with debt rising to 122.1%. S&P moved its outlook to negative on 27 November and Fitch's is negative too, with a review expected by the end of February, in the middle of the campaign. We see a 35% chance that one of the main agencies downgrades France before July. The candidates leading the polls oppose the current consolidation path, which makes the adopted budget less of an anchor. Singapore should report a larger surplus than planned on 12 February after growth of about 6%, and no agency has signalled any concern. The ECB's bond-buying backstop limits the tail risk but would also signal stress if used. This is a modest negative for the pair that overlaps with the election, so we keep confidence near 50.",
+    "key_bilateral_metrics": [
+     "France: deficit 5.4% of GDP and debt 122.1% of GDP in 2027 (Commission); budget target 5.0%",
+     "S&P outlook on France negative since 27 November 2026; Fitch review expected by end-February 2027",
+     "Singapore growth about 6.0% in 2026 supports a surplus above the budgeted 1.0% of GDP",
+     "Our estimate: 35% chance of a French downgrade by one main agency before July"
+    ],
+    "what_is_priced": "Negative outlooks are in the French spread, but a downgrade delivered during the campaign is not. Singapore's fiscal strength is fully recognised and offers no further upside on its own.",
+    "citations": [
+     1,
+     25,
+     37,
+     38,
+     39,
+     40,
+     41,
+     54
+    ]
+   },
+   "horizon_split": "Neutral near term and Bearish strategically. January has no fiscal trigger, whereas the rating review and the election both fall between late February and late April.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 45,
+    "evidence_type": [
+     "positioning",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "We take no directional signal from market structure. The Singapore dollar has no listed option or future, so there is no exchange-based measure of implied volatility, skew or open interest for this pair. The nearest evidence is on the euro leg, where options on 30 December carried a premium of about one volatility point for protection against a lower euro versus the US dollar. That shows mild demand for downside cover, but it describes the dollar pair and not this cross. Singapore's managed band matters more for behaviour: by limiting swings in the trade-weighted currency, it tends to leave the euro leg responsible for most of the movement. With the currency estimated to be near the strong side of that band, further gains against the basket are constrained. These observations describe how the pair moves, not which way it will go. Price levels and trend are covered in the trade plan below.",
+    "key_bilateral_metrics": [
+     "No listed options or futures exist for the Singapore dollar; implied volatility for this pair is unavailable",
+     "Euro-dollar 25-delta risk reversal about -0.97 volatility points at five weeks (CME, 30 December)",
+     "Singapore band width estimated at 2% each side (UOB); position about 1.8% above the middle (OCBC, 18 December)"
+    ],
+    "what_is_priced": "No option price exists that would show what the market expects for this pair. The euro leg shows a mild preference for downside protection, which is not strong enough to score.",
+    "citations": [
+     19,
+     48
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 45,
+    "evidence_type": [
+     "positioning",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "The same limits apply over six months, with one useful observation. Euro-dollar options expiring in about three months, which reach the French first round, were priced below one-month options on 30 December. That suggests the market had not yet built an election premium into the euro leg. It is a statement about the cost of protection and not about direction. On the Singapore side, volatility regimes tend to change when the authorities alter the band, and the survey shows few expecting that in January or April. The pair should therefore stay relatively quiet unless the French vote or a band change disturbs it. Liquidity is adequate through the two dollar pairs but thinner than in the major euro crosses, so gaps are more likely around events. None of this supports a bullish or bearish score, and low confidence reflects how little direct market evidence is available.",
+    "key_bilateral_metrics": [
+     "Euro-dollar implied volatility 6.70% at three months against 7.09% at about five weeks (CME, 30 December)",
+     "Euro-dollar 25-delta risk reversal about -0.95 volatility points at three months (CME, 30 December)",
+     "94.4% of MAS survey respondents expect no band change in April 2027"
+    ],
+    "what_is_priced": "Options on the euro leg do not show a distinct premium for the April election. That may prove too low, but it concerns the size of moves and not their direction.",
+    "citations": [
+     15
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral at the same confidence. The lack of option and futures data for the Singapore dollar limits what can be concluded at either horizon.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "No implied volatility is quoted on any exchange for this pair, so we cannot judge whether options are cheap or expensive. Singapore's managed band normally keeps volatility below that of freely floating crosses. Realised volatility is 4.66% over 20 days and 4.02% over 60 days; a normal day is 61 pips.",
+    "directional_expression": "A low-conviction bearish view suits a modest outright position more than an option structure, because fair option pricing cannot be checked. A short position pays away roughly 65-100bp a year in yield, so it should rely on dated catalysts instead of being held passively. Technical levels inform entries and exits and carry no weight in the score.",
+    "event_timing_consideration": "Euro-area inflation on 6 January, the Federal Reserve on 27 January and the Singapore statement due by 29 January fall close together. The French vote on 11 and 25 April is the main event for a longer holding period.",
+    "liquidity_note": "The pair is usually priced through EUR/USD and USD/SGD. Liquidity is best when Asian and European hours overlap, and spreads can widen around Singapore policy statements released early in the local day."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": "Adjusted from 0.11 and 0.12. Cut by 0.05 on both horizons. Neither leg is the US dollar, so dollar funding affects this cross only through the difference in how the two currencies respond to it.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Dollar conditions reach this pair indirectly, through the difference in how each currency responds. A stronger dollar usually weighs more on the euro than on the Singapore dollar, because Singapore manages its currency against a basket. The next test is the Federal Reserve on 27 January, when a quarter-point increase was more than 85% priced on 31 December. An outcome that widely expected is not a reason to sell the pair in advance. Funding markets themselves are calm: the secured overnight rate was 4.20% on 30 December and the turn of the year passed without strain. There is no sign of a scramble for dollars that would favour one leg. The risk is two-sided, since a surprise hold would lift the euro more than the Singapore dollar, while tougher guidance would do the reverse. With funding orderly and the main decision priced, we score the factor Neutral.",
+    "key_bilateral_metrics": [
+     "Federal Reserve increase on 27 January 2027 more than 85% priced (31 December 2026)",
+     "Secured overnight financing rate 4.20% on 30 December 2026",
+     "Federal funds range 4.00-4.25%, against 2.75% for the ECB and 2.0935% for overnight SORA"
+    ],
+    "what_is_priced": "A January increase is almost fully priced and money markets show no funding premium. Only the Federal Reserve's guidance beyond January could move the pair through this channel.",
+    "citations": [
+     1,
+     17,
+     44,
+     45,
+     55
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Over six months the dollar could help or hurt the pair, and the timing is uncertain. The Federal Reserve's median projection is 4.6% for the end of 2027, which implies further increases, yet many investors expect the cycle to finish by the middle of the year. Continued tightening would weigh more on the euro than on the managed Singapore dollar. A clear end to hikes would reverse that, and the euro's large speculative short would add to the rebound. The US debt limit, likely to bind in February, first eases and later tightens dollar liquidity, so its net effect is unclear. Singapore's money-market rates follow US rates closely, which means a Federal Reserve surprise also changes the yield gap between the two legs. These channels partly cancel one another. We have no reading of the cross-currency basis for this pair, and without one we do not claim a funding signal.",
+    "key_bilateral_metrics": [
+     "Federal Reserve median projection 4.6% for end-2027 (9 December 2026)",
+     "US Treasury cash balance about USD 925bn on 30 December 2026",
+     "No quoted cross-currency basis found for EUR/SGD or USD/SGD"
+    ],
+    "what_is_priced": "Markets price further Federal Reserve tightening in 2027 broadly in line with its projections. An earlier end would favour the euro leg and a longer cycle the Singapore dollar, and we cannot rank the two with confidence.",
+    "citations": [
+     32,
+     45,
+     56,
+     57
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. The near-term decision is priced and funding is calm, while the longer view depends on when the Federal Reserve stops, which could favour either leg.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "default_weight": 0.06,
+     "applied_weight": 0.09,
+     "reason": "Tactical horizon. The gap between the two external positions is exceptionally wide and reaches the exchange rate through Singapore's band."
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "default_weight": 0.16,
+     "applied_weight": 0.19,
+     "reason": "Strategic horizon. The gap between the two external positions is exceptionally wide and reaches the exchange rate through Singapore's band."
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "default_weight": 0.07,
+     "applied_weight": 0.09,
+     "reason": "Tactical horizon. Singapore's policy instrument is the exchange rate, so official guidance acts directly on this pair."
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "default_weight": 0.12,
+     "applied_weight": 0.14,
+     "reason": "Strategic horizon. Singapore's policy instrument is the exchange rate, so official guidance acts directly on this pair."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.11,
+     "applied_weight": 0.06,
+     "reason": "Tactical horizon. Neither leg is the US dollar, so dollar funding matters only at second hand."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.12,
+     "applied_weight": 0.07,
+     "reason": "Strategic horizon. Neither leg is the US dollar, so dollar funding matters only at second hand."
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 51,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 53,
+     "conf_adj_score": 0,
+     "weight": 0.24,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": -1,
+     "confidence": 56,
+     "conf_adj_score": -0.56,
+     "weight": 0.18,
+     "weighted_contribution": -0.1008
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0,
+     "weight": 0.1,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 1,
+     "confidence": 45,
+     "conf_adj_score": 0.45,
+     "weight": 0.1,
+     "weighted_contribution": 0.045
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.09,
+     "weighted_contribution": -0.045
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.09,
+     "weighted_contribution": -0.045
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 56,
+     "conf_adj_score": 0,
+     "weight": 0.04,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 45,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.1458,
+   "score_interpretation": "A score of -0.1458 points to a modestly lower pair. Three factors with 36% of the weight are Bearish, one with 10% is Bullish and six with 54% are Neutral. Inflation and growth supplies about two-thirds of the net score, so the result rests on one factor more than on broad agreement: if it were Neutral the score would be -0.045 and the stance Neutral. At default weights the score would be -0.1208, which is still Bearish.",
+   "rationale": "The near-term case for a lower EUR/SGD rests on January's data and on which central bank can still surprise. Policy and rates carries the largest weight at 0.24 but scores Neutral, because the euro's yield advantage of roughly 65-100bp is known and broadly matched by the estimated 1.25% annual drift of Singapore's currency band. Inflation and growth, at 0.18, decides the sign and contributes -0.1008 of a total of -0.1458. Both currencies are judged weak against the US dollar on their own, so those two views largely cancel and the cross turns on relative evidence, which favours Singapore. Euro-area core inflation has slowed to 2.4% and December surveys disappointed, while Singapore's core rate rose to 1.9% and its economy grew 6.1% on the year in the third quarter. The feature specific to this pair is Singapore's use of the exchange rate as its policy tool, which turns an inflation surprise directly into pressure for a stronger currency. We expect euro-area inflation of 3.3-3.5% on 6 January and put an 18% chance on a steeper Singapore band, against 10.5% in the December survey; neither is fully priced. The path of least resistance is a slow drift lower, interrupted by short-covering. The dates that matter are 4 January for Singapore growth, 6 January for euro-area inflation, 27 January for the Federal Reserve, 29 January as the latest date for the Singapore statement and 4 February for the ECB. Conviction is 2 and no higher because leveraged funds already hold a five-year record euro short, the Singapore dollar is estimated to be close to the strong side of its band, and a short position pays away yield. It is not lower because the data, the external balances and official guidance all lean the same way.",
+   "g10_relative_ranking": "Among bearish euro views, EUR/SGD ranks behind EUR/USD and EUR/GBP, where the rate gap also works against the euro and a short position earns income. It ranks ahead of EUR/CHF, where a short costs far more yield, and ahead of EUR/AUD, where rate cuts are priced for Australia. Among ways to own the Singapore dollar, it offers a clearer growth and external contrast than USD/SGD, where the dollar holds the rate advantage.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/SGD 1.3670",
+     "timeframe": "By 2027-01-29 (four weeks)",
+     "conditions": [
+      "Euro-area headline inflation prints 3.3-3.5% on 6 January",
+      "Singapore fourth-quarter growth is 5.3% or higher on 4 January",
+      "The Federal Reserve raises rates on 27 January without signalling that it is finished",
+      "Singapore leaves its band unchanged and repeats its warning about first-quarter inflation"
+     ],
+     "path": "A rebound first and the decline second: a recovery to 1.3800-1.3850 in the first ten days of January, then from mid-month a drift back through 1.3750 to reach the 1.3650-1.3700 area around the Federal Reserve and Singapore decisions."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/SGD 1.3950",
+     "conditions": [
+      "The Federal Reserve holds, or raises rates and signals a peak, and leveraged euro shorts are covered",
+      "Euro-area inflation prints at or above 3.8%, lifting March ECB odds above 80%"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/SGD 1.3550",
+     "conditions": [
+      "Singapore steepens its band, or December core inflation prints at or above 2.1%",
+      "Euro-area inflation prints at or below 3.2%, or Dutch gas trades above EUR 80 per megawatt-hour"
+     ]
+    }
+   },
+   "path_expectation": "We expect a rebound first and the decline second. After four consecutive falls into thin year-end trading, a recovery to 1.3800-1.3850 in the first ten days of January would be normal, and it would stay below the 21-25 December closes of 1.3890-1.3923. The inflation release on 6 January is the first test of whether that rebound fails. From mid-month the pair should drift back through 1.3750 and reach the 1.3650-1.3700 area around the Federal Reserve and Singapore decisions. Daily ranges should stay near 61 pips, with larger moves on 6 and 27 January. The Singapore statement may matter less on the day than its importance suggests. When the slope was raised slightly on 27 July the pair closed 3 pips higher, and on the 14 October hold it closed 4 pips higher after a 90-pip range. We would therefore expect a steeper band to work over weeks and not in one session.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if: euro-area headline inflation is at or below 3.3% with core at or below 2.3%; and Singapore steepens its band or its December core inflation is at or above 2.1%. Price alone does not raise conviction; increases need new fundamental evidence.",
+     "Increase to 4 if: both conditions for 3 are met; the market-implied chance of an ECB increase on 18 March falls below 25%; and the leveraged euro short shrinks below 60,000 contracts without a recovery in the pair."
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if: euro-area inflation prints 3.6-3.7%; or Singapore growth is below 5.0%; or the chance of a January Federal Reserve increase falls below 60%.",
+     "View ends if: two consecutive daily closes above 1.3930."
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+82 pips / +0.60% for a short from spot 1.37523 to 1.3670; +160 pips from an entry at 1.3830",
+    "downside_case_loss": "-198 pips / -1.44% for a short from spot if the pair rises to 1.3950 (the upside case is the adverse case for this view); -100 pips from 1.3830 at the 1.3930 exit level. The downside case at 1.3550 is a gain for a short: +202 pips / +1.47% from spot, +280 pips from 1.3830",
+    "risk_reward_ratio": "From spot: 82 pips of base-case gain against 178 pips to the exit level, or 0.5 to 1, which is why we do not sell at the year-end close. From 1.3830: 160 pips against 100, or 1.6 to 1, and about 1.4 to 1 after carry",
+    "expected_value": "Probability-weighted 50/25/25. From spot: +42 pips before carry, +33 pips after about 9 pips of carry. From 1.3830: +125 pips before carry, +116 pips after carry",
+    "asymmetry_assessment": "The scenarios are close to symmetric around spot, so the edge comes from the entry and not from the distribution. The figures from 1.3830 flatter the trade somewhat, because a rebound that large makes the upside case more likely than 25%."
+   }
+  },
+  "strategic": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 51,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.24,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.1,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 49,
+     "conf_adj_score": 0,
+     "weight": 0.05,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0,
+     "weight": 0.06,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 57,
+     "conf_adj_score": -0.57,
+     "weight": 0.19,
+     "weighted_contribution": -0.1083
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0,
+     "weight": 0.14,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 54,
+     "conf_adj_score": -0.54,
+     "weight": 0.05,
+     "weighted_contribution": -0.027
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.07,
+     "weighted_contribution": -0.0371
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 45,
+     "conf_adj_score": 0,
+     "weight": 0.03,
+     "weighted_contribution": 0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0,
+     "weight": 0.07,
+     "weighted_contribution": 0
+    }
+   ],
+   "net_weighted_score": -0.1724,
+   "score_interpretation": "A score of -0.1724 is a modest Bearish reading. Three factors with 31% of the weight are Bearish, none is Bullish and seven with 69% are Neutral. The external balance supplies 63% of the total; without it the score would be -0.0641 and the stance Neutral. Two of the three Bearish factors also share one source, French politics, so they are less independent than they appear. At default weights the score would be -0.1553, which is still Bearish.",
+   "rationale": "Over one to six months the argument for a lower EUR/SGD is structural first and political second. The external balance, weighted at 0.19, contributes -0.1083 of a total score of -0.1724. The euro area's current account surplus has slipped to 1.4% of GDP from 1.8% in a year, while Singapore's was 16.7% of GDP in 2025 and set a quarterly record in the third quarter of 2026. Policy and rates, the heaviest factor at 0.24, is Neutral because one more ECB increase and an unchanged Singapore band are both expected. The standalone views reinforce each other at this horizon: the euro is judged weak on external and political grounds, and the Singapore dollar has a small positive tilt from its surplus. The pair-specific link is Singapore's practice of answering sustained inflows with gradual appreciation, so the surplus shows up as a slow drift and not as a sudden move. Markets price a steadier euro-area surplus than we expect, and a French spread near 145bp that stops short of a run-off between the political extremes. The path of least resistance is gently lower into the French first round, with room for relief afterwards. Key dates are 18 March and 29 April for the ECB, a Fitch review of France expected by the end of February, and the French votes on 11 and 25 April. Conviction is held at 2 because the score depends on one factor for most of its size, because Singapore's export boom is narrow and may have peaked, and because the position costs yield. It is not lower because no factor points the other way and the external gap changes slowly.",
+   "g10_relative_ranking": "On a six-month view EUR/SGD sits in the upper half of bearish euro crosses. EUR/USD has a stronger rate argument but a more crowded position, and EUR/CHF is a more direct hedge for the French election at a much higher cost in yield. EUR/SGD offers the widest gap in external balances at a moderate cost. Among ways to hold the Singapore dollar it ranks above USD/SGD, where US yields work against the position.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/SGD 1.3530",
+     "timeframe": "By 2027-06-30 (six months)",
+     "conditions": [
+      "The euro area's 12-month current account surplus falls to 1.2% of GDP or lower",
+      "The French ten-year spread over Germany widens to 165-175bp before 11 April, then eases",
+      "The ECB delivers no more than one further increase",
+      "Singapore keeps its band appreciating through the April statement"
+     ],
+     "path": "From 1.3670 at the end of January to about 1.3510 by 31 March, a low near 1.3450 in the weeks around the French first round on 11 April, then a partial recovery to 1.3530 by the end of June if the run-off does not produce a confrontation over French finances."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/SGD 1.4050",
+     "conditions": [
+      "The Federal Reserve signals in March that its increases are complete, and a mainstream candidate wins in France",
+      "A chip downturn or US tariffs cut Singapore's surplus and bring forward a flatter slope"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/SGD 1.3250",
+     "conditions": [
+      "Le Pen and Melenchon reach the run-off and the French spread moves above 200bp",
+      "Dutch gas trades above EUR 100 per megawatt-hour with storage depleted, pushing the euro area's current account close to balance"
+     ]
+    }
+   },
+   "path_expectation": "The decline should be slow and concentrated before mid-April. From 1.3670 at the end of January we expect about 1.3510 by 31 March as weak trade data accumulate and the candidate list is settled in early March. The low should come near 1.3450 in the weeks around the first round on 11 April. A partial recovery then takes the pair to 1.3530 by the end of June, if the run-off does not produce a confrontation over French finances. One complication is that Bank of America's base case includes National Assembly elections after the presidential vote [61], so political risk may not end on 25 April. Rebounds of 150-250 pips are likely along the way and should stall below the 1.3991-1.4031 band.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if: the euro area's 12-month surplus is at or below 1.2% of GDP; and the French spread exceeds 165bp before 5 March.",
+     "Increase to 4 if: both conditions for 3 are met; one main agency downgrades France before the vote; and Singapore steepens its band in January or April."
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if: Singapore's monthly trade surplus is below S$9bn in both the December and January releases; or the French spread falls below 120bp for ten sessions; or the ECB raises rates on 18 March and signals another increase.",
+     "View ends if: two consecutive daily closes above 1.4040."
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+222 pips / +1.62% for a short from spot 1.37523 to 1.3530; +300 pips from an entry at 1.3830",
+    "downside_case_loss": "-298 pips / -2.16% for a short from spot if the pair rises to 1.4050 (the upside case is the adverse case for this view); -210 pips from 1.3830 at the 1.4040 exit level. The downside case at 1.3250 is a gain for a short: +502 pips / +3.65% from spot, +580 pips from 1.3830",
+    "risk_reward_ratio": "From spot: 222 against 298 pips, or about 0.7 to 1 before carry. From 1.3830: 300 against 210 pips, or 1.4 to 1 before carry, and close to 1 to 1 if the full six months of carry are paid",
+    "expected_value": "Probability-weighted 50/25/25. From spot: +162 pips before carry, +110 pips after about 52 pips of carry. From 1.3830: +243 pips before carry, +191 pips after carry",
+    "asymmetry_assessment": "The positive expectation depends on the 25% downside case, a French shock. Without it this is a slow trade whose cost of carry takes nearly a quarter of the base-case gain from spot."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "Two banks with published forecasts for this pair: OCBC (1 December 2026) has 1.38 for March, 1.37 for June, 1.40 for September and 1.42 for December 2027; UOB (early December 2026) has 1.39 for each quarter of 2027. This is a two-bank sample, not a full survey. [20][21]",
+   "bank_consensus_forecast_source": "OCBC Group Research (Research Monitor, 1 December 2026) and UOB Global Economics & Markets Research (Quarterly Global Outlook 1Q 2027)",
+   "our_tactical_view": "Bearish, conviction 2: a modest decline driven by January data and a one-sided risk around the Singapore policy statement.",
+   "our_strategic_view": "Bearish, conviction 2: gradual weakness driven by the external balance and French political risk, with the pressure most likely to build into the first round on 11 April.",
+   "divergence_direction": "Below consensus for the first quarter. Both banks' March forecasts sit above the year-end rate of 1.37523. For June, OCBC is slightly below it and UOB above.",
+   "divergence_magnitude": "End-March 2027: our 1.3510 is -290 pips against OCBC (1.38) and -390 pips against UOB (1.39). End-June 2027: our 1.3530 is -170 pips against OCBC (1.37) and -370 pips against UOB (1.39). The March forecasts are about 0.3% (OCBC) and 1.1% (UOB) above the year-end rate, while we expect a lower pair.",
+   "why_we_differ": "Both sets of forecasts were published before the December ECB decision, Spain's sharp fall in December inflation and Singapore's November core inflation surprise. We also give more weight to the external balance: the euro area's surplus is shrinking faster than official forecasts assume, while Singapore's is at a record. OCBC's recovery from the third quarter assumes the euro rebounds once political and energy risks fade. We do not dispute that possibility, but it lies beyond the period in which we expect French risk to peak. Where others stand on the euro leg: French politics keeps Bank of America in the bearish camp until roughly mid-2027, with improvement pencilled in for the second half [61]. Any euro rebound is a late-2027 story at National Bank of Canada, which cut its numbers in December [62]. The opposing risk comes from rates: J.P. Morgan Asset Management's central case still contains a last quarter-point ECB step in March [60], which we put at 40%.",
+   "payoff_if_right": "A gradual decline in the pair while forecasters wait for stability, with most of the gain likely before the French first round. The yield cost of roughly 65-100bp a year reduces the return.",
+   "risk_if_wrong": "A Federal Reserve hold in January or a clear easing of Iran tensions would trigger covering of euro shorts and lift the pair towards the bank forecasts, with the yield cost adding to the loss."
+  },
+  "cross_horizon_consistency": {
+   "aligned": true,
+   "tactical_stance": "Bearish",
+   "strategic_stance": "Bearish",
+   "explanation": "Both horizons point to a lower pair at conviction 2, but for different reasons. The near-term score of -0.1458 comes mainly from inflation and growth data, with positioning as a partial offset. The longer-term score of -0.1724 comes mainly from the external balance, with French political and fiscal risk in support. Only the external balance is Bearish on both horizons, so agreement in direction should not be read as one argument confirmed twice. A tension to keep in view: US dollar funding scores Neutral with a small weight, yet the pair has moved about 70% as much as EUR/USD over one and three months. A 2% rebound in EUR/USD would, on that ratio, lift EUR/SGD by about 190 pips to around 1.3945, beyond the tactical exit level. Holders of this position own more US dollar risk than the factor weights suggest. Two exits, one per horizon, are deliberate: a squeeze can end the tactical view without disproving the external-balance argument.",
+   "inflection_point": "No change of direction between the horizons. The most likely turning point for the strategic view is the period around the French run-off on 25 April and the ECB decision on 29 April 2027.",
+   "trading_implication": "Keep exposure modest through January, when crowded euro shorts could be squeezed. Reassess after the Singapore statement and the ECB decision on 4 February, and treat the French vote as the point at which the longer view needs to be tested again. Tactical trade plan: sell EUR/SGD at 1.3830; the order lapses at the close on 2027-01-26, ahead of the Federal Reserve decision, and if it is not filled we accept missing the trade. Target 1.3670. Exit on two consecutive daily closes above 1.3930, which lies beyond the 21-25 December closes and 1.6 normal days above entry. Size is half of a normal position: a 100-pip loss on EUR 1 million is SGD 10,000, and because the exit needs two closes, allow for a loss of about 160 pips when sizing. Strategic trade plan: sell EUR/SGD at 1.3830, as a second unit separate from the tactical one; this order stays open until 2027-03-05, the French sponsorship deadline. Target 1.3530. If the pair trades at 1.3450 around the first round, close the position then, because we expect that low to be temporary. Exit on two consecutive daily closes above 1.4040, just beyond the 1.3991-1.4031 resistance band. Size is half of a normal position: the distance to the exit is about twice that of the tactical unit, so equal risk means about half its notional."
+  },
+  "forward_vs_spot": {
+   "current_spot": 1.37523,
+   "forward_1m": "1.3743 (-0.07% from spot; indicative interest-parity estimate, not a market quote)",
+   "forward_3m": "1.3726 (-0.19% from spot; indicative interest-parity estimate, not a market quote)",
+   "forward_6m": "1.3701 (-0.38% from spot; indicative interest-parity estimate, not a market quote)",
+   "expected_rate_3m": "1.3510",
+   "expected_rate_6m": "1.3530",
+   "edge_3m": "-216 pips (favours a short). The 1-month edge is -73 pips, on an expected rate of 1.3670. The pair trades at a small implied discount because euro rates exceed Singapore's, and that discount is the hurdle a short must beat. Our expected rate is below it at every tenor.",
+   "edge_6m": "-171 pips (favours a short). The edge is largest at three months and shrinks by six, which argues for closing around the French vote and not holding passively into June."
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-04",
+   "event": "Singapore advance GDP estimate, fourth quarter and full year 2026",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "The survey median is 5.5% on the year and we look for 5.7%. A beat would strengthen the case for a firmer currency band ahead of the January policy statement and push the pair lower. A print below 5.0% would weaken that argument and lift it.",
+   "priced_in": "Partially",
+   "citations": [
+    15,
+    26
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "event": "Euro-area flash inflation for December 2026",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "We expect 3.3-3.5% after 3.7% in November, following a 0.7-point drop in Spain. A figure at or below 3.4% would reduce the odds of an ECB increase on 18 March and narrow the euro's yield advantage over Singapore. A result of 3.8% or more would do the opposite and could start a squeeze.",
+   "priced_in": "Partially",
+   "citations": [
+    6,
+    7,
+    11
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "event": "US employment report for December 2026",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Both",
+   "rationale": "November payrolls fell by 6,000. A second negative figure would cut the odds of a January Federal Reserve increase and lift the euro by more than the managed Singapore dollar, raising the pair. A firm report would confirm the increase and remove the nearest trigger for a euro squeeze.",
+   "priced_in": "Partially",
+   "citations": [
+    44
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "event": "Euro-area international trade in goods for November 2026",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "October showed a deficit of EUR 18.3bn as energy imports doubled from a year earlier. Another large deficit would support our view that the current account surplus is heading towards 1% of GDP, which widens the contrast with Singapore's record surplus.",
+   "priced_in": "Not priced",
+   "citations": [
+    5,
+    9
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "event": "Singapore non-oil domestic exports for December 2026",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "November growth of 28.3% fell well short of forecasts, and shipments to the EU were lower than a year earlier. A rebound would show that the miss reflected lumpy pharmaceutical orders and would weigh on the pair. A second miss would suggest US chip rules are starting to bite and would support it.",
+   "priced_in": "Not priced",
+   "citations": [
+    27,
+    43
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "event": "ECB account of the December policy meeting",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The split behind the December increase has not been disclosed. Evidence of several opponents would reduce expectations for 18 March and weigh on the pair, while support for a larger move would raise them. The Singapore leg is unaffected, so the reaction would pass straight through the euro.",
+   "priced_in": "Not priced",
+   "citations": [
+    1,
+    4
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "event": "US hearings begin on proposed tariffs of up to 20% affecting Singapore",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "Signals that the full ceiling may apply would weigh on the Singapore dollar and lift the pair, since a higher tariff would reduce export income at a time when growth is already expected to slow. Signs of a negotiated lower rate would remove that support and favour the bearish view.",
+   "priced_in": "Not priced",
+   "citations": [
+    42
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Federal Reserve policy decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Both",
+   "rationale": "An increase was more than 85% priced on 31 December, so delivery alone should have limited effect on the cross. Tougher guidance would hurt the euro more than the managed Singapore dollar. A surprise hold would force covering of euro shorts and is the clearest near-term risk to the bearish view.",
+   "priced_in": "Partially",
+   "citations": [
+    31,
+    44
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "event": "Monetary Authority of Singapore policy statement (latest possible date; exact day not confirmed)",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Quote",
+   "rationale": "We put the chance of a steeper band at 18%, against 10.5% in the December survey, and see almost no chance of a flatter one. An increase would lift the Singapore dollar against the whole basket, including the euro. An unchanged band with a warning about first-quarter inflation would be mildly supportive of the currency.",
+   "priced_in": "Partially",
+   "citations": [
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "event": "ECB policy decision, the last under President Lagarde",
+   "expected_impact": "Neutral",
+   "which_leg_affected": "Base",
+   "rationale": "A hold at 2.75% is expected, and a departing president is unlikely to bind her successor. The pair would react mainly to any change in tone about March. Language that dismisses the need for further increases would weigh on the euro and reduce its yield advantage over Singapore.",
+   "priced_in": "Fully",
+   "citations": [
+    1,
+    10,
+    53
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "event": "Fitch review of France expected by the end of February (exact day not confirmed)",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "France is rated A+ with a negative outlook, and Fitch expects public debt to keep rising. A downgrade during the campaign would widen French spreads and sharpen the contrast with AAA-rated Singapore. An affirmation would bring limited relief because the election would still lie ahead.",
+   "priced_in": "Partially",
+   "citations": [
+    37,
+    41
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "event": "Federal Reserve policy decision with new projections",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Both",
+   "rationale": "The December median of 4.6% for end-2027 implies further increases. A lower median would mark the peak and lift the euro leg by more than the Singapore dollar, which is the main route to the strategic upside case. An unchanged or higher median would keep the pressure on the euro into the French vote.",
+   "priced_in": "Partially",
+   "citations": [
+    56
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "ECB policy decision, the first under President Hernandez de Cos",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "About half of a 25bp increase was priced on 28 December, so either outcome would move the euro. A hold would confirm that the peak has been reached and weigh on the pair. An increase to 3.00% would widen the yield gap over Singapore and is the main scheduled threat to the strategic view.",
+   "priced_in": "Partially",
+   "citations": [
+    3,
+    11,
+    49,
+    53
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "event": "French presidential election, first round",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Polling in mid-December pointed to a possible run-off between Marine Le Pen and Jean-Luc Melenchon, the outcome most likely to unsettle French bonds. Singapore has no matching domestic risk and could attract defensive flows, so the discount should appear in the euro leg as the vote approaches.",
+   "priced_in": "Partially",
+   "citations": [
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "event": "French presidential election, run-off",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The result is close to binary for the euro. A mainstream winner would remove the political discount and lift the pair, as happened after the 2017 vote. A victory for either political extreme would prolong the pressure and bring the ECB's bond-market backstop into discussion at its next meeting.",
+   "priced_in": "Not priced",
+   "citations": [
+    34,
+    35
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "event": "ECB policy decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The meeting comes four days after the French run-off. If spreads are orderly, attention returns to whether a final increase is still needed, which would matter for the euro's yield advantage. If they are not, discussion of bond-market support would dominate, with an uncertain effect on the currency.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    12,
+    35
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "EUR/SGD records two consecutive daily closes above 1.3930",
+   "new_stance": "Tactical Neutral",
+   "mechanism": "The pair would have recovered the 21-25 December closes, showing that euro short-covering is stronger than Singapore's data advantage.",
+   "monitor_indicator": "EUR/SGD daily close (1.37523 on 31 December)",
+   "monitor_frequency": "Daily",
+   "probability_pct": 20
+  },
+  {
+   "condition": "EUR/SGD records two consecutive daily closes above 1.4040",
+   "new_stance": "Strategic Neutral",
+   "mechanism": "The first computed resistance band at 1.3991-1.4031 would have failed and the external-balance gap would no longer be driving the exchange rate.",
+   "monitor_indicator": "EUR/SGD daily close (1.37523 on 31 December)",
+   "monitor_frequency": "Daily",
+   "probability_pct": 20
+  },
+  {
+   "condition": "Euro-area headline inflation prints at or above 3.8% and the market-implied chance of an ECB increase on 18 March exceeds 80%",
+   "new_stance": "Tactical Neutral",
+   "mechanism": "The inflation factor supplies two-thirds of the score, and a wider euro yield gap would compete with Singapore's band drift.",
+   "monitor_indicator": "Eurostat flash estimate and March pricing",
+   "monitor_frequency": "Monthly for inflation, daily for pricing",
+   "probability_pct": 12
+  },
+  {
+   "condition": "The Federal Reserve holds on 27 January",
+   "new_stance": "Tactical Neutral",
+   "mechanism": "Leveraged euro shorts of 84,354 contracts would be covered while the Singapore dollar, already near the top of its band, could not rise much against its basket.",
+   "monitor_indicator": "The policy statement and futures-implied odds",
+   "monitor_frequency": "Event, then daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The Monetary Authority flattens its slope by April or removes its warning that inflation risks are tilted upward",
+   "new_stance": "Strategic Neutral",
+   "mechanism": "The channel that turns Singapore's surplus into appreciation against the euro would weaken.",
+   "monitor_indicator": "The January and April policy statements",
+   "monitor_frequency": "Quarterly",
+   "probability_pct": 7
+  },
+  {
+   "condition": "Singapore's monthly trade surplus stays below S$9bn in both the December and January releases while the euro area's 12-month current account surplus returns above 1.6% of GDP",
+   "new_stance": "Strategic Neutral",
+   "mechanism": "The gap supplying 63% of the score would be closing from both sides.",
+   "monitor_indicator": "Singapore trade data and the ECB balance of payments",
+   "monitor_frequency": "Monthly",
+   "probability_pct": 7
+  },
+  {
+   "condition": "The French ten-year spread over Germany falls below 120bp for ten sessions, or a centre-right candidate leads Le Pen in two run-off polls",
+   "new_stance": "Strategic Neutral",
+   "mechanism": "Both French factors would lose their sign and the euro's political discount against AAA-rated Singapore would fade.",
+   "monitor_indicator": "The spread (about 145bp on 30 December) and run-off polls",
+   "monitor_frequency": "Daily for the spread, weekly for polls",
+   "probability_pct": 20
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "Euro-area headline and core inflation",
+   "current_level": "3.7% headline and 2.4% core (November 2026, final; the latest available)",
+   "confirms_if": "December headline at or below 3.4%",
+   "invalidates_if": "Headline at or above 3.8%",
+   "bilateral_importance": "Euro-area inflation is falling while Singapore's is rising, and that divergence supplies most of the tactical score",
+   "source": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+   "frequency": "Monthly (next on 6 January)"
+  },
+  {
+   "indicator": "MAS Core Inflation",
+   "current_level": "1.9% (November 2026, released 23 December)",
+   "confirms_if": "December print at or above 2.0%",
+   "invalidates_if": "1.5% or lower",
+   "bilateral_importance": "Singapore answers inflation through its exchange rate, so this figure acts on the pair directly",
+   "source": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf",
+   "frequency": "Monthly (December data due in late January; exact date not confirmed)"
+  },
+  {
+   "indicator": "Singapore dollar position in its policy band (bank estimates)",
+   "current_level": "About 0.2 percentage points from the assumed ceiling on OCBC's 18 December estimate [58], an old reading. UOB's separate model showed slightly more room on 26 November, at 1.57% over the centre [63], so the true distance is uncertain.",
+   "confirms_if": "Holds 1.5-2.0% above the mid-point",
+   "invalidates_if": "Falls below 1.0%",
+   "bilateral_importance": "Near the ceiling, a lower EUR/SGD needs euro weakness or a steeper band, not Singapore strength alone",
+   "source": "https://www.fxstreet.com/news/singapore-dollar-scope-for-further-gains-against-us-dollar-ocbc-202612182139",
+   "frequency": "Irregular bank notes"
+  },
+  {
+   "indicator": "ECB deposit rate minus one-month compounded SORA",
+   "current_level": "About 98bp (30 December 2026); 66bp on overnight SORA",
+   "confirms_if": "Stays below 130bp through March",
+   "invalidates_if": "Rises above 150bp",
+   "bilateral_importance": "This is the cost of a short, and above 150bp it would exceed the band's estimated 1.25% annual drift",
+   "source": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "French-German ten-year spread",
+   "current_level": "About 145bp (30 December 2026)",
+   "confirms_if": "Above 165bp before 5 March",
+   "invalidates_if": "Below 120bp for ten sessions",
+   "bilateral_importance": "It separates a euro area with a sovereign problem from an AAA-rated counterpart, so the discount is not diluted by similar risk on the other leg",
+   "source": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Dutch gas price and EU storage",
+   "current_level": "About EUR 65.8 per megawatt-hour (31 December 2026); storage 54.55% (29 December)",
+   "confirms_if": "Above EUR 80, or storage below 40% by 1 February",
+   "invalidates_if": "Below EUR 50 for two weeks",
+   "bilateral_importance": "Oil hurts both legs and largely cancels, while European gas falls on the euro alone",
+   "source": "https://voltstack.energy/insights/eu-gas-storage-tracker-winter-2026",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Leveraged-fund euro positioning",
+   "current_level": "Net short 84,354 contracts (28 December 2026)",
+   "confirms_if": "The short falls below 60,000 with EUR/SGD still below 1.3830",
+   "invalidates_if": "The short falls below 40,000 with EUR/SGD above 1.3930",
+   "bilateral_importance": "All measurable positioning in this pair is on the euro side, so any squeeze runs in one direction",
+   "source": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "frequency": "Weekly"
+  }
+ ],
+ "assumptions": [
+  "Price data: daily prices for 130 weekday sessions from 2026-07-03 to 2026-12-31, with no weekend sessions to remove. Spot is 1.37523 at the 31 December close, one day before the valuation date because 1 January is a market holiday. Every level, distance and target is measured from that close.",
+  "Averages and bands: moving averages are simple averages of trading-day closes. Averages and resistance bands are computed from 4,963 weekday sessions between 2007-12-24 and 2026-12-31, and volatility is annualised on 252 days.",
+  "Support shortfall: eight resistance bands and no support band met the minimum of two turning points. Round numbers are used below spot and are weaker evidence.",
+  "A data caveat: the history is recorded as 1,018 weekly and 504 monthly observations. The monthly count exceeds the roughly 229 calendar months in the stated span, so it is either mislabelled or drawn from a longer history. It does not affect spot, the daily averages or the targets, but touch counts that include monthly turning points deserve some caution.",
+  "Stances: the pair's recent price performance played no part in any factor stance. Prices are used only for levels, sizing and market context.",
+  "Scoring: scores multiply stance (+1, 0 or -1) by confidence and weight. Totals at or below -0.10 are Bearish and totals at or above +0.10 are Bullish. Weights were changed for factors 5, 6 and 10 for the reasons given above.",
+  "Targets: they are our judgement, cross-checked against expected paths for EUR/USD and USD/SGD. Those paths multiply to 1.3669 at one month, 1.3507 at three and 1.3533 at six.",
+  "Implied volatility: none exists for this pair on any exchange. Carry-to-volatility ratios use realised volatility and are not comparable with implied-based ratios elsewhere. Euro-dollar option figures describe the euro leg only.",
+  "Forwards: no quoted forward was available. Outrights are interest-parity estimates that assume no cross-currency basis.",
+  "Singapore policy: there is no policy interest rate. Overnight SORA of 2.0935% was inflated by year-end funding, and one-month compounded SORA of 1.7692% is the better guide. The slope, width and position of the band are bank estimates, because the Monetary Authority publishes none of them.",
+  "Dates: 29 January 2027 is the latest possible date for the Singapore statement, and the exact day may be earlier. ECB dates are from the bank's published schedule. The date of the Fitch review is not confirmed.",
+  "Positioning: the last survey reading for the Singapore dollar, from 1 October 2026, is too old to describe current positions. Euro futures data are for 28 December and miss the final three sessions of the year.",
+  "Trade data: bilateral goods trade is from the IMF Direction of Trade Statistics for 2025. Euro-area and Singapore reports of the same flows differ because of re-exports, freight costs and classification. We found no current figures for bilateral portfolio holdings.",
+  "Secondary sources: Singapore's November export details and the January Federal Reserve probability come from press reports and are best available, flagged. No published consensus for the euro-area December inflation release was found. The publication date of the Bank of America outlook was not visible in the text we read.",
+  "Forecast comparison: it covers two banks, both of which published before the December ECB meeting.",
+  "Probabilities: those for scenarios, invalidators and policy decisions are our judgements and are not derived from option prices."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "ECB monetary policy decisions, 17 December 2026",
+   "publisher": "European Central Bank (Banca d'Italia copy)",
+   "url": "https://www.bancaditalia.it/media/bce-comunicati/documenti/2026/ecb-mp261217-en.pdf?language_id=1",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 2,
+   "title": "Monetary policy statement and press conference, 17 December 2026",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 3,
+   "title": "Eurosystem staff macroeconomic projections for the euro area, December 2026",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 4,
+   "title": "Monetary policy accounts (index and publication dates)",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/accounts/html/index.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 5,
+   "title": "Euro area monthly balance of payments, October 2026",
+   "publisher": "European Central Bank (Banque de France copy)",
+   "url": "https://www.banque-france.fr/system/files/2026-12/ecb-press-release_20261218_Euro-area-monthly-balance-of-payments-October-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "Annual inflation in the euro area, November 2026 (final)",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 7,
+   "title": "Flash estimate of the Consumer Price Index, December 2026",
+   "publisher": "Instituto Nacional de Estadistica",
+   "url": "https://ine.es/dyngs/Prensa/en/adIPC1226.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 8,
+   "title": "Euro zone growth slows to six-month low in December (Reuters, 16 December 2026)",
+   "publisher": "Euronext Live (Reuters)",
+   "url": "https://live.euronext.com/en/financial-news/euro-zone-growth-slows-six-month-low-december-new-orders-confidence-improve-pmi",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 9,
+   "title": "Euro area international trade in goods, October 2026",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/6-16122026-ap",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 10,
+   "title": "ECB likely to pause rate hikes at next meeting, Stournaras says (Reuters, 24 December 2026)",
+   "publisher": "WTVB (Reuters)",
+   "url": "https://wtvbam.com/2026/12/24/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 11,
+   "title": "Euro zone yields hold steady, 28 December 2026",
+   "publisher": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 12,
+   "title": "Euro yields hover near 1-month highs, capping inflation-scarred 2026",
+   "publisher": "Investing.com",
+   "url": "https://ng.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-2878941",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 13,
+   "title": "MAS Monetary Policy Statement, October 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/news/monetary-policy-statements/2026/mas-monetary-policy-statement-14oct26",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 14,
+   "title": "Advance Release Calendar",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/monetary-policy/advance-release-calendar",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 15,
+   "title": "Survey of Professional Forecasters, December 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/-/media/mas-media-library/monetary-policy/mas-survey-of-professional-forecasters/2026/survey-writeup-dec-2026-web.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 16,
+   "title": "Consumer Price Developments in November 2026",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/-/media/mas-media-library/news/consumer-price-developments/2026/consumer-price-developments-in-november-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "title": "Domestic Interest Rates (SORA and compounded SORA)",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://eservices.mas.gov.sg/statistics/dir/DomesticInterestRates.aspx",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 18,
+   "title": "SGS Benchmark Prices and Yields",
+   "publisher": "Monetary Authority of Singapore",
+   "url": "https://eservices.mas.gov.sg/statistics/fdanet/BenchmarkPricesAndYields.aspx",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 19,
+   "title": "Macro Note: MAS keeps policy settings unchanged, 14 October 2026",
+   "publisher": "UOB Global Economics & Markets Research",
+   "url": "https://www.uobgroup.com/assets/web-resources/research/pdf/MN_261014A.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 20,
+   "title": "Quarterly Global Outlook 1Q 2027",
+   "publisher": "UOB Global Economics & Markets Research",
+   "url": "https://www.uob.com.sg/assets/web-resources/research/pdf/QGO-1Q2027.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 21,
+   "title": "Research Monitor, 1 December 2026",
+   "publisher": "OCBC Group Research",
+   "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/gbc/pdf/research%20monitor/research%20monitor%20(1dec26).pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 22,
+   "title": "Asia FX outlook 2027: rotation underway, but tech currencies should lead",
+   "publisher": "ING Think",
+   "url": "https://think.ing.com/articles/asia-fx-outlook-2027-rotation-underway-but-tech-currencies-should-lead/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 23,
+   "title": "Get Latest Data: International Accounts",
+   "publisher": "Singapore Department of Statistics",
+   "url": "https://www.singstat.gov.sg/find-data/get-latest-data",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 24,
+   "title": "IMF Executive Board concludes 2026 Article IV consultation with Singapore",
+   "publisher": "International Monetary Fund",
+   "url": "https://www.imf.org/en/news/articles/2026/07/20/pr26253-singapore-imf-executive-board-concludes-2026-article-iv-consultation",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 25,
+   "title": "Performance of the Singapore economy in the third quarter of 2026",
+   "publisher": "Ministry of Energy, Trade and Industry, Singapore",
+   "url": "https://www.singstat.gov.sg/files/b02be060-682d-41bf-8a76-5dd2f98c89b3.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 26,
+   "title": "Notice: advance GDP estimates for the fourth quarter of 2026",
+   "publisher": "Singapore Department of Statistics",
+   "url": "https://www.singstat.gov.sg/files/c52f67c4-87ce-44a9-bdbd-114353f365e7.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 27,
+   "title": "Singapore export growth slows to 28% as electronics jump 149% (reporting Enterprise Singapore's 17 December release)",
+   "publisher": "MLQ",
+   "url": "https://mlq.ai/news/singapore-export-growth-slows-to-28-as-electronics-jump-149/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 28,
+   "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
+   "publisher": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/europe-gas-jumps-fresh-iran-102447431.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 29,
+   "title": "EU gas storage tracker, winter 2026",
+   "publisher": "Voltstack",
+   "url": "https://voltstack.energy/insights/eu-gas-storage-tracker-winter-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 30,
+   "title": "EU-Singapore Trade and Investment Booklet 2026",
+   "publisher": "European External Action Service",
+   "url": "https://www.eeas.europa.eu/delegations/singapore/eu-singapore-trade-and-investment-booklet-2026_en?s=178",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 31,
+   "title": "Traders in Financial Futures, futures only, Chicago Mercantile Exchange",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 32,
+   "title": "Global investors stay bullish in December despite AI fears, BofA survey",
+   "publisher": "Kitco (Reuters)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 33,
+   "title": "Bears maintain grip on oil-importing Asian currencies as crude prices bite, Reuters poll",
+   "publisher": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/bears-maintain-grip-on-oilimporting-asian-currencies-as-crude-prices-bite-reuters-poll-4926515",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 34,
+   "title": "Ifop-Fiducial presidential voting intentions, 14-16 December 2026",
+   "publisher": "Ifop (Sud Radio)",
+   "url": "https://www.sudradio.fr/wp-content/uploads/2026/12/123025-Resultats-detailles-sondage-presidentielle-16-dec-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 35,
+   "title": "Presidentielle 2027: calendrier, dates, candidats, vote",
+   "publisher": "Toute l'Europe",
+   "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 36,
+   "title": "10-year OAT / German Bund spread, 30 December 2026",
+   "publisher": "Ideal Investisseur",
+   "url": "https://www.ideal-investisseur.fr/en/markets/oat-bund-spread.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 37,
+   "title": "Fitch revises France's outlook to negative, affirms at A+",
+   "publisher": "EconomyNext",
+   "url": "https://economynext.com/fitch-revises-frances-outlook-to-negative-affirms-at-a-288898/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 38,
+   "title": "S&P revises outlook on France to negative, affirms A+ (27 November 2026)",
+   "publisher": "Cbonds",
+   "url": "https://cbonds.com/news/4198251/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 39,
+   "title": "Autumn 2026 Economic Forecast",
+   "publisher": "European Commission",
+   "url": "https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 40,
+   "title": "Analysis of Revenue and Expenditure, Financial Year 2026",
+   "publisher": "Ministry of Finance, Singapore",
+   "url": "https://isomer-user-content.by.gov.sg/137/1f5609f8-a729-4fdb-aa82-0ad22b6a3c32/fy2026_analysis_of_revenue_and_expenditure_2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 41,
+   "title": "Fitch affirms Singapore at AAA; outlook stable",
+   "publisher": "Slipcase (Fitch Ratings release)",
+   "url": "https://www.slipcase.com/view/fitch-affirms-singapore-at-aaa-outlook-stable.604025",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 42,
+   "title": "Singapore challenges US proposal of tariffs of up to 20%",
+   "publisher": "MarketReview",
+   "url": "https://www.marketreview.com/news/singapore-us-export-tariffs/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 43,
+   "title": "US requires chip export licences for Singapore, Malaysia, Thailand, Indonesia and Brazil",
+   "publisher": "The Online Citizen",
+   "url": "https://news.theonlinecitizen.com/2026/11/17/us-requires-chip-export-licences-for-singapore-malaysia-thailand-indonesia-and-brazil-over-diversion-risk",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 44,
+   "title": "Stock market live updates, 31 December 2026",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 45,
+   "title": "Factors Affecting Reserve Balances (H.4.1), 30 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/h41/current/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 46,
+   "title": "Singapore's core inflation rate rises to 1.9% in November, above forecast",
+   "publisher": "The Star (Reuters)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/23/singapore039s-core-inflation-rate-rises-to-19-in-november-above-forecast",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 47,
+   "title": "Economists reiterate MAS hold call after November core inflation beats expectations",
+   "publisher": "Longbridge (The Business Times)",
+   "url": "https://longbridge.com/en/news/309584596",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 48,
+   "title": "OCBC view on the Singapore dollar, 18 December 2026",
+   "publisher": "FinScans",
+   "url": "https://finscans.com/news/2026/12/18/usdsgd-faces-downward-pressure-as-ocbc-targets-12870",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 49,
+   "title": "ECB review: Higher inflation projections keep March in play, 17 December 2026",
+   "publisher": "MUFG Research",
+   "url": "https://www.mufgresearch.com/fx/fx-focus-ecb-review-higher-inflation-projections-keep-march-in-play-17-december-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 50,
+   "title": "Oil braces for 2027 surplus as year ends on fresh Iran threats",
+   "publisher": "Free Malaysia Today (Bloomberg)",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/31/oil-braces-for-2027-surplus-as-year-ends-on-fresh-iran-threats",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 51,
+   "title": "CBOE Volatility Index (VIXCLS)",
+   "publisher": "FRED, Federal Reserve Bank of St. Louis",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2021-12-31",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 52,
+   "title": "ECB to hike rates on December 17 and again next quarter, economists say (Reuters poll, 9 December 2026)",
+   "publisher": "KELO (Reuters)",
+   "url": "https://kelo.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 53,
+   "title": "Pablo Hernandez de Cos appointed President of the European Central Bank",
+   "publisher": "European External Action Service",
+   "url": "https://www.eeas.europa.eu/delegations/chile/pablo-hernandez-de-cos-appointed-president-european-central-bank_en",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 54,
+   "title": "France's 2027 budget adopted after 14 no-confidence motions rejected",
+   "publisher": "Euronews",
+   "url": "https://euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 55,
+   "title": "Secured Overnight Financing Rate data",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/25.json",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 56,
+   "title": "Summary of Economic Projections, 9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 57,
+   "title": "US funding markets face modest year-end stress but debt ceiling risks loom (Reuters, 18 December 2026)",
+   "publisher": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/us-funding-markets-face-modest-yearend-stress-but-debt-ceiling-risks-loom-5094742",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 58,
+   "title": "Singapore Dollar: Scope for further gains against US Dollar, OCBC (18 December 2026)",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/singapore-dollar-scope-for-further-gains-against-us-dollar-ocbc-202612182139",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 59,
+   "title": "Markets price in two ECB hikes by March, easing after summer (Reuters, 17 December 2026; background on ECB pricing)",
+   "publisher": "Yahoo Finance (Reuters)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/markets-price-two-ecb-hikes-081928813.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 60,
+   "title": "ECB: Third hike, but not necessarily the last",
+   "publisher": "J.P. Morgan Asset Management",
+   "url": "https://am.jpmorgan.com/us/en/asset-management/liq/insights/liquidity-insights/updates/ecb-third-hike-but-not-necessarily-the-last/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 61,
+   "title": "World at a Glance",
+   "publisher": "BofA Global Research",
+   "url": "https://research1.ml.com/C/?q=1LR9fcushtU",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 62,
+   "title": "Forex, December 2026",
+   "publisher": "National Bank of Canada",
+   "url": "https://www.nbc.ca/content/dam/bnc/taux-analyses/analyse-eco/mensuel/forex.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 63,
+   "title": "Singapore Dollar: Range-bound consolidation persists against US Dollar, UOB (26 November 2026)",
+   "publisher": "FXStreet",
+   "url": "https://www.fxstreet.com/news/singapore-dollar-range-bound-consolidation-persists-against-us-dollar-uob-202611261914",
+   "date_accessed": "2027-01-01"
+  }
+ ]
+}

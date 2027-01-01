@@ -1,0 +1,1847 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "EURCAD",
+  "base_currency": "EUR",
+  "quote_currency": "CAD",
+  "valuation_date": "2027-01-01",
+  "framework_version": "2.0",
+  "base_dossier_date": null,
+  "quote_dossier_date": null
+ },
+ "pair_convention": {
+  "spot_reference": "EUR/CAD 1.52513",
+  "spot_explanation": "EUR/CAD at 1.52513 (close of 31 December 2026) means 1 EUR = 1.52513 CAD. Rising = EUR strengthening vs CAD. Falling = EUR weakening vs CAD.",
+  "bullish_means": "pair RISES (EUR strengthens vs CAD)",
+  "bearish_means": "pair FALLS (EUR weakens vs CAD)",
+  "base_dossier_tactical_stance": "Bearish EUR, conviction 2 (score -0.2422)",
+  "quote_dossier_tactical_stance": "Bearish CAD, conviction 3 (score -0.2703)"
+ },
+ "executive_summary": "EUR/CAD closed 2026 at 1.52513 Canadian dollars per euro on 31 December, its lowest close in 52 weeks, and the pair is down 1.12% over one month, 4.67% over three months and 5.75% over six. Our tactical stance is Neutral, conviction 1 (score -0.0627), and our strategic stance is Neutral, conviction 1 (score +0.0156). The fall was a euro move and not a Canadian dollar rally: over three months EUR/USD lost 6.01% while the Canadian dollar also weakened, with USD/CAD up 1.42%. We are bearish on each currency separately because of US dollar strength, but that shared reason largely cancels in this cross. There is no rate gap to trade, with the ECB and the Bank of Canada both at 2.75% and Canadian two-year yields only about 16bp above German ones. Over four weeks we expect the pair to sit near 1.5200, with a slight downward lean from a heavy Canadian dollar short and Europe's winter gas exposure, partly offset by a likely Bank of Canada inflation downgrade on 27 January. Over six months, a euro-positive rates view is offset by the French presidential election of 11 and 25 April, and we again expect 1.5200 at end-June after a dip towards 1.5050-1.5100 around the first round. The main caveat is that the strategic balance rests on one judgement, that the Bank of Canada has finished hiking; if that is wrong, the score falls to -0.1092 and the stance becomes Bearish.",
+ "market_context": {
+  "spot": 1.52513,
+  "performance_1m": "-1.12%",
+  "performance_3m": "-4.67%",
+  "performance_6m": "-5.75%",
+  "performance_1y": "-5.73%",
+  "range_52w_low": 1.52292,
+  "range_52w_high": 1.63788,
+  "range_52w_percentile": 2,
+  "valuation_assessment": "The euro looks cheap against the Canadian dollar on price levels. Purchasing-power parity for 2025 puts fair value at 1.7417, which leaves the pair 12.4% below it. An older 2023 estimate that uses Germany as the euro proxy gives 1.6714, a gap of about 9%. Real effective exchange rates add little, because both currencies are low against their own recent history. The BIS index for the euro area was 101.82 in October 2026, at the 38th percentile since January 2024. Canada's was 95.03, the lowest monthly reading over the same period. Both figures are two months old and predate the December move. At 1.52513 the market prices similar central bank paths, a difficult winter for European energy and some French political risk. Valuation limits how far we would chase the pair lower over several months, but it did not slow the fourth-quarter decline and is not a timing signal.",
+  "positioning": {
+   "base_cftc_net": "-85,679 contracts non-commercial net on 28 December 2026 (about 10% of open interest; one-year percentile 19th, five-year percentile 4th); asset managers +238,972, leveraged funds -84,354",
+   "base_cftc_percentile": 19,
+   "quote_cftc_net": "-141,473 contracts non-commercial net on 28 December 2026 (about 44% of open interest; one-year percentile 18th, five-year percentile 16th); asset managers -98,647, leveraged funds -58,220",
+   "quote_cftc_percentile": 18,
+   "net_pair_implication": "Speculators are short both currencies, but the Canadian short is more than four times larger relative to its market. Asset managers are long euros and short Canadian dollars, which amounts to a long EUR/CAD position held in two pieces. The net implication is mildly negative for the pair: an unwind of real-money positions would push it lower on both legs.",
+   "crowding_assessment": "The crowding is in the Canadian short, which more than doubled from 65,095 contracts on 1 December. These figures do not capture the last three sessions of the year."
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_down",
+   "support_levels": [
+    1.51171,
+    1.495225,
+    1.4788,
+    1.45776,
+    1.43253
+   ],
+   "resistance_levels": [
+    1.564285,
+    1.58642,
+    1.60212,
+    1.620025,
+    1.635085
+   ],
+   "key_moving_averages": "Spot is below all four moving averages, which are simple averages of trading-day closes, and the 50-, 100- and 200-day averages are stacked bearishly. 200-week 1.53257 (spot 74 pips below, -0.49%); 50-day 1.55646 (313 pips below, -2.01%); 100-day 1.57975 (546 pips below, -3.46%); 200-day 1.59489 (698 pips below, -4.37%). The 200-week average is the level to watch: the previous week closed above it, and the last four daily closes of 2026 were below its current value. It is rising by about 7 pips a week, so with spot unchanged it would be near 1.5353 in four weeks. The 50-day average is moving the other way: if spot holds at 1.52513, it falls to about 1.5380 by 28 January. The two averages would then form a resistance band at roughly 1.5350-1.5380, which is why the tactical break level sits just above it at 1.5400.",
+   "chart_pattern": "Clear downtrend. An early-December study by StoneX's Forex.com found the cross resting on the floor of a falling weekly channel and saw room for a bounce to 1.5610 [65]. The bounce stopped short, at a high of 1.55873 on 10 December, and the pair has since made new lows. A normal day is 69 pips, the 14-day average true range, or about 0.45% of spot. Support zones (levels listed are zone midpoints): 1.50676-1.51666 (4 touches, 134 pips, -0.88%), 1.48864-1.50181 (7 touches, 299 pips, -1.96%), 1.47148-1.48612 (7 touches, 463 pips, -3.04%), 1.45047-1.46505 (7 touches, 674 pips, -4.42%), 1.42491-1.44015 (7 touches, 926 pips, -6.07%). Resistance zones: 1.56179-1.56678 (2 touches, 392 pips, +2.57%), 1.57941-1.59343 (2 touches, 613 pips, +4.02%), 1.59535-1.60889 (4 touches, 770 pips, +5.05%), 1.61550-1.62455 (5 touches, 949 pips, +6.22%), 1.63287-1.63730 (2 touches, 1,100 pips, +7.21%). The nearest support is a four-touch zone and a moderate obstacle; the seven-touch zone below it, which contains the 1.5000 round number, is much better established. Overhead, the first zone has only two touches, so the falling averages matter more than past pivots on the way up.",
+   "psychological_levels": [
+    1.5
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": 4.953,
+   "iv_3m": 4.677,
+   "iv_percentile": null,
+   "rv_1m": 4.97,
+   "rv_vs_iv": "Five-week implied volatility (4.953%, estimate) is level with 20-day realised (4.97%), and three-month implied (4.677%, estimate) is about 0.5 points above 60-day realised (4.16%). There is no meaningful premium for selling volatility at the front. EUR/CAD has no listed option: the implied figures are built from listed euro and Canadian dollar options and a realised correlation of 0.716, and this method tends to run low, so treat them as a floor.",
+   "risk_reversals": "No risk reversal is available for the cross itself. On the legs, 25-delta risk reversals at about five weeks were -0.97 vols for the euro and -0.02 for the Canadian dollar on 30 December, so option buyers are paying for protection against euro weakness only.",
+   "vol_term_structure": "Almost flat: about 4.953% at five weeks, 4.677% at three months and 4.761% at six months (estimates, 30 December). Three-month volatility is slightly below five-week volatility, even though that window reaches the French first round.",
+   "vol_regime": "Low vol: estimated implied volatility is below 5% at every maturity, and realised volatility rose only modestly during the fourth-quarter decline"
+  },
+  "recent_regime": "EUR/CAD held a 1.5980-1.6254 closing range from July to the start of October, then broke lower as both central banks moved towards hikes and Europe's energy bill rose. A rebound to a 1.58496 close on 9 November failed, and a smaller one to 1.55650 on 9 December faded within days. The pair fell on each of the last five sessions of the year. Volatility rose only modestly, which makes this a steady repricing of the euro and not a disorderly break. The US dollar legs explain the move: EUR/USD fell 2.71% over one month and USD/CAD rose 1.62%, so the euro lost more against the US dollar than the Canadian dollar did. Almost all of the six-month decline came after 30 September, when the pair closed at 1.61255; it has since fallen 874 pips, or 5.4%. Spot is the lowest close in 52 weeks (closing range 1.52513-1.63073, 0th percentile).",
+  "citations": [
+   "https://www.forex.com/en/news-and-analysis/canadian-dollar-at-risk-with-boc-hike-priced-in-usd-cad-eur-cad/",
+   "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "https://www.cftc.gov/dea/futures/deacmesf.htm"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 2.75,
+  "quote_policy_rate": 2.75,
+  "rate_differential_bps": 0,
+  "annualised_carry_bps": 8.2,
+  "pair_3m_iv": 4.677,
+  "pair_3m_iv_source": "Triangle estimate built from listed euro and Canadian dollar options on 30 December 2026 with a realised correlation of 0.716; not a market quote, and the method tends to run low. EUR/CAD has no listed option.",
+  "carry_to_vol_ratio": 0.02,
+  "carry_regime": "Neither working nor failing: holding costs do not reward or penalise either side",
+  "breakeven_move": "About 1 pip over 20 trading days and about 3 pips over three months. One average day of 69 pips outweighs several years of roll.",
+  "forward_points": {
+   "1m": "-1.0 pips (outright 1.52503)",
+   "3m": "-3.1 pips (outright 1.52482)",
+   "6m": "-6.3 pips (outright 1.52450)"
+  },
+  "carry_assessment": "Carry is absent from this pair, so spot direction is the whole return. Policy-rate carry is 0bp a year (ECB deposit rate 2.75%, Bank of Canada overnight target 2.75%). The futures roll was -8.2bp annualised on 30 December, measured between the March and April 2027 contracts. The later contract is fractionally lower, so a long EUR/CAD position earns about 8bp a year. This figure combines the interest differential with any cross-currency basis and is not the policy gap. The carry-to-volatility ratio is 0.0 on policy rates against three-month implied volatility of 4.677% (estimate); using the futures roll, it is about 0.02. The forwards are derived from the futures roll, not from dealer quotes. Anyone who needs to hedge EUR/CAD can do so at almost no carry cost in either direction."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.24,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.24,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 54,
+    "evidence_type": "rates",
+    "bilateral_analysis": "There is no policy gap to trade: both central banks sit at 2.75% after December hikes, and neither is expected to move in the next four weeks. Two-year yields put Canada about 16bp above Germany (3.23% on 30 December against 3.07% on 31 December), which is small next to the gaps either currency faces against the US dollar. Both front ends hold some tightening that we doubt. We see 10-15bp to come out of Canadian pricing and 5-10bp out of German pricing, so the net shift in the pair's favour is only about 5bp. The order of events also splits the signal: euro-area flash inflation on 6 January can lower ECB pricing first, while Canadian CPI on 18 January and the Bank of Canada decision on 27 January can lower Canadian pricing later. A differential this narrow, with offsetting repricing on each side, does not support a direction.",
+    "key_bilateral_metrics": [
+     "Policy rates: ECB deposit rate 2.75%, Bank of Canada overnight target 2.75%; differential 0bp (30 December)",
+     "Two-year yields: Germany 3.07% (31 December), Canada 3.23% (30 December); gap about -16bp",
+     "Ten-year yields: Germany 3.29% (31 December), Canada 3.72% (30 December); gap about -43bp",
+     "Overnight index swaps on 31 December: 9.2% chance of a Bank of Canada hike on 27 January",
+     "ECB-dated futures on 30 December: 96% chance of no change on 4 February"
+    ],
+    "what_is_priced": "Holds are almost fully priced for 27 January in Canada and 4 February in the euro area. What remains unpriced is a modest loss of later tightening on both sides, and the net effect of about 5bp is too small to score.",
+    "citations": [
+     1,
+     7,
+     8,
+     10,
+     40,
+     44
+    ]
+   },
+   "strategic": {
+    "stance": "Bullish",
+    "confidence": 52,
+    "evidence_type": [
+     "rates",
+     "policy_comms"
+    ],
+    "bilateral_analysis": "Futures place both policy rates near 2.90% once the March meetings are done, the Bank of Canada on 3 March and the ECB on 18 March. We disagree with the Canadian half of that symmetry. Core inflation of 1.7-2.0%, unemployment of 6.4% and a policy rate already at the middle of the Bank's 2.25-3.25% neutral range point to no Canadian hike through June. For the ECB we put 35% on no further hike by June, 45% on one and 20% on two or more, an expected 21bp that is close to market pricing. The pair would therefore move from rate parity to a euro advantage of roughly 20bp by mid-year, where the market sees little or none. Canada's two-year yield stands 48bp above its policy rate against 32bp in Germany, so Canadian yields have more to lose if neither bank delivers. Confidence stays near 50 because we rate a March ECB hike at 40%, below the market, and because RBC and Scotiabank both forecast further Canadian hikes.",
+    "key_bilateral_metrics": [
+     "Implied rate after the March meetings: about 2.90% for each central bank (30-31 December)",
+     "Our June expectation: Bank of Canada 2.75%, ECB about 2.96% on a probability-weighted basis",
+     "Two-year yield over policy rate: Canada +48bp, Germany +32bp",
+     "Swaps priced about 50bp of Bank of Canada hikes over twelve months on 31 December",
+     "Reuters reported 25-28bp of ECB tightening priced for 2027 after the 17 December decision"
+    ],
+    "what_is_priced": "The market prices near-identical paths to March and somewhat more Canadian than euro-area tightening over twelve months. We expect no Canadian hike through June, a gap to pricing of roughly 20bp in the euro's favour.",
+    "citations": [
+     6,
+     7,
+     9,
+     10,
+     12,
+     16,
+     40,
+     43,
+     44,
+     45
+    ]
+   },
+   "horizon_split": "The stance moves from Neutral to Bullish because the disagreement with market pricing concerns the March to June meetings. Inside four weeks both banks are expected to hold, and softer euro-area inflation can offset softer Canadian inflation.",
+   "carry_analysis": {
+    "reference": "See bilateral_carry_analysis for the full carry calculation.",
+    "note": "Policy-rate carry is 0bp a year, giving a carry-to-volatility ratio of 0.0 against three-month implied volatility of 4.677% (estimate). Using the futures roll (-8.2bp annualised, so a long EUR/CAD position earns about 8bp a year), the ratio is about 0.02."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Both economies are losing speed and both are disinflating, so the relative signal is weak. Canada looks softer on activity: fourth-quarter growth is tracking 0-0.5% annualised and the November output estimate is -0.1%, while survey data point to euro-area growth near 0.2% on the quarter. The euro area looks more exposed on inflation surprises: after Spain's flash measure dropped 0.7 points, we expect 3.3-3.5% for the December flash against November's 3.7%. For Canada we expect 2.3% on 18 January, close to November's 2.4%. The euro release is therefore the larger likely surprise, while the Canadian growth shortfall is the larger level problem. France, at 46.0 on the composite PMI, adds a weak spot inside the euro area that has no single Canadian equivalent. These forces pull in opposite directions and neither clearly dominates over four weeks.",
+    "key_bilateral_metrics": [
+     "Headline inflation, November: euro area 3.7%, Canada 2.4%",
+     "Core inflation, November: euro area 2.4%; Canada CPI-trim 1.7% and CPI-median 2.0%",
+     "Latest annual GDP growth, third quarter: euro area 1.3%, Canada 1.6%",
+     "Fourth-quarter tracking: euro area about 0.2% q/q; Canada 0-0.5% annualised",
+     "Unemployment: euro area 6.6% (October), Canada 6.4% (November)"
+    ],
+    "what_is_priced": "Canada's November inflation miss and weak output estimate are already reflected in low January hike odds. A softer euro-area flash is only partly priced, since national figures are known but the aggregate is not.",
+    "citations": [
+     2,
+     11,
+     12,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Growth prospects for 2027 are close: official and poll forecasts for the euro area cluster at 1.2-1.4%, and we expect 1.2-1.5% for Canada, below the Bank of Canada's 2.0%. The clearer difference is in core inflation. Eurosystem staff project 2.8% for the euro area in 2027, whereas we see Canadian core holding at 1.7-2.2% because spare capacity limits pass-through. That gap matters mainly through central bank behaviour, which is already scored under policy and rates, so counting it again here would overstate the case. Each side also has its own drag: an energy bill and French weakness in the euro area, housing and US tariffs in Canada. Euro-area disinflation would cut ECB hikes but repair household incomes, leaving its currency effect mixed. First-quarter euro-area wage data and Canadian core inflation are the readings most likely to break the balance.",
+    "key_bilateral_metrics": [
+     "2027 growth: ECB staff 1.4% for the euro area; Bank of Canada October projection 2.0% for Canada",
+     "2027 core inflation: ECB staff 2.8%; our Canadian range 1.7-2.2% through June",
+     "2027 headline inflation: ECB staff 3.1%; Bank of Canada October projection 3.1%",
+     "Canadian home sales -8.3% y/y and average hourly wages +2.4% y/y in November"
+    ],
+    "what_is_priced": "Consensus sees similar growth in both economies. Our Canadian growth view is about half a point below the official projection, but euro-area risks tied to energy and France are of comparable size.",
+    "citations": [
+     3,
+     13,
+     16,
+     58,
+     60
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is slightly lower strategically because wage pass-through in the euro area and tariff effects in Canada have longer to appear.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 54,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Neither currency is a haven and neither is responding much to equities. Over the last 60 trading days the correlation of daily returns with the S&P 500 was -0.11 for EUR/USD and -0.04 for USD/CAD, so the two legs give the cross almost no net exposure to global risk appetite. The backdrop is calm in equities and less so in credit: the VIX closed at 16.82 on 30 December, while the US investment-grade spread of 0.96% was near the top of its 2026 range. A technology-led sell-off would hurt Canada through its US links, but the euro area would suffer through trade and weaker confidence. An energy-led shock would matter more for this pair, yet it works through the terms of trade and is scored there. With both sensitivities close to zero, we have no basis for a directional call from sentiment.",
+    "key_bilateral_metrics": [
+     "VIX 16.82 on 30 December 2026 (21.85 on 30 November)",
+     "60-day correlation with the S&P 500: EUR/USD -0.11, USD/CAD -0.04",
+     "US investment-grade spread 0.96% on 30 December (0.79% at end-2025)"
+    ],
+    "what_is_priced": "Equity volatility prices a quiet January while credit prices some late-cycle stress. That tension is real, but it does not separate the euro from the Canadian dollar.",
+    "citations": [
+     49,
+     53
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "The main tail risks for the first half are a second leg down in AI-related shares and a further rise in global bond yields. Their effects on EUR/CAD do not line up. An equity fall centred on the United States could bring European capital home and would weigh on Canada's largest export market, which would favour the euro. A bond-led shock would press on France and other indebted euro-area sovereigns, which would favour the Canadian dollar. Canada's stock market leans to energy and has little AI hardware exposure, which softens the first case. We cannot say in advance which shock arrives first, and a benign outcome would leave both currencies driven by rates. The factor therefore stays at zero until the source of the next stress is visible.",
+    "key_bilateral_metrics": [
+     "VIX 2026 closing range 14.21 to 35.89; latest 16.82 on 30 December",
+     "US investment-grade spread 2026 range 0.73% to 1.03%; latest 0.96% on 30 December",
+     "US ten-year yield 5.21% on 31 December, up 104bp in 2026"
+    ],
+    "what_is_priced": "Markets price steady equities alongside wide credit spreads. We expect at least one risk-off episode in the first half, but its effect on this pair depends on where it starts.",
+    "citations": [
+     49,
+     53,
+     61
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is a little lower strategically because two opposite stress scenarios have more time to develop.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.06,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Speculators are short both currencies, but the Canadian short is far heavier for the size of its market. On 28 December the non-commercial net short equalled about 44% of open interest in Canadian dollar futures and about 10% in euro futures. Asset managers add a second asymmetry: they are net long the euro and net short the Canadian dollar, which amounts to a long position in this cross. Most of the Canadian short was built during December, so its holders have little accumulated gain to protect them. A trade deal or a dovish Federal Reserve surprise would force buying of both currencies, with the larger relative effect in Canada. The offset is the leveraged-fund short in the euro, the largest in five years. On balance, an unwind would pull the pair lower.",
+    "key_bilateral_metrics": [
+     "Non-commercial net: euro -85,679 contracts (about 10% of open interest); Canadian dollar -141,473 (about 44%), 28 December",
+     "Asset managers: euro +238,972 contracts; Canadian dollar -98,647 contracts, 28 December",
+     "Leveraged funds: euro -84,354 contracts; Canadian dollar -58,220 contracts, 28 December",
+     "Canadian non-commercial short grew from 65,095 contracts on 1 December to 141,473 on 28 December"
+    ],
+    "what_is_priced": "Canadian dollar options showed no meaningful skew on 30 December, so a squeeze in the Canadian short carries no visible premium. Euro options did carry a premium for downside protection.",
+    "citations": [
+     21,
+     22
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 48,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Over several months the slower money matters more, and it is on the same side in both markets: long euros and short Canadian dollars. The euro long is exposed to the French election, when real-money investors tend to trim risk; a return to the early-November level would release about 94,000 contracts. The Canadian short is exposed to a US trade agreement or a turn in Federal Reserve policy. Securities flows support both currencies, with non-residents buying EUR 677bn of euro-area debt over twelve months and C$210.2bn of Canadian securities in ten months. Canadian pension funds have been cutting currency hedges, which sells Canadian dollars and would reverse if hedging costs fell. Equal policy rates mean a holder of this cross earns almost nothing while waiting. Timing is uncertain, which keeps confidence below 50.",
+    "key_bilateral_metrics": [
+     "Asset-manager euro long rose from 144,925 contracts on 3 November to 238,972 on 28 December",
+     "Asset-manager Canadian dollar position moved from -28,119 contracts on 1 December to -98,647 on 28 December",
+     "Net foreign purchases: euro-area debt EUR 677bn in the year to October; Canadian securities C$210.2bn in January-October",
+     "Canada's net securities inflow in October: C$45.7bn"
+    ],
+    "what_is_priced": "Neither a reduction in the asset-manager euro long nor a full cover of the Canadian short appears to be priced. Both would push the pair lower, but each needs a catalyst.",
+    "citations": [
+     21,
+     22,
+     23,
+     26,
+     57
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish. Tactical confidence is slightly higher because the Canadian short is recent and the tariff and central bank triggers fall in January; the French trigger comes later and is harder to time.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Short both legs, with the Canadian short more than four times larger relative to open interest. The net implication for the pair is mildly Bearish.",
+     "unwind_trigger": "A signed interim US-Canada tariff agreement, or a Federal Reserve hold on 27 January that forces short covering in both currencies.",
+     "historical_analogue": "CFTC data show the speculative Canadian dollar short of about 130,600 contracts on 9 December 2025 had become a small net long eight weeks later. That is evidence on the Canadian leg, not on this cross.",
+     "contrarian_case": "The crowd is short Canadian dollars because of tariffs and a cautious central bank. If Washington and Ottawa settle, both reasons weaken together, and a recently built short equal to 44% of open interest would have to be covered in a market much smaller than the euro's."
+    },
+    "strategic": {
+     "combined_positioning_signal": "Asset managers are long euros and short Canadian dollars at the same time, so a cut in real-money exposure would be negative for the pair on both legs.",
+     "unwind_trigger": "French polling or a rating downgrade that prompts investors to cut euro exposure, or a Federal Reserve peak signal that leads Canadian pension funds to rebuild hedges.",
+     "historical_analogue": "The speculative euro short fell from 157,791 contracts on 3 November 2026 to 85,679 on 28 December without a euro recovery against the US dollar, which shows that short covering alone does not guarantee a rebound.",
+     "contrarian_case": "The case against our stance is the euro leg: leveraged funds hold their largest euro short in five years. If France elects a mainstream president, that short and the political discount could unwind together and lift the euro faster than a Canadian squeeze lifts the Canadian dollar."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.09,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.18,
+   "weight_adjustment_reason": "Raised by 0.03 tactically (default 0.06) and 0.02 strategically (default 0.16) because the pair sets a large energy importer against a net energy exporter, so oil and gas move the two legs in opposite directions.",
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 53,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Energy separates these two currencies more cleanly than anything else in the near term. The euro area ran a EUR 18.3bn goods deficit in October as its energy bill doubled, while Canada posted a C$4.5bn goods surplus in the same month. Gas is the pressure point: EU storage stood at about 55% at year-end and the ban on Russian LNG under long-term contracts began on 1 January. Brent settled at USD 90.33 on 31 December after a 7% daily rise on reports that Washington was weighing new strikes on Iran. We put 25% on such strikes within four weeks; they would worsen Europe's import bill and raise Canadian export receipts. Canada's gain would be diluted by the discount on its heavy crude. The direct trade surplus the euro area runs with Canada, USD 11.6bn in 2025, is a slow-moving support and not a January driver.",
+    "key_bilateral_metrics": [
+     "Goods balance, October 2026: euro area -EUR 18.3bn, Canada +C$4.5bn",
+     "Brent USD 90.33 and WTI USD 80.87 at the 31 December settlement",
+     "Dutch front-month gas about EUR 65.7/MWh early on 31 December; EU storage 54.55% on 29 December",
+     "Western Canadian Select USD 22.40 below WTI on 11 December (an old reading, the latest found)",
+     "Bilateral goods trade, 2025 (IMF): euro-area exports to Canada USD 45.8bn, imports USD 34.2bn"
+    ],
+    "what_is_priced": "The 31 December jump put part of an Iran premium into crude. Gas at about EUR 66/MWh still assumes an orderly winter, which we consider too relaxed given low storage.",
+    "citations": [
+     24,
+     27,
+     28,
+     30,
+     31,
+     48
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Beyond the winter the energy argument starts to work both ways. The US Energy Information Administration sees Brent averaging USD 85 in 2027, and gas contracts for the second quarter traded below the front month on 31 December. Lower energy prices would ease the euro area's import bill and shrink Canada's export income, which favours the euro. Against that, the euro area must refill depleted gas storage without Russian long-term LNG, and we expect its current account surplus to drop towards 1.0% of GDP by the second quarter. Canada faces its own erosion from tariffs on autos and a wide range of other goods, with its small surplus likely to drift back to zero. A Gulf escalation remains the tail that would hurt the euro most. Since the central path and the tail point in opposite directions, we score the factor Neutral. Investment links: direct investment gives neither currency a structural bid. TD Economics counts about C$350bn of EU holdings in Canada against C$286bn of Canadian holdings in the EU for 2025 [64].",
+    "key_bilateral_metrics": [
+     "Current account: euro area 1.4% of GDP in the year to October (1.8% a year earlier); Canada about 0.5% in the third quarter, our estimate",
+     "Brent forecast for 2027: USD 85 average (US Energy Information Administration, December)",
+     "Dutch gas, early 31 December: February EUR 65.7/MWh, second quarter EUR 58.4/MWh",
+     "Share of Canadian exports going to the United States: 68% in October"
+    ],
+    "what_is_priced": "Futures already embed lower oil and gas later in 2027, so that path gives no edge. The unpriced risks are a Gulf escalation, negative for the pair, and deeper tariff damage to Canada, positive for it.",
+    "citations": [
+     20,
+     23,
+     25,
+     29,
+     30,
+     48,
+     62,
+     64
+    ]
+   },
+   "horizon_split": "The stance moves from Bearish to Neutral. Winter gas exposure and the pending US decision on Iran fall inside four weeks, whereas the expected decline in energy prices over the following months favours the importer over the exporter.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "Euro area: net importer of oil and gas. Higher crude is negative for EUR (-); higher Dutch gas is more directly negative while storage is low.",
+    "quote_commodity_profile": "Canada: net exporter of crude. Higher crude is strongly positive for CAD (++), reduced by the heavy-crude discount.",
+    "net_effect_calculation": "Step 1: the euro area is a net importer of oil and gas, so higher crude is negative for EUR (-) and higher Dutch gas is more directly negative while storage is low. Step 2: Canada is a net exporter of crude, so higher crude is strongly positive for CAD (++), reduced by the heavy-crude discount. Step 3: oil up 10% gives EUR (-) minus CAD (++), so the pair falls. Step 4: European gas up gives EUR (-) with CAD roughly neutral, so the pair falls. Net: higher energy prices are Bearish for EUR/CAD and lower prices are Bullish. The heavy-crude discount and a recently weak link between crude and the Canadian dollar reduce the size of the move, not its sign.",
+    "scenario_oil_up_10pct": "EUR (-) minus CAD (++): pair falls. Larger if gas rises at the same time.",
+    "scenario_oil_down_10pct": "Pair rises, most clearly if the heavy-crude discount stays above USD 20.",
+    "dominant_commodity_driver": "Crude is the common driver of both legs, and Dutch gas is the main extra risk for the euro leg during the winter."
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.12,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 50,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "The two banks raised rates eight days apart and then sent different messages. The ECB kept its options open and published projections that hold inflation above target until 2029. The Bank of Canada removed its earlier hint of further increases, and its deliberations placed the policy rate at the midpoint of neutral. The next test is Canadian: the 27 January decision comes with a Monetary Policy Report. Its October forecast of 3.4% inflation for the fourth quarter compares with about 2.6% on current tracking, so we expect a visible downgrade. A hold that day is priced; the size of the forecast cut is not. The euro side has a smaller two-way risk in the 21 January account of the December meeting, and ECB officials have already flagged a pause for 4 February. The guidance gap therefore leans modestly towards the euro.",
+    "key_bilateral_metrics": [
+     "Bank of Canada fourth-quarter inflation projection 3.4% (October) against about 2.6% tracking",
+     "ECB staff inflation projections: 3.1% in 2027, 2.3% in 2028, 2.0% in 2029",
+     "Bank of Canada neutral range 2.25-3.25%; policy rate at its 2.75% midpoint",
+     "Next decisions: Bank of Canada 27 January with a Monetary Policy Report; ECB 4 February"
+    ],
+    "what_is_priced": "Both holds are priced. We do not think the market has fully priced a lower Canadian inflation track on 27 January, which we estimate is worth about 10bp on expectations for the 3 March decision.",
+    "citations": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     13,
+     15
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "Both institutions change leadership in the first half, and neither change has a clear direction. Pablo Hernandez de Cos takes over the ECB on 8 February and chairs his first rate decision on 18 March. Governor Macklem leaves the Bank of Canada on 2 June, with a successor to be chosen by spring. Credibility is strong on both sides: Canada renewed its 2% target in November, and the ECB tightened three times in 2026 in response to the energy shock. Once the January forecast revision is out, Canadian guidance and market pricing should be closer together. At the ECB, a weaker euro argues for higher inflation projections while lower energy prices since late November argue against them. That leaves the March message open in both directions and the factor without a sign.",
+    "key_bilateral_metrics": [
+     "ECB: new president from 8 February; decisions on 18 March and 29 April",
+     "Bank of Canada: decisions on 3 March and 28 April, the latter with a Monetary Policy Report",
+     "Bank of Canada governor's term ends 2 June 2027; no successor named",
+     "ECB December projections assumed EUR/USD at 1.10"
+    ],
+    "what_is_priced": "Markets assume continuity at both banks. We agree on the central case and see the surprises as evenly balanced, so there is nothing to score.",
+    "citations": [
+     3,
+     51,
+     54
+    ]
+   },
+   "horizon_split": "Tactical is Bullish because the Canadian forecast revision on 27 January is dated and only partly priced. Strategic is Neutral because that gap should close on the day, and the leadership changes that follow have no clear direction.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.08,
+   "weight_adjustment_reason": "Raised by 0.02 tactically and 0.03 strategically (default 0.05 on both) because each leg has its own large political event: the US auto tariff on Canada in January and the French presidential election in April.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 51,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "January brings one political risk for each currency. For Canada it is the rise in US auto duties from 25% to 35%, ordered on 31 December and effective within a week of a Federal Register notice that has no date yet. We put 55% on implementation in January, 25% on a deal that suspends it and 20% on delay. A deal is less likely but would move the Canadian dollar about twice as far, so the two outcomes roughly cancel. Two details soften the blow: vehicles that meet the North American trade agreement's rules pay only on non-US content, and the White House still describes a deal as close. For the euro, renewed strikes on Iran would hurt through energy, while progress on Ukraine would help. With each leg's own risks near balance, there is no clear tilt for the pair.",
+    "key_bilateral_metrics": [
+     "US duty on Canadian vehicles and core parts: 25% rising to 35%, pending a Federal Register notice",
+     "Our January odds: duty in force 55%, suspended by a deal 25%, delayed 20%",
+     "Our four-week odds: US strikes on Iran 25%, a formal Ukraine negotiating framework 15%"
+    ],
+    "what_is_priced": "The tariff order came before the 31 December close, so much of the bad news is known. Neither a deal nor Canadian retaliation appears to carry a premium in options.",
+    "citations": [
+     28,
+     32,
+     33,
+     34
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 55,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "The French presidential election gives the euro the larger scheduled risk of the two. Voting is on 11 and 25 April, and the field is fixed once the sponsorship deadline passes on 5 March. Ifop's mid-December poll has Marine Le Pen on 31.5% in the first round and ahead in every run-off it tested, with Jean-Luc Melenchon second. We expect the French-German ten-year spread to widen from about 144bp to 165-175bp before the first round, and a euro discount of about 1.5%. Canada's political risk is more evenly spread over this period: we give a US trade agreement a 45% chance by June, which would help the Canadian dollar, against a small risk of deeper rupture. The run-off comes three days before the Bank of Canada decision and four days before the ECB, so political and policy news will cluster. The balance of event risk over these months weighs on the pair.",
+    "key_bilateral_metrics": [
+     "French election: first round 11 April, run-off 25 April; sponsorship deadline 5 March",
+     "Ifop, 14-16 December: Le Pen 31.5%, Melenchon 19% in the first round",
+     "French-German ten-year spread about 144bp on 31 December; we expect 165-175bp before the first round",
+     "Our probability of a US-Canada interim tariff deal by June: 45%"
+    ],
+    "what_is_priced": "The French spread contains some election premium but not a run-off between the two flanks. Three-month euro option volatility was below one-month on 30 December, which suggests currency markets have yet to price the vote.",
+    "citations": [
+     32,
+     35,
+     36,
+     40,
+     41
+    ]
+   },
+   "horizon_split": "Tactical is Neutral because the Canadian tariff outcomes roughly cancel once weighted by size. Strategic is Bearish because the French election falls only inside the longer window and its risk is not matched on the Canadian side.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 58,
+    "evidence_type": [
+     "macro_data",
+     "rates"
+    ],
+    "bilateral_analysis": "Canada has the stronger sovereign profile, but nothing in January is likely to make that matter. S&P reaffirmed its AAA rating in December, and the federal deficit is projected at 1.8% of GDP this fiscal year. The euro area's combined deficit is about 3.5% of GDP, with France rated A+ on negative outlook by both S&P and Fitch. France passed its 2027 budget on 18 December, which removed the nearest threat of a government collapse. Fitch's next review of France is expected by the end of February, outside the four-week window. Heavy German bond supply in January may lift euro-area yields slightly without raising credit concerns. The gap in quality is real and long-standing, and without a fresh trigger it should not move the pair this month.",
+    "key_bilateral_metrics": [
+     "Ratings: Canada AAA (S&P, reaffirmed 14 December); France A+ with negative outlook (S&P and Fitch)",
+     "Deficits: Canada 1.8% of GDP in 2026-27 (federal); euro area 3.5% in 2026 (general government)",
+     "French-German ten-year spread about 144bp on 31 December; Italian-German about 108bp"
+    ],
+    "what_is_priced": "Bond markets already treat Canada as a top-tier credit and France as a weaker one. We see no January event that would change either judgement.",
+    "citations": [
+     37,
+     38,
+     39,
+     40,
+     41,
+     46,
+     47,
+     63
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 52,
+    "evidence_type": [
+     "macro_data",
+     "rates"
+    ],
+    "bilateral_analysis": "The sovereign gap becomes more relevant once rating reviews meet the French campaign. The European Commission expects a French deficit of 5.4% of GDP in 2027, above the government's 5.0% target, and debt of 122.1% of GDP. Fitch is due to review the country by the end of February, and we see a 35% chance that one of the three main agencies downgrades it before July. Canada's federal debt is steady near 40% of GDP and its deficit is a small share of output, though heavier short-dated issuance is planned. Foreign demand for Canadian federal bonds was strong in October, at C$24.6bn. The ECB's backstop for bond markets limits the worst case for the euro, which is why confidence stays close to 50. The direction of the risk is clear even so: fiscal news is more likely to hurt the euro than the Canadian dollar.",
+    "key_bilateral_metrics": [
+     "France 2027: deficit 5.4% of GDP against a 5.0% target; debt 122.1% of GDP",
+     "Canada: federal debt 39.9% of GDP in 2026-27",
+     "Our probability of a French downgrade by one main agency before July: 35%",
+     "Foreign purchases of Canadian federal bonds: C$24.6bn in October"
+    ],
+    "what_is_priced": "A 144bp French spread reflects negative outlooks but not a downgrade during the campaign. Canada's fiscal position looks correctly priced as a minor issue.",
+    "citations": [
+     1,
+     26,
+     37,
+     38,
+     39,
+     41,
+     46,
+     47,
+     63
+    ]
+   },
+   "horizon_split": "Tactical is Neutral because the French budget has passed and no rating decision is due. Strategic is Bearish because the Fitch review and the election campaign fall between late February and April.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "This factor is scored on option pricing alone; chart levels are set in the trade plan. Estimated implied volatility for EUR/CAD is about 4.95% at five weeks, which describes a quiet pair: a typical one-month move of about 1.4% in either direction. The estimate combines listed euro and Canadian dollar options with a realised correlation of 0.716, and this approach tends to understate the true figure. Skew differs between the legs. Euro options carried a 0.97-point premium for downside protection on 30 December, while Canadian dollar options were balanced. That suggests more concern about the euro than about the Canadian dollar. Because the concern is already in option prices, it is a description of what the market expects and not an edge. We therefore keep the factor Neutral. Pair technicals: The chart is weaker than the Neutral score. Spot is below its 50-day (1.55646), 100-day (1.57975), 200-day (1.59489) and 200-week (1.53257) averages. Support runs through 1.50676-1.51666 (four touches), 1.48864-1.50181 (seven) and 1.47148-1.48612 (seven). Resistance runs through 1.56179-1.56678 (two touches), 1.57941-1.59343 (two) and 1.59535-1.60889 (four). We use these levels to set ranges and exits, not to choose a direction.",
+    "key_bilateral_metrics": [
+     "Estimated EUR/CAD implied volatility: 4.953% at 36.8 days (30 December)",
+     "25-delta risk reversals at about five weeks: euro -0.97 vols, Canadian dollar -0.02 vols (30 December)",
+     "Realised correlation between the two currencies used in the estimate: 0.716"
+    ],
+    "what_is_priced": "Options price a calm month and a mild preference for euro downside protection. With a tariff notice and a Bank of Canada report due, realised movement could exceed the estimate.",
+    "citations": []
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Estimated volatility hardly changes with maturity: 4.68% at about three months and 4.76% at about six. A window that reaches the French first round would normally carry a visible premium, and none appears in these figures. We think three-month volatility is too low for that reason. This is a view on the size of moves, not on their direction. Euro options beyond the front month still carried a premium of about one point for downside protection, while longer Canadian dollar options were close to balanced. The pair trades mostly through its two US dollar legs, so liquidity is good in normal conditions but can thin when political news hits one leg. None of this supports a directional score over the longer horizon.",
+    "key_bilateral_metrics": [
+     "Estimated EUR/CAD implied volatility: 4.677% at 99.7 days and 4.761% at 190.7 days (30 December)",
+     "Three-month 25-delta risk reversals: euro -0.95 vols, Canadian dollar +0.13 vols (30 December)",
+     "Implied one-standard-deviation move over 99.7 days: about 2.4%"
+    ],
+    "what_is_priced": "The estimate shows no added premium for the French election or for US-Canada trade talks. Volatility looks inexpensive, but direction is not clearly mispriced.",
+    "citations": []
+   },
+   "horizon_split": "Both horizons are Neutral at the same confidence. Option pricing says the pair is expected to be quiet; it does not say which way it should move.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "Estimated implied volatility is below 5% at every maturity, a low level that leaves little premium for the January tariff notice or the April French vote. The figures are estimates and probably run low.",
+    "directional_expression": "With a Neutral stance on both horizons, a large outright position is not justified. Anyone with a stronger view would find options relatively inexpensive, although a dealer quote may be higher than the estimate shown here.",
+    "event_timing_consideration": "January risk clusters between the 18 January Canadian CPI release and the 27 January Bank of Canada decision. The strategic cluster runs from 5 March to 29 April.",
+    "liquidity_note": "EUR/CAD is an actively traded cross priced largely through EUR/USD and USD/CAD. Costs can widen around the 27 January decisions, when Canadian and US policy news arrive on the same day."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": "Cut by 0.05 on both horizons (defaults 0.11 and 0.12) because the US dollar is not a leg of this pair and its effect largely cancels between EUR/USD and USD/CAD.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 55,
+    "evidence_type": [
+     "rates",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "US dollar funding reaches this pair only through a difference in how the two currencies respond, and at present that difference is small. The year-end turn was orderly: SOFR printed 4.20% on 30 December, 5bp above the rate the Federal Reserve pays on reserves. Euro-area banks took only USD 346.5m at the ECB's year-end dollar operation, which points to no shortage. Canadian banks have standing access to dollars through a swap line, and central bank swap usage overall was negligible. A Federal Reserve hike on 27 January would lift the dollar against both currencies, and their correlation of about 0.72 means much of that move would cancel in the cross. We found no public quote for a direct EUR/CAD cross-currency basis. Without funding stress on either side, there is no signal.",
+    "key_bilateral_metrics": [
+     "SOFR 4.20% on 30 December 2026; interest on reserve balances 4.15%",
+     "ECB year-end US dollar operation: USD 346.5m allotted",
+     "Central bank swap lines with the Federal Reserve: USD 347m outstanding on 30 December"
+    ],
+    "what_is_priced": "Money markets price orderly dollar funding through January. We agree, and see no funding pressure that would favour one of these currencies over the other.",
+    "citations": [
+     50,
+     55,
+     56
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": [
+     "rates",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "The main scheduled disturbance is the US debt limit, which is likely to bind in February. While it does, the US Treasury spends down its cash balance and adds liquidity to the banking system; when it is resolved, rebuilding that balance drains liquidity again. Both the euro and the Canadian dollar would feel each phase in the same direction. Canada is more closely tied to US financial conditions through its banks and trade, while the euro area is the larger source of foreign demand for US assets. Those links could matter in a severe squeeze, but current indicators give no sign of one. A Federal Reserve that stops hiking would probably lift both currencies, with Canada helped by its heavier short position, which is already scored under flows. The factor stays Neutral.",
+    "key_bilateral_metrics": [
+     "Federal Reserve balance sheet USD 6,750.6bn and bank reserves USD 2,962bn (30 December)",
+     "US debt limit of USD 41.1tn, likely to bind in February 2027",
+     "Realised correlation between the two currencies against the US dollar: about 0.72"
+    ],
+    "what_is_priced": "Markets treat the debt limit as manageable and price no lasting funding stress. Any surprise would reach both legs together, which limits its effect on this cross.",
+    "citations": [
+     50,
+     59
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is slightly lower strategically because the timing of the US debt-limit episode is unknown.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "default_weight": 0.06,
+     "applied_weight": 0.09,
+     "reason": "Tactical: The pair sets a large energy importer against a net energy exporter while gas storage is low and crude is volatile"
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "default_weight": 0.05,
+     "applied_weight": 0.07,
+     "reason": "Tactical: The pending US auto duty on Canada is a large event specific to one leg"
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.11,
+     "applied_weight": 0.06,
+     "reason": "Tactical: The US dollar is not a leg of this pair and its effect largely cancels"
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "default_weight": 0.16,
+     "applied_weight": 0.18,
+     "reason": "Strategic: Opposite energy exposures remain a structural feature of the pair"
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "default_weight": 0.05,
+     "applied_weight": 0.08,
+     "reason": "Strategic: The French presidential election and US-Canada trade talks both fall inside the window"
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.12,
+     "applied_weight": 0.07,
+     "reason": "Strategic: The US dollar is not a leg of this pair and its effect largely cancels"
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Neutral",
+   "conviction": 1,
+   "overall_confidence": 50,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 54,
+     "conf_adj_score": 0.0,
+     "weight": 0.24,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.18,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 54,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.1,
+     "weighted_contribution": -0.05
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 53,
+     "conf_adj_score": -0.53,
+     "weight": 0.09,
+     "weighted_contribution": -0.0477
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 1,
+     "confidence": 50,
+     "conf_adj_score": 0.5,
+     "weight": 0.07,
+     "weighted_contribution": 0.035
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 58,
+     "conf_adj_score": 0.0,
+     "weight": 0.04,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 55,
+     "conf_adj_score": 0.0,
+     "weight": 0.06,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": -0.0627,
+   "score_interpretation": "A score of -0.0627 is Neutral with a slight lean towards a lower pair. Seven factors carrying 74% of the weight have no direction. Positioning and energy point down, and Bank of Canada guidance partly offsets them. The score reflects the absence of a bilateral gap, not a clash between strong opposing forces. Scores between -0.10 and +0.10 are Neutral. Conviction is 1 because no heavily weighted factor has a direction.",
+   "rationale": "EUR/CAD starts 2027 without a rate gap, and that shapes the whole verdict. Policy rates are equal at 2.75%, two-year yields differ by about 16bp, and both central banks are expected to hold at their next meetings. Policy and growth together carry 42% of the tactical weight, and both are Neutral because weakness on one side is matched by weakness on the other. Our standalone views are Bearish on the euro and Bearish on the Canadian dollar for a shared reason, the strength of the US dollar, and that reason largely cancels in this cross. The weighted score of -0.0627 comes from three smaller factors. Positioning leans down because the speculative short in Canadian dollars is about 44% of open interest against about 10% for the euro, leaving Canada with more room for a squeeze. Energy also leans down: gas storage of about 55% and Brent at USD 90.33 on 31 December hurt an importer and help an exporter. Guidance leans up because we expect the Bank of Canada to cut its inflation forecast on 27 January, and that revision is only partly priced. The market already prices both holds and knows about the US auto tariff order, so our edge is small. We expect the pair to lack a sustained direction over four weeks, with early pressure possible from euro-area flash inflation on 6 January and some relief from Canadian CPI on 18 January and the 27 January report. The tariff notice could arrive at any point in the first half of the month, and a deal would be the sharper surprise. Conviction is 1 because no heavily weighted factor has a direction. A Bearish reading would need the rates factor to turn against the euro, for example through a flash inflation print low enough to remove most of the March ECB hike.",
+   "g10_relative_ranking": "EUR/CAD ranks near the bottom of both the euro and the Canadian dollar crosses for directional appeal. Among euro pairs, EUR/USD and EUR/GBP have clear rate gaps of 137.5bp and 125bp. Among Canadian pairs, USD/CAD and CAD/CHF have rate gaps of 137.5bp and 275bp. This cross has none, so a view on either currency is better expressed elsewhere.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/CAD 1.5200",
+     "timeframe": "By 2027-01-29 (four weeks)",
+     "conditions": [
+      "Euro-area flash inflation prints 3.3-3.5% on 6 January, and Canadian CPI prints 2.2-2.4% on 18 January",
+      "The Bank of Canada holds at 2.75% on 27 January and lowers its inflation projections",
+      "The US auto duty takes effect or is delayed, with no signed deal",
+      "Brent holds USD 80-95 and Dutch gas stays below EUR 80/MWh"
+     ],
+     "path": "Expected range 1.5070-1.5380, with breaks at 1.5400 and 1.5050. The shape is a shallow dip and partial recovery, with realised volatility of 4.5-6%. The upside and downside cases share the same 2027-01-29 date."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/CAD 1.5450",
+     "conditions": [
+      "The duty takes effect, Canada retaliates in full and Washington threatens further measures",
+      "The Bank of Canada cuts its 2027 inflation projection to 2.6% or lower, and the implied rate after 3 March falls to 2.80% or lower",
+      "Euro-area flash inflation prints 3.7% or higher"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/CAD 1.5020",
+     "conditions": [
+      "A US-Canada deal suspends the auto duty and forces covering of Canadian dollar shorts",
+      "Flash inflation prints 3.2% or lower and market odds of a March ECB hike fall below 40%",
+      "US strikes on Iran lift Brent above USD 100 and Dutch gas above EUR 80/MWh"
+     ]
+    }
+   },
+   "path_expectation": "The first week carries the most downside pressure, because the pair starts at its low and the first major release, euro-area flash inflation on 6 January, is likely to be soft. That could take it into the 1.50676-1.51666 support zone, where we expect the decline to slow. The middle of the month belongs to the tariff notice: implementation would lift the pair by perhaps one average day's range, while a deal would push it down faster. Canadian CPI on 18 January and the Bank of Canada report on 27 January should then bring some recovery. Rebounds should struggle at 1.5350-1.5380, where the 200-week and the falling 50-day averages are likely to meet by late January. The shape is a shallow dip and partial recovery, with realised volatility of 4.5-6%.",
+   "conviction_ladder": {
+    "current": 1,
+    "increase_conditions": [
+     "To conviction 2, Bearish, if: flash inflation on 6 January prints 3.2% or lower and market odds of an ECB hike on 18 March fall below 40%; or a signed US-Canada agreement suspends the auto duty.",
+     "To conviction 2, Bullish, if: the Bank of Canada cuts its 2027 inflation projection to 2.6% or lower on 27 January and the implied rate after 3 March falls to 2.80% or lower, with the German two-year yield at or above 3.05%.",
+     "To conviction 3 in either direction if: one of those conditions is met and Canada's two-year yield premium over Germany moves outside a 0-35bp range (about 16bp on 30-31 December)."
+    ],
+    "decrease_conditions": [
+     "The Neutral view ends on two consecutive daily closes above 1.5400",
+     "The Neutral view ends on two consecutive daily closes below 1.5050"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "-51 pips / -0.34% (long position from 1.52513)",
+    "downside_case_loss": "-231 pips / -1.52% (long position from 1.52513)",
+    "risk_reward_ratio": "0.26:1 for a short position (base-case gain of 51 pips against an adverse move of 199)",
+    "expected_value": "Long position from 1.52513: base 50% x -51 pips = -26 pips; upside 25% x +199 pips (+1.30%) = +50 pips; downside 25% x -231 pips = -58 pips; expected value -34 pips (-0.22%). Carry adds about 1 pip. A short position would have the mirror image: +34 pips of expected value, which is half of one average day's range.",
+    "asymmetry_assessment": "Slightly tilted to the downside, because a Canadian dollar squeeze would be faster than a tariff-led rise. The tilt is too small to pay for the risk."
+   }
+  },
+  "strategic": {
+   "net_stance": "Neutral",
+   "conviction": 1,
+   "overall_confidence": 48,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 1,
+     "confidence": 52,
+     "conf_adj_score": 0.52,
+     "weight": 0.24,
+     "weighted_contribution": 0.1248
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": -1,
+     "confidence": 48,
+     "conf_adj_score": -0.48,
+     "weight": 0.06,
+     "weighted_contribution": -0.0288
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.18,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 0,
+     "confidence": 51,
+     "conf_adj_score": 0.0,
+     "weight": 0.12,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": -1,
+     "confidence": 55,
+     "conf_adj_score": -0.55,
+     "weight": 0.08,
+     "weighted_contribution": -0.044
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": -1,
+     "confidence": 52,
+     "conf_adj_score": -0.52,
+     "weight": 0.07,
+     "weighted_contribution": -0.0364
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.03,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": 0.0156,
+   "score_interpretation": "A score of +0.0156 is Neutral, and here the balance comes from real opposing forces. One heavy factor, policy and rates, adds 0.1248. Three lighter ones, positioning, event risk and fiscal risk, subtract 0.1092. If the rates view proved wrong and moved to Neutral, the score would fall to -0.1092 and the stance would become Bearish. Scores between -0.10 and +0.10 are Neutral. Conviction is 1 because the result depends on a single rates judgement.",
+   "rationale": "The strategic verdict is a balance between interest rates, which favour the euro, and French risk, which does not. Policy and rates is the heaviest factor at 24% and the only Bullish one. Futures put both central banks near 2.90% after their March meetings, but we expect the Bank of Canada to stay at 2.75% through June because core inflation is 1.7-2.0% and unemployment is 6.4%. We expect the ECB to deliver about what is priced, which would open a euro advantage of roughly 20bp by mid-year. Against that stand three smaller Bearish factors. France votes on 11 and 25 April with Marine Le Pen ahead in every run-off Ifop tested in mid-December; its sovereign rating carries negative outlooks; and asset managers hold long euro and short Canadian dollar positions that would hurt the pair if they were cut. The weighted score of +0.0156 shows these forces almost exactly offset. Our standalone views are Bearish on both currencies, so they give the cross no common direction. Energy is Neutral at this horizon because the expected fall in oil and gas prices helps the euro area, while a Gulf escalation would do the opposite. What the market has not priced is, on one side, a Canadian central bank that is finished and, on the other, a French spread of 165-175bp before the first round. The path is likely to have two parts: rate support for the euro may build around the decisions of 3 March and 18 March, and political pressure should grow from the 5 March sponsorship deadline into April. A US-Canada trade agreement, which we rate at 45% by June, would strengthen the Canadian dollar at any point. Conviction is 1 because the result rests on one rates judgement held at 52% confidence. Evidence that the ECB will skip March while Canadian core inflation firms would turn the stance Bearish; a mainstream French candidate leading the run-off polls would turn it Bullish.",
+   "g10_relative_ranking": "Over the longer horizon EUR/CAD remains a low-priority cross. EUR/CHF offers a more direct expression of French election risk, and USD/CAD a more direct expression of Bank of Canada caution and US trade policy. EUR/CAD combines both themes with opposite signs, which is why it ranks behind either of them for a directional position.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "EUR/CAD 1.5200",
+     "timeframe": "By 2027-06-30 (about six months)",
+     "conditions": [
+      "The Bank of Canada stays at 2.75% through June, and the ECB delivers no more than one hike",
+      "The French-German spread peaks at 165-175bp before 11 April and narrows after the run-off",
+      "Brent averages USD 80-92 with no new supply shock",
+      "US-Canada talks continue without full removal of tariffs"
+     ],
+     "path": "Expected range 1.5000-1.5550, with breaks at 1.5620 and 1.4880. A shallow U shape: about 1.5100 at the end of March, a low of 1.5050-1.5100 around the 11 April first round, then a return to about 1.5200 by the end of June. The upside and downside cases share the same 2027-06-30 date."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/CAD 1.5750",
+     "conditions": [
+      "A mainstream candidate wins the French run-off and the spread falls below 120bp",
+      "The ECB hikes on 18 March while the Bank of Canada holds and markets begin to price Canadian cuts",
+      "US-Canada talks fail and tariffs are extended to more sectors"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "EUR/CAD 1.4750",
+     "conditions": [
+      "Le Pen and Melenchon reach the run-off and the French-German spread exceeds 200bp",
+      "A US-Canada agreement removes the broad 50% tariffs, and the speculative Canadian short at least halves",
+      "Gulf conflict lifts Dutch gas above EUR 100/MWh"
+     ]
+    }
+   },
+   "path_expectation": "We expect a shallow U shape. In January and February the pair should trade mostly between 1.5070 and 1.5400 as Canadian rate expectations ease and Europe gets through the gas season. March is the contested month: a Bank of Canada hold on 3 March supports the pair, while the French sponsorship deadline two days later starts to weigh on it. We expect about 1.5100 at the end of March and a low of 1.5050-1.5100 around the 11 April first round. If the run-off passes without a confrontation over EU fiscal rules, part of the political discount should unwind, returning the pair to about 1.5200 by the end of June. Realised volatility should rise from about 5% to 6-7% between 5 March and 29 April, then fade.",
+   "conviction_ladder": {
+    "current": 1,
+    "increase_conditions": [
+     "To conviction 2, Bearish, if: the average of CPI-trim and CPI-median rises above 2.3% and the market drops below 30% odds of an ECB hike on 18 March; or the French-German spread exceeds 175bp before 5 March.",
+     "To conviction 2, Bullish, if: a mainstream candidate leads Le Pen in at least two run-off polls and the French-German spread falls below 120bp.",
+     "To conviction 3 in either direction if: one of those conditions is met and the two-year yield gap confirms it, with Canada's premium over Germany above 35bp (Bearish) or below -15bp (Bullish)."
+    ],
+    "decrease_conditions": [
+     "The Neutral view ends on two consecutive daily closes above 1.5620",
+     "The Neutral view ends on two consecutive daily closes below 1.4880"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "-51 pips / -0.34% (long position from 1.52513)",
+    "downside_case_loss": "-501 pips / -3.29% (long position from 1.52513)",
+    "risk_reward_ratio": "0.99:1 (the two tails are almost the same size)",
+    "expected_value": "Long position from 1.52513: base 50% x -51 pips = -26 pips; upside 25% x +499 pips (+3.27%) = +125 pips; downside 25% x -501 pips = -125 pips; expected value -26 pips (-0.17%). Carry adds about 6 pips over six months, which leaves an expected value of about -20 pips for a long position and +20 for a short.",
+    "asymmetry_assessment": "The distribution is wide and balanced. The size of the move is easier to forecast than its sign."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "There is no published broad consensus for EUR/CAD, but three banks print year-ahead paths in their own December research. National Bank of Canada: Q1 2027 1.54, Q2 2027 1.53, Q4 2027 1.50. TD Economics: 1.55, 1.56, 1.56. Scotiabank (17 December): 1.60, 1.59, 1.61. Simple average: 1.563, 1.560, 1.557. The average is indicative and not a consensus.",
+   "bank_consensus_forecast_source": "National Bank of Canada [42], TD Economics [52], Scotiabank [43]: each bank's own December 2026 research",
+   "our_tactical_view": "Neutral, conviction 1: EUR/CAD 1.5200 by 2027-01-29",
+   "our_strategic_view": "Neutral, conviction 1: EUR/CAD 1.5100 for Q1 2027 and 1.5200 for Q2 2027; Q4 2027 not forecast",
+   "divergence_direction": "Below all three banks in both quarters",
+   "divergence_magnitude": "About 530 pips (3.4%) below the first-quarter average and 400 pips (2.6%) below the second. Part of this is timing: the forecasts were published with the pair near 1.55, and it has since fallen about 260 pips from its 10 December close. Measured from where they started, National Bank expected a slow decline and TD almost no change, so only Scotiabank was calling for a meaningful rise.",
+   "why_we_differ": "Scotiabank builds its Canadian view on renewed Bank of Canada tightening, which we do not expect, and its higher EUR/CAD path rests on a broad euro recovery that we think the French election will delay. National Bank ties its Canadian optimism to possible US tariff relief and stronger domestic investment. We put a tariff deal by June at 45%, which is too low to be a base case. ABN AMRO is also more hawkish on Canada than we are. Its 2 December note has Canadian rates rising again in 2027 but treats falling energy prices as a cap on the currency [66]. Our two main differences, a finished Bank of Canada and a larger French discount, work in opposite directions. That is why we are Neutral and not Bearish, despite sitting below the bank forecasts.",
+   "payoff_if_right": "A Neutral view pays by avoiding a position that offers no carry. A buyer positioned for the first-quarter average would be about 530 pips short of target if the pair is at 1.5100 at the end of March.",
+   "risk_if_wrong": "A Federal Reserve peak or a calmer French campaign could lift the pair to the 1.55-1.56 area the banks expect, a move of 250-350 pips. The opposite risk is a US-Canada deal that triggers heavy covering of Canadian dollar shorts."
+  },
+  "cross_horizon_consistency": {
+   "aligned": true,
+   "tactical_stance": "Neutral",
+   "strategic_stance": "Neutral",
+   "explanation": "Both horizons are Neutral at conviction 1, for different reasons. Over four weeks the heaviest factors have no direction, and small signals from positioning, energy and guidance nearly cancel. Over the following months a euro-positive rates view is offset by French political, rating and positioning risk. The tactical score leans slightly down and the strategic score is close to zero.",
+   "inflection_point": "The period from the Bank of Canada decision on 3 March to the ECB decision on 18 March, with the French sponsorship deadline on 5 March between them. It will test the rates view and show how much election risk investors want to hold.",
+   "trading_implication": "Keep directional exposure small on both horizons. Reassess after the 27 January Bank of Canada report and again after 18 March, when the two largest disagreements with market pricing will have been tested. Those with a firm view on France should look at EUR/CHF, and those with a firm view on Canada at USD/CAD. Tactical trade plan: No outright position in either direction, so there is no entry, target or stop to set; position size is zero. The view itself ends on two consecutive daily closes above 1.5400 or two consecutive daily closes below 1.5050. Those with commercial EUR/CAD exposure should stay close to their benchmark hedge ratio, since forwards cost almost nothing and we see no edge in waiting. Strategic trade plan: No outright position. The view ends on two consecutive daily closes above 1.5620 or two consecutive daily closes below 1.4880. For those who must hold exposure through April, the better use of capital is protection against a large move in either direction, because estimated three-month volatility of 4.677% carries no visible election premium. A dealer quote may be higher."
+  },
+  "forward_vs_spot": {
+   "current_spot": 1.52513,
+   "forward_1m": "1.52503 (-1.0 pips, -0.08% annualised); our expected spot 1.5200, edge -50 pips vs forward",
+   "forward_3m": "1.52482 (-3.1 pips, -0.08% annualised)",
+   "forward_6m": "1.52450 (-6.3 pips, -0.08% annualised)",
+   "expected_rate_3m": "1.5100",
+   "expected_rate_6m": "1.5200",
+   "edge_3m": "-148 pips vs forward. The three-month gap is larger because that date falls just before the French first round, but it is still only about 0.4 of the 373-pip one-standard-deviation move that options imply.",
+   "edge_6m": "-45 pips vs forward. The forward prices essentially no change, which is what equal policy rates imply. Our one-month and six-month gaps are smaller than a single average day."
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-06",
+   "event": "Euro-area flash inflation for December 2026",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "We expect 3.3-3.5% after 3.7% in November, following a sharp drop in Spain's flash figure. A result in that range would reduce the odds of an ECB hike on 18 March and lower German short-dated yields relative to Canadian ones.",
+   "priced_in": "Partially",
+   "citations": [
+    17,
+    20
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "event": "US Federal Register notice raising auto duties on Canada to 35% (date not set; mid-January is our working assumption)",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Publication would bring the higher duty into force within a week and probably prompt Canadian retaliation, which would lift the pair. A deal that suspends the duty is less likely but would have a larger effect in the other direction because the Canadian dollar short is heavy. The damage is also limited by exemptions: cars that meet North American content rules escape the charge on their US-made share, and a 10% rate is open to firms that commit to more US production.",
+   "priced_in": "Partially",
+   "citations": [
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "event": "Canadian consumer price index for December 2026",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "We expect about 2.3%, with core measures at or below 2%. That would confirm that the Bank of Canada's October inflation forecast was too high and weaken the case for a hike on 3 March, which would support the pair through lower Canadian yields.",
+   "priced_in": "Partially",
+   "citations": [
+    11,
+    12,
+    15
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "event": "ECB account of the December monetary policy meeting",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The ECB did not disclose how opinion divided on the December hike. Broad reluctance would lower expectations for 18 March and weigh on the pair, while evidence of support for faster tightening would raise them. No particular outcome appears to be priced.",
+   "priced_in": "Not priced",
+   "citations": [
+    4
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Bank of Canada decision with Monetary Policy Report; US Federal Reserve decision on the same day",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "We expect a hold at 2.75% and a lower inflation forecast, which would reduce Canadian rate expectations. The Federal Reserve decision later that day affects both legs and should partly cancel in the cross, although a surprise hold could trigger covering of Canadian dollar shorts.",
+   "priced_in": "Partially",
+   "citations": [
+    13,
+    15,
+    44
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "event": "ECB decision, the last chaired by Christine Lagarde",
+   "expected_impact": "Neutral",
+   "which_leg_affected": "Base",
+   "rationale": "Futures gave a 96% chance of no change on 30 December, and Governor Stournaras has said a pause is very likely. The effect on the pair would come from any hint about 18 March, but an outgoing president has limited reason to commit her successor.",
+   "priced_in": "Fully",
+   "citations": [
+    5,
+    7
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "event": "Fitch review of France (expected by the end of February; exact date unconfirmed)",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "France holds an A+ rating with a negative outlook at Fitch. A downgrade during the campaign would widen French spreads and sharpen the contrast with Canada's AAA rating at S&P, which would weigh on the pair through the euro leg.",
+   "priced_in": "Partially",
+   "citations": [
+    37,
+    39
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "event": "Bank of Canada decision",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "Futures implied a rate of about 2.90% after this meeting at year-end, and we expect 2.75%. A hold with cautious language would remove that premium from Canadian yields two weeks before the ECB decides, which is the first direct test of our strategic rates view.",
+   "priced_in": "Partially",
+   "citations": [
+    9,
+    45
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "event": "French presidential sponsorship deadline",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "The list of candidates becomes clear after this date. A divided centre would raise the chance of a run-off between Le Pen and Melenchon and widen French spreads. A single mainstream candidate would ease the pressure, so the risk is two-sided with a negative tilt for the pair.",
+   "priced_in": "Not priced",
+   "citations": [
+    35,
+    36
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "ECB decision, the first under Pablo Hernandez de Cos",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "On 30 December futures put the chance of a higher deposit rate after this meeting at just under 59%, against our 40%. A hike would open a rate gap in the euro's favour; a hold would keep policy rates level and remove part of the support for our strategic rates view.",
+   "priced_in": "Partially",
+   "citations": [
+    7,
+    54
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "event": "French presidential election, first round",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "We expect the euro to carry a discount of about 1.5% into the vote as French spreads widen. A run-off between the two flanks would be the worst result for French bonds, while Canada has no comparable domestic event in this period.",
+   "priced_in": "Partially",
+   "citations": [
+    35,
+    36,
+    41
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "event": "French presidential election, run-off",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The result could remove the euro's political discount or confirm it. A mainstream winner would favour a rebound in the pair, while a victory for a candidate opposed to budget consolidation would extend pressure on French debt and the euro.",
+   "priced_in": "Not priced",
+   "citations": [
+    35,
+    36
+   ]
+  },
+  {
+   "date": "2027-04-28",
+   "event": "Bank of Canada decision with Monetary Policy Report",
+   "expected_impact": "Neutral",
+   "which_leg_affected": "Quote",
+   "rationale": "This is the second forecast update of the year and comes three days after the French run-off. If Canadian core inflation has stayed near 2%, the report should confirm a long hold, but the French result may dominate the pair that week.",
+   "priced_in": "Partially",
+   "citations": [
+    13
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "event": "ECB decision",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "The meeting falls four days after the French run-off. If spreads are orderly, attention stays on whether the ECB needs another hike. If they are not, discussion of its bond-market backstop could overshadow rates and leave the direction of the pair unclear.",
+   "priced_in": "Not priced",
+   "citations": [
+    1,
+    36
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "EUR/CAD records two consecutive daily closes above 1.5400",
+   "new_stance": "Tactical Neutral view ends; it would turn Bullish if Canada's two-year yield premium over Germany has also closed",
+   "mechanism": "The pair would have cleared its 200-week and falling 50-day averages with rates confirming the move.",
+   "monitor_indicator": "Daily close and the two-year gap (about 16bp on 30-31 December)",
+   "monitor_frequency": "Daily",
+   "probability_pct": 25
+  },
+  {
+   "condition": "EUR/CAD records two consecutive daily closes below 1.5050",
+   "new_stance": "Tactical Neutral view ends; it would turn Bearish if the speculative Canadian short is also being covered",
+   "mechanism": "Asset managers are long euros and short Canadian dollars and both legs would be cut together.",
+   "monitor_indicator": "Daily close and the CFTC Canadian non-commercial net (-141,473 on 28 December)",
+   "monitor_frequency": "Daily; weekly for positioning",
+   "probability_pct": 25
+  },
+  {
+   "condition": "Euro-area flash inflation prints 3.2% or lower on 6 January and market odds of an ECB hike on 18 March fall below 40%",
+   "new_stance": "Tactical stance turns Bearish",
+   "mechanism": "The rates factor would move against the euro while Canadian pricing is unchanged, taking the score to about -0.19.",
+   "monitor_indicator": "Eurostat flash release and ECB-dated futures",
+   "monitor_frequency": "Event, then daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "A signed US-Canada agreement suspends the 35% auto duty in January",
+   "new_stance": "Tactical stance turns Bearish",
+   "mechanism": "A short equal to about 44% of Canadian dollar open interest would be covered, with no matching event for the euro. At 55% confidence on event risk, the score would be about -0.10.",
+   "monitor_indicator": "Statements from the White House and the Canadian Prime Minister's Office",
+   "monitor_frequency": "Daily in January",
+   "probability_pct": 25
+  },
+  {
+   "condition": "The average of CPI-trim and CPI-median rises above 2.3% and the implied Bank of Canada rate after 3 March exceeds 3.00%",
+   "new_stance": "Strategic stance turns Bearish",
+   "mechanism": "The only Bullish factor in the six-month score would fall to Neutral, leaving -0.1092.",
+   "monitor_indicator": "Statistics Canada CPI and Canadian rate futures",
+   "monitor_frequency": "Monthly; daily for pricing",
+   "probability_pct": 15
+  },
+  {
+   "condition": "A mainstream candidate leads Le Pen in at least two run-off polls and the French-German ten-year spread falls below 120bp for ten sessions",
+   "new_stance": "Strategic stance turns Bullish",
+   "mechanism": "French political and fiscal risk would stop offsetting the euro's rate support. Removing both negatives lifts the score to about +0.096, so event risk would need to turn mildly positive to complete the change.",
+   "monitor_indicator": "Ifop run-off polls and the spread (about 144bp on 31 December)",
+   "monitor_frequency": "Weekly for polls; daily for the spread",
+   "probability_pct": 20
+  },
+  {
+   "condition": "Brent holds above USD 100 and Dutch gas above EUR 80/MWh for two weeks",
+   "new_stance": "Strategic stance turns Bearish",
+   "mechanism": "The shock raises the euro area's import bill and Canada's export income together. It would take about 65% confidence on the external balance factor to move the score to -0.10.",
+   "monitor_indicator": "ICE Brent and Dutch gas futures",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "EUR/CAD records two consecutive daily closes above 1.5620 or two consecutive daily closes below 1.4880 (probability is 25% on each side)",
+   "new_stance": "Strategic Neutral view ends; it would turn Bullish or Bearish in the direction of the break if the two-year yield gap agrees",
+   "mechanism": "A move of about 370 pips in a pair without carry needs a change in relative rates or politics that we have not assumed.",
+   "monitor_indicator": "Daily close",
+   "monitor_frequency": "Daily",
+   "probability_pct": 25
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "Canada-Germany two-year yield gap",
+   "current_level": "About +16bp (Canada 3.23% on 30 December, Germany 3.07% on 31 December)",
+   "confirms_if": "It stays between 0 and 35bp",
+   "invalidates_if": "It moves above 35bp (Bearish) or below -15bp (Bullish) for five sessions",
+   "bilateral_importance": "With policy rates equal, this is the only rate signal the pair has. Each currency alone trades on a much larger gap to the US dollar.",
+   "source": "https://tradingeconomics.com/germany/government-bond-yield",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Market pricing for the two March meetings",
+   "current_level": "About 2.90% implied for the Bank of Canada after 3 March (31 December); just under 59% odds of an ECB hike on 18 March (30 December)",
+   "confirms_if": "The Canadian implied rate falls to 2.80% or lower and ECB odds stay between 40% and 65%",
+   "invalidates_if": "The Canadian implied rate exceeds 3.00%, or ECB odds fall below 30%",
+   "bilateral_importance": "The two decisions are fifteen days apart, and the strategic balance depends on the difference between them, not on either one alone.",
+   "source": "https://ecb-watch.eu/",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Inflation pair: euro-area headline and Canadian core",
+   "current_level": "Euro-area headline 3.7% and core 2.4%; Canadian CPI-trim 1.7% and CPI-median 2.0% (all November, the latest published)",
+   "confirms_if": "The euro-area flash prints 3.3-3.5% on 6 January and the Canadian core average is at or below 2.0% on 18 January",
+   "invalidates_if": "The euro-area flash is 3.2% or lower, or the Canadian core average is above 2.3%",
+   "bilateral_importance": "Soft prints on both sides cancel. Only a surprise confined to one side moves the cross.",
+   "source": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+   "frequency": "Monthly"
+  },
+  {
+   "indicator": "French-German ten-year spread",
+   "current_level": "About 144bp (31 December)",
+   "confirms_if": "It widens gradually to 165-175bp by 11 April and narrows after 25 April",
+   "invalidates_if": "It exceeds 200bp, or falls below 120bp for ten sessions",
+   "bilateral_importance": "It measures a risk with no Canadian equivalent, so it passes into this cross without a matching move on the other leg.",
+   "source": "https://tradingeconomics.com/france/government-bond-yield",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Brent crude, Dutch gas and EU gas storage",
+   "current_level": "Brent USD 90.33 (31 December settlement); Dutch gas about EUR 65.7/MWh (early 31 December); storage 54.55% (29 December)",
+   "confirms_if": "Brent holds USD 80-95 and Dutch gas EUR 55-80/MWh",
+   "invalidates_if": "Brent is above USD 100 with gas above EUR 80/MWh (Bearish), or Brent is below USD 75 with gas below EUR 50/MWh (Bullish)",
+   "bilateral_importance": "Energy pushes the importer and the exporter in opposite directions, so the effect on the cross is larger than on a typical euro pair.",
+   "source": "https://www.ice.com/products/27996665/Dutch-TTF-Natural-Gas-Futures/data",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "CFTC positioning in both currencies",
+   "current_level": "Non-commercial net of -85,679 contracts in the euro and -141,473 in the Canadian dollar; asset managers +238,972 and -98,647 (28 December)",
+   "confirms_if": "The Canadian net short holds between 110,000 and 160,000 contracts",
+   "invalidates_if": "The Canadian net short falls below 100,000 while the asset-manager euro long falls below 200,000",
+   "bilateral_importance": "Real money holds both halves of a long EUR/CAD position, so the two reports must be read together.",
+   "source": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "EUR/CAD daily close",
+   "current_level": "1.52513 (31 December). The pair is already below its 200-week average of 1.53257.",
+   "confirms_if": "Closes stay between 1.5050 and 1.5400 through 29 January",
+   "invalidates_if": "Two consecutive daily closes above 1.5400 or two consecutive daily closes below 1.5050",
+   "bilateral_importance": "The averages and zones used here belong to the cross and do not appear on either US dollar chart.",
+   "source": "Daily closing prices used throughout this report; no web source",
+   "frequency": "Daily"
+  }
+ ],
+ "assumptions": [
+  "Price data: Daily prices cover 130 weekday sessions from 2026-07-03 to 2026-12-31. Spot is 1.52513, the 31 December 2026 close, one day before the valuation date; every level and distance in this report is measured from it. Moving averages and support and resistance zones use a longer history of 4,782 weekday sessions from 2008-08-26 to 2026-12-31, with no weekend prices. The same source holds 957 weekly and 504 monthly observations.",
+  "Averages and volatility: Moving averages are simple averages of trading-day closes. Realised volatility is annualised on 252 trading days. Projections of the 50-day and 200-week averages assume an unchanged spot rate and, for the 200-week, the current slope.",
+  "Implied volatility: EUR/CAD figures are estimates from listed euro and Canadian dollar options on 30 December with a realised correlation of 0.716, not market quotes. They tend to understate the true level. No implied-volatility percentile, risk reversal or barrier data were found for the cross.",
+  "Forwards: Derived from the -8.2bp annualised futures roll on 30 December, which mixes the interest differential with any cross-currency basis. No public quote was found for a direct EUR/CAD basis.",
+  "Forward cross-check: Multiplying our separate US dollar forecasts gives 1.5173, 1.5059 and 1.5153 at the one-, three- and six-month dates. Our direct view of the cross is 25-50 pips higher at each tenor because it gives more weight to softer Canadian rate expectations. That difference is well inside the margin of error and does not create a directional case.",
+  "Yields: German yields are for 31 December and Canadian yields for 30 December, so gaps are approximate. Sources disagree on the German ten-year (3.29% on 31 December against 3.38% on 30 December), and the later figure is used. Monthly ten-year averages dated November are not quoted as current levels.",
+  "Rate pricing: Sources differ on the Bank of Canada for 27 January: swaps showed about 2.77% after the meeting and a futures-based measure 2.81%, both on 31 December. Both indicate a hold.",
+  "Scoring: Each factor score is stance multiplied by confidence and weight. A net score between -0.10 and +0.10 is Neutral. Recent price performance was not used to set any factor stance. The market structure factor rests on option pricing alone, and chart levels are used only for ranges and exits.",
+  "Weights: External balance and event risk were raised and US dollar funding was cut, for the reasons in the weight adjustment table. No change exceeds 0.05.",
+  "Positioning: CFTC futures-only reports for 28 December 2026. Shares of open interest are our calculations.",
+  "Trade data: IMF figures for 2025. Each side reports differently: Canada records USD 27.7bn of exports to the euro area, while the euro area records USD 34.2bn of imports from Canada. TD's direct investment figures cover the EU, not only the euro area.",
+  "Estimates and judgements: Canada's current account share of about 0.5% of GDP is our estimate from the third-quarter surplus of C$4.5bn. Probabilities for scenarios, tariffs, Iran, Ukraine, French ratings and central bank paths are our judgements unless a market source is named.",
+  "Dates: Central bank dates follow each bank's published schedule. The dates for the US tariff notice and the Fitch review of France are working assumptions.",
+  "Bank forecasts: Only three could be traced to the banks' own publications, so the average is indicative and not a consensus."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "ECB monetary policy decisions, 17 December 2026",
+   "publisher": "European Central Bank (Banca d'Italia copy)",
+   "url": "https://www.bancaditalia.it/media/bce-comunicati/documenti/2026/ecb-mp261217-en.pdf?language_id=1",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 2,
+   "title": "Monetary policy statement and press conference, 17 December 2026",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 3,
+   "title": "Eurosystem staff macroeconomic projections for the euro area, December 2026",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/projections/html/ecb.projections202612_eurosystemstaff~871a29237f.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 4,
+   "title": "Monetary policy accounts",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/press/accounts/html/index.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 5,
+   "title": "ECB likely to pause rate hikes at next meeting, Stournaras says (24 December 2026)",
+   "publisher": "Reuters via WTVB",
+   "url": "https://wtvbam.com/2026/12/24/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks (17 December 2026)",
+   "publisher": "Reuters via Euronext",
+   "url": "https://live.euronext.com/en/financial-news/markets-price-two-ecb-hikes-march-easing-after-summer",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 7,
+   "title": "ECB Watch Tool: implied rate probabilities by meeting (data as of 30 December 2026)",
+   "publisher": "ECB Watch",
+   "url": "https://ecb-watch.eu/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 8,
+   "title": "Policy rate announcement, 9 December 2026",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 9,
+   "title": "Summary of Governing Council deliberations: fixed announcement date of December 9, 2026",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 10,
+   "title": "Overnight rate target and Government of Canada benchmark yields",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/valet/observations/V39079,BD.CDN.2YR.DQ.YLD,BD.CDN.3YR.DQ.YLD,BD.CDN.5YR.DQ.YLD,BD.CDN.7YR.DQ.YLD,BD.CDN.10YR.DQ.YLD,BD.CDN.LONG.DQ.YLD,BD.CDN.RRB.DQ.YLD,AVG.INTWO/json?recent=12",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 11,
+   "title": "Consumer Price Index, November 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 12,
+   "title": "Canadian inflation eased in November",
+   "publisher": "RBC Economics",
+   "url": "https://rbc.com/en/economics/canadian-analysis/data-flashes/canadian-inflation-eased-in-november/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 13,
+   "title": "Monetary Policy Report, October 2026: Projections",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2026-10-28/projections/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 14,
+   "title": "Canada: real GDP by industry, 23 December 2026",
+   "publisher": "Desjardins Economic Studies",
+   "url": "https://www.desjardins.com/en/savings-investment/economic-studies/canada-real-gdp-industry-23-december-2026.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 15,
+   "title": "Canada: Consumer Price Index, 14 December 2026",
+   "publisher": "Desjardins Economic Studies",
+   "url": "https://www.desjardins.com/en/savings-investment/economic-studies/canada-cpi-14-december-2026.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 16,
+   "title": "Labour Force Survey, November 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "title": "Annual inflation in the euro area, November 2026 (final)",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 18,
+   "title": "GDP and employment, third quarter of 2026",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-07122026-ap",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 19,
+   "title": "Euro zone growth slows to six-month low in December (16 December 2026)",
+   "publisher": "Reuters via Euronext",
+   "url": "https://live.euronext.com/en/financial-news/euro-zone-growth-slows-six-month-low-december-new-orders-confidence-improve-pmi",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 20,
+   "title": "Flash estimate of the Consumer Price Index, December 2026",
+   "publisher": "Instituto Nacional de Estadistica",
+   "url": "https://ine.es/dyngs/Prensa/en/adIPC1226.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 21,
+   "title": "Traders in Financial Futures, futures only",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 22,
+   "title": "Commitments of Traders, futures only, Chicago Mercantile Exchange",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/deacmesf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 23,
+   "title": "Euro area monthly balance of payments, October 2026",
+   "publisher": "European Central Bank (Banque de France copy)",
+   "url": "https://www.banque-france.fr/system/files/2026-12/ecb-press-release_20261218_Euro-area-monthly-balance-of-payments-October-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 24,
+   "title": "Euro area international trade in goods, October 2026",
+   "publisher": "Eurostat",
+   "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/6-16122026-ap",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 25,
+   "title": "Canada's balance of international payments, third quarter 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 26,
+   "title": "Canada's international transactions in securities, October 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261217/dq261217a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 27,
+   "title": "Canadian international merchandise trade, October 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261208/dq261208a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 28,
+   "title": "Oil prices at year-end 2026 (31 December 2026)",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 29,
+   "title": "Short-Term Energy Outlook: Global oil markets (December 2026)",
+   "publisher": "US Energy Information Administration",
+   "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 30,
+   "title": "Dutch TTF Natural Gas Futures pricing (31 December 2026)",
+   "publisher": "Intercontinental Exchange",
+   "url": "https://www.ice.com/products/27996665/Dutch-TTF-Natural-Gas-Futures/data",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 31,
+   "title": "Discount on Western Canada Select oil narrows (11 December 2026)",
+   "publisher": "Reuters via BOE Report",
+   "url": "https://boereport.com/2026/12/11/discount-on-western-canada-select-oil-narrows-4/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 32,
+   "title": "White House plans tariffs hike on Canadian automobiles, parts to 35% (31 December 2026)",
+   "publisher": "CBC News",
+   "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 33,
+   "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "publisher": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 34,
+   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
+   "publisher": "AFP via Free Malaysia Today",
+   "url": "https://www.freemalaysiatoday.com/category/business/2027/01/01/us-says-tariffs-on-canadian-vehicles-and-auto-parts-to-rise-to-35",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 35,
+   "title": "Ifop-Fiducial presidential voting intentions, 14-16 December 2026",
+   "publisher": "Ifop via Sud Radio",
+   "url": "https://www.sudradio.fr/wp-content/uploads/2026/12/123025-Resultats-detailles-sondage-presidentielle-16-dec-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 36,
+   "title": "Presidentielle 2027: calendrier, dates, candidats, vote",
+   "publisher": "Toute l'Europe",
+   "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 37,
+   "title": "Fitch revises France's outlook to negative, affirms at A+",
+   "publisher": "EconomyNext",
+   "url": "https://economynext.com/fitch-revises-frances-outlook-to-negative-affirms-at-a-288898/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 38,
+   "title": "S&P revises outlook on France to negative, affirms A+",
+   "publisher": "Cbonds",
+   "url": "https://cbonds.com/news/4198251/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 39,
+   "title": "S&P Global reaffirms Canada's AAA long-term credit rating",
+   "publisher": "Canadian Press via CP24",
+   "url": "https://www.cp24.com/news/canada/2026/12/15/sp-global-reaffirms-canadas-aaa-long-term-credit-rating/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 40,
+   "title": "Germany government bond yields",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/germany/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 41,
+   "title": "France government bond yields",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/france/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 42,
+   "title": "Forex, December 2026",
+   "publisher": "National Bank of Canada",
+   "url": "https://www.nbc.ca/content/dam/bnc/taux-analyses/analyse-eco/mensuel/forex.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 43,
+   "title": "Foreign Exchange Outlook, 17 December 2026",
+   "publisher": "Scotiabank Economics",
+   "url": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/foreign-exchange-outlook/fxoutlookDecember2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 44,
+   "title": "Bank of Canada meeting probabilities from overnight index swaps (31 December 2026)",
+   "publisher": "RateProbability",
+   "url": "https://rateprobability.com/boc",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 45,
+   "title": "Economists expect Bank of Canada hold as inflation falls to 2.4%",
+   "publisher": "Wealth Professional",
+   "url": "https://www.wealthprofessional.ca/news/industry-news/economists-expect-bank-of-canada-hold-as-inflation-falls-to-24/394255",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 46,
+   "title": "Autumn 2026 Economic Forecast",
+   "publisher": "European Commission",
+   "url": "https://economy-finance.ec.europa.eu/document/download/e6bb4d2e-5c46-44e6-a716-6624a57494f3_en?filename=ip348_en.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 47,
+   "title": "Canadian Federal Budget 2026",
+   "publisher": "TD Economics",
+   "url": "https://economics.td.com/canadian-federal-budget?linkId=207459581",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 48,
+   "title": "EU gas storage tracker, winter 2026",
+   "publisher": "Voltstack",
+   "url": "https://voltstack.energy/insights/eu-gas-storage-tracker-winter-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 49,
+   "title": "CBOE Volatility Index (VIXCLS)",
+   "publisher": "Federal Reserve Bank of St. Louis",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2021-12-31",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 50,
+   "title": "Factors Affecting Reserve Balances (H.4.1), 30 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/h41/current/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 51,
+   "title": "Bank of Canada Governor Tiff Macklem to step down in June 2027",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-governor-tiff-macklem-to-step-down-in-june-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 52,
+   "title": "Latest Forecast Tables, December 2026",
+   "publisher": "TD Economics",
+   "url": "https://economics.td.com/ca-forecast-tables",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 53,
+   "title": "ICE BofA US Corporate Index option-adjusted spread",
+   "publisher": "Federal Reserve Bank of St. Louis",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2021-12-31",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 54,
+   "title": "Pablo Hernandez de Cos appointed President of the European Central Bank",
+   "publisher": "European External Action Service",
+   "url": "https://www.eeas.europa.eu/delegations/chile/pablo-hernandez-de-cos-appointed-president-european-central-bank_en",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 55,
+   "title": "Secured Overnight Financing Rate data",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/25.json",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 56,
+   "title": "US dollar liquidity-providing operation, settlement 17 December 2026",
+   "publisher": "European Central Bank",
+   "url": "https://www.ecb.europa.eu/mopo/implement/omo/html/20260111.en.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 57,
+   "title": "FX Analysis, December 2026",
+   "publisher": "Desjardins Economic Studies",
+   "url": "https://www.desjardins.com/content/dam/pdf/en/personal/savings-investment/economic-studies/fx-analysis-december-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 58,
+   "title": "ECB to hike rates on December 17 and again next quarter, economists say (Reuters poll, 9 December 2026)",
+   "publisher": "Reuters via KELO",
+   "url": "https://kelo.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 59,
+   "title": "US funding markets face modest year-end stress but debt ceiling risks loom (18 December 2026)",
+   "publisher": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/economy-news/us-funding-markets-face-modest-yearend-stress-but-debt-ceiling-risks-loom-5094742",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 60,
+   "title": "Canadian home sales and prices soften in November (CREA release, 15 December 2026)",
+   "publisher": "BNN Bloomberg",
+   "url": "https://www.bnnbloomberg.ca/press-releases/2026/12/15/canadian-home-sales-and-prices-soften-in-november/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 61,
+   "title": "United States government bond yields",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 62,
+   "title": "Monthly trade, 8 December 2026",
+   "publisher": "Scotiabank Economics",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.insights-and-views.monthly-trade--december-8--2026-.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 63,
+   "title": "France's 2027 budget adopted after 14 no-confidence motions rejected (19 December 2026)",
+   "publisher": "Euronews",
+   "url": "https://euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 64,
+   "title": "How Much Can Europe Help Canada Diversify Its Trade?",
+   "publisher": "TD Economics",
+   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/vr/How%20Much%20Can%20Europe%20Help%20Canada%20Diversify%20Its%20Trade.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 65,
+   "title": "Canadian Dollar at Risk with BoC Hike Priced In: USD/CAD, EUR/CAD (December 2026)",
+   "publisher": "Forex.com (StoneX)",
+   "url": "https://www.forex.com/en/news-and-analysis/canadian-dollar-at-risk-with-boc-hike-priced-in-usd-cad-eur-cad/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 66,
+   "title": "FX Weekly: All eyes on central banks into year-end (2 December 2026)",
+   "publisher": "ABN AMRO",
+   "url": "https://www.abnamro.com/research/en/our-research/fx-weekly-all-eyes-on-central-banks-into-year-end",
+   "date_accessed": "2027-01-01"
+  }
+ ]
+}

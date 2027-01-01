@@ -1,0 +1,1708 @@
+{
+ "$schema": "pair_analysis_v2.0",
+ "metadata": {
+  "pair": "GBPCAD",
+  "base_currency": "GBP",
+  "quote_currency": "CAD",
+  "valuation_date": "2027-01-01",
+  "framework_version": "2.0",
+  "base_dossier_date": "2027-01-01",
+  "quote_dossier_date": "2027-01-01"
+ },
+ "pair_convention": {
+  "spot_reference": "GBP/CAD 1.8331",
+  "spot_explanation": "GBP/CAD at 1.8331 (31 December 2026 close) means 1 GBP = 1.8331 CAD. Rising = GBP strengthening vs CAD; falling = GBP weakening vs CAD.",
+  "bullish_means": "pair RISES (GBP strengthens vs CAD)",
+  "bearish_means": "pair FALLS (GBP weakens vs CAD)",
+  "base_dossier_tactical_stance": "Bearish, conviction 3, expressed mainly against the US dollar",
+  "quote_dossier_tactical_stance": "Bearish, conviction 3, expressed mainly against the US dollar"
+ },
+ "executive_summary": "GBP/CAD closed 2026 at 1.8331 Canadian dollars per pound, down 1.03% over one month, 2.78% over three months and 3.41% over six months, and it sits at the 20th percentile of its 52-week closing range. The dominant story is two soft currencies set against each other: both are weak against the US dollar, and removing the dollar removes most of the trend that makes each one interesting. Sterling still pays 125bp more than the Canadian dollar at the policy rate and about 149bp more at two years, but that advantage is known and close to fairly priced. The tactical stance is Neutral at conviction 1 (score +0.0475), with the pair expected near 1.8380 by 2027-01-29 and no position recommended. The strategic stance is Bearish at conviction 2 (score -0.1836), with a target of 1.8100 by 2027-06-30. It rests on a UK external deficit at a rich real exchange rate, a UK rate curve that peaks about 40bp above our expected plateau, and a speculative short of 141,473 Canadian dollar contracts with almost nothing to match it in sterling. The caveat is cost: a short pays about 135 pips of carry over six months, so selling at 1.8331 earns almost nothing after carry, and the view is worth holding only from about 1.8440 after the Bank of Canada reports on 27 January. Two consecutive daily closes above 1.8630 end the bearish view.",
+ "market_context": {
+  "spot": 1.8331,
+  "performance_1m": "-1.03%",
+  "performance_3m": "-2.78%",
+  "performance_6m": "-3.41%",
+  "performance_1y": "-1.76%",
+  "range_52w_low": 1.816,
+  "range_52w_high": 1.9021,
+  "range_52w_percentile": 20,
+  "valuation_assessment": "Sterling is about 5-6% expensive against the Canadian dollar on purchasing power parity, with fair value between 1.7230 and 1.7463 depending on the data vintage. Real effective exchange rates agree: the UK index was 113.35 in November 2026, its highest since June 2025, while Canada's was 95.03 in October 2026, its lowest since at least January 2024. Both are monthly readings and the latest available. The current price reflects sterling's yield advantage and the US-Canada trade dispute, and it does not fully reflect the gap in external balances. Valuation gives no timing signal by itself, but it means a move lower would be a correction toward fair value.",
+  "positioning": {
+   "base_cftc_net": "Non-commercial net short 8,437 GBP contracts (28 December 2026), about 3% of open interest; asset managers short 23,517, leveraged funds short 4,347",
+   "base_cftc_percentile": null,
+   "quote_cftc_net": "Non-commercial net short 141,473 CAD contracts (28 December 2026), about 44% of open interest; asset managers short 98,647, leveraged funds short 58,220",
+   "quote_cftc_percentile": 18,
+   "net_pair_implication": "Both legs are short, so the pair signal comes from the difference in size: about 44% of open interest in the Canadian dollar against about 3% in sterling. Crowding is therefore on the Canadian side, and an unwind would push GBP/CAD lower.",
+   "crowding_assessment": "Crowded on the Canadian dollar short side. It is heavy and not extreme, since the record Canadian dollar short is 196,263 contracts."
+  },
+  "pair_technicals": {
+   "trend_regime": "trending_down",
+   "support_levels": [
+    1.8284,
+    1.8156,
+    1.7836,
+    1.7604,
+    1.7412,
+    1.7176
+   ],
+   "resistance_levels": [
+    1.8437,
+    1.8491,
+    1.8681,
+    1.8873
+   ],
+   "key_moving_averages": "All averages are simple averages of trading-day closes. Spot is 299 pips (1.61%) below the 50-day average at 1.8630, 376 pips (2.01%) below the 100-day at 1.8706 and 356 pips (1.90%) below the 200-day at 1.8687. The 50-day average is below both longer averages, but the 100-day is still marginally above the 200-day, so the bearish alignment is incomplete. The 200-week average is the main structural reference. It stands at 1.7898, 433 pips (2.42%) below spot, and it is rising by about 12.5 pips a week. Every close of the past 52 weeks was above its current level. At that pace it enters the 1.8030-1.8156 support band in about 11 weeks, in mid-March, and would meet an unchanged spot in about 35 weeks. Support beneath the market therefore strengthens with time, and a bearish view has more room in the first quarter than in the second.",
+   "chart_pattern": "The pair is in a downtrend that has paused at a well-tested floor. Spot is inside the 1.8284-1.8437 band (8 touches), with overhead supply above 1.8331; this is the most important level on the chart, because it held the pair repeatedly from mid-2025 to May 2026. Resistance bands: 1.8491-1.8630 (6 touches, near edge 161 pips away), 1.8681-1.8821 (6 touches, 351 pips) and 1.8873-1.8963 (3 touches, 543 pips). Support bands: 1.8030-1.8156 (6 touches, 175 pips, the one that matters first), 1.7812-1.7836 (2 touches, 495 pips, thin), 1.7509-1.7604 (3 touches, 727 pips), 1.7257-1.7412 (5 touches, 919 pips, distant) and 1.6994-1.7176 (8 touches, 1,155 pips, distant). The two-touch band at 1.7812-1.7836 is a much weaker class of level, although the 200-week average just above it adds weight. A normal day is 76 pips on the 14-day average true range. These levels set entries, targets and exits in this report and do not influence the stance.",
+   "psychological_levels": [
+    1.8,
+    1.85
+   ]
+  },
+  "pair_volatility": {
+   "iv_1m": 4.77,
+   "iv_3m": 4.59,
+   "iv_percentile": null,
+   "rv_1m": 3.82,
+   "rv_vs_iv": "Implied exceeds 20-day realised (3.82%) by about 0.95 points at the short tenor and 60-day realised (3.70%) by about 0.89 points at the 100-day tenor. The implied figures are estimates derived from options on each currency against the US dollar; they tend to run low and should be read as a floor.",
+   "risk_reversals": "One-month skew favours sterling puts by 0.94 points and is flat in the Canadian dollar.",
+   "vol_term_structure": "Almost flat: estimated implied volatility is 4.77% at 37 days, 4.59% at 100 days and 4.65% at 191 days, observed 30 December 2026.",
+   "vol_regime": "Low volatility. One standard deviation is about 242 pips over four weeks. No percentile is available because the pair has no quoted volatility history."
+  },
+  "recent_regime": "The pair fell 649 pips between the 9 November close of 1.8980 and year-end, with lower highs at 1.9012 (12 November), 1.8680 (9 December) and 1.8416 (29 December). The 9 December spike followed the Bank of Canada's hike without a tightening signal; the Bank of England's hold on 17 December helped extend the decline. The last seven closes of the year fell within 39 pips, between 1.8317 and 1.8356, in thin holiday trading. The low of the past six months, 1.8284, was set on 31 December at the bottom of the eight-touch band. The pair is lower on every horizon, so sterling has lost ground to the Canadian dollar throughout. The 52-week range is 1.8022-1.9046 on an intraday basis and 1.8160-1.9021 on closes. Spot stands at the 20th percentile of the closing range (30th percentile intraday), 171 pips above the lowest close of the year and 690 pips below the highest.",
+  "citations": [
+   "https://www.cftc.gov/dea/futures/deacmesf.htm",
+   "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "https://fred.stlouisfed.org/data/RBGBBIS.txt"
+  ]
+ },
+ "bilateral_carry_analysis": {
+  "base_policy_rate": 4.0,
+  "quote_policy_rate": 2.75,
+  "rate_differential_bps": 125,
+  "annualised_carry_bps": 125,
+  "pair_3m_iv": 4.587,
+  "pair_3m_iv_source": "Estimate derived from CME-listed options on each currency against the US dollar and a realised correlation of 0.77, observed 30 December 2026. Not a market quote; it tends to run low.",
+  "carry_to_vol_ratio": 0.27,
+  "carry_regime": "Positive carry for holders of sterling in a low-volatility cross, but it has not been working. Spot fell 1.76% over the past year, more than a year of carry on either measure.",
+  "breakeven_move": "On the futures roll, one month of carry is worth about 0.12% of spot (22 pips), three months about 67 pips and six months about 0.74% (135 pips). The pair has to fall by more than that before a holder of sterling loses money, and by the same amount before a short earns anything.",
+  "forward_points": {
+   "1m": "-22 pips (outright 1.8308)",
+   "3m": "-67 pips (outright 1.8263)",
+   "6m": "-135 pips (outright 1.8196)"
+  },
+  "carry_assessment": "Annualised carry is +125bp on policy rates for a holder of sterling (4.00% against 2.75%). The futures roll observed 30 December 2026 is about 147bp, which includes the interest differential and any cross-currency basis and is not a measure of the policy gap. The carry-to-volatility ratio is 0.27, using 125bp over the estimated three-month implied volatility of 4.587%. That volatility probably runs low, so the true ratio is likely to be smaller. Carry is positive for holders of sterling in a low-volatility cross, but it has not been working: spot fell 1.76% over the past year, more than a year of carry on either measure. Combining indicative forward quotes for GBP/USD and USD/CAD gives 1.8310, 1.8263 and 1.8193, within 3 pips of the forward table at each tenor."
+ },
+ "factors": [
+  {
+   "factor_number": 1,
+   "factor_name": "Policy & Rates (Relative)",
+   "tactical_weight_default": 0.24,
+   "tactical_weight_applied": 0.24,
+   "strategic_weight_default": 0.24,
+   "strategic_weight_applied": 0.24,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Bank Rate at 4.00% stands 125bp above the Bank of Canada's 2.75%, and the two-year yield gap is wider still at about 149bp (4.72% on 31 December against 3.23% on 30 December). The policy gap should widen, but pricing already says so. Overnight swaps on 31 December put 82% on a Bank of England hike on 4 February, while the implied Canadian rate after 27 January is 2.81%, so the market already carries a gap of about 140bp by early February. Our own numbers, a 65% chance of a UK hike and a Canadian hold, give about 141bp. The remaining errors pull in opposite directions: UK pricing looks a few basis points too high for February, and Canadian pricing still holds about 15bp of tightening by 3 March that we do not expect. Sterling earns the carry, but carry is a return for holding the pair and not evidence that spot will rise. With the differential large, known and close to fairly priced, the honest reading is Neutral.",
+    "key_bilateral_metrics": [
+     "Policy rates: Bank Rate 4.00% vs Bank of Canada 2.75%, a gap of +125bp in sterling's favour (30 December 2026)",
+     "Two-year yields: UK 4.72% (31 December) vs Canada 3.23% (30 December), +149bp",
+     "Ten-year yields: UK 5.14% (31 December) vs Canada 3.72% (30 December), +142bp",
+     "Priced for 4 February: 82% chance of a UK hike, about +21bp (31 December)",
+     "Implied Canadian rate: 2.81% after 27 January and 2.90% after 3 March (31 December)"
+    ],
+    "what_is_priced": "A UK hike on 4 February and a Canadian hold on 27 January are both largely in the price, taking the implied policy gap to about 140bp. Our expectation is almost identical, so there is no rate surprise to trade over four weeks.",
+    "citations": [
+     1,
+     2,
+     4,
+     6,
+     7,
+     8
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "rates",
+    "bilateral_analysis": "Further out, both curves price more tightening than we expect, and the two errors nearly cancel. The Bank of England's fitted forward curve of 17 December implied about 4.48% by June against our 4.25% plateau, an excess of about 23bp. Canadian pricing reaches 2.90% after 3 March against our 2.75%, an excess of about 15bp. Netting the two leaves the priced policy gap near 158bp and our estimate near 150bp, which is too small a difference to carry a directional call. Uncertainty on the Canadian side is also wide: published forecasts for mid-2027 run from 2.75% at TD to 3.50% at Scotiabank, so a hawkish Canadian surprise cannot be dismissed. Sterling's carry of 125bp on policy rates, or about 147bp on the futures roll, works against a bearish position for as long as it is held. The decisions that could break the balance are 4 February and 29 April in the UK and 3 March and 28 April in Canada.",
+    "key_bilateral_metrics": [
+     "Priced policy gap by mid-2027: about 158bp (UK 4.48% by June, Canada 2.90% after 3 March)",
+     "Our expected gap by mid-2027: about 150bp (UK 4.25%, Canada 2.75%)",
+     "UK forward curve peak: about 4.65% (17 December)",
+     "Canadian forecaster range for mid-2027: 2.75% to 3.50%",
+     "Annualised futures roll: about 147bp in favour of holding sterling (30 December)"
+    ],
+    "what_is_priced": "The market carries a policy gap about 8bp wider by mid-year than we expect. That leans slightly against the pair but sits well inside the uncertainty on either central bank's path.",
+    "citations": [
+     1,
+     3,
+     5,
+     8,
+     38
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is two points lower over the longer horizon because six policy decisions fall before May and forecasters disagree by 75bp on where the Canadian rate will be by mid-year. The carry, carry-to-volatility and breakeven figures are in the Bilateral Carry Analysis section.",
+   "carry_analysis": {
+    "reference": "See bilateral_carry_analysis for the carry, carry-to-volatility and breakeven figures.",
+    "note": "Carry is +125bp on policy rates for a holder of sterling; the futures roll observed 30 December 2026 is about 147bp, which includes the interest differential and any cross-currency basis. Carry-to-volatility is 0.27 on the estimated three-month implied volatility of 4.587%, which probably runs low."
+   },
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 2,
+   "factor_name": "Inflation & Growth Dynamics",
+   "tactical_weight_default": 0.18,
+   "tactical_weight_applied": 0.18,
+   "strategic_weight_default": 0.1,
+   "strategic_weight_applied": 0.1,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 45,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Both economies are cooling, but Canada is further below its central bank's projections. Canadian fourth-quarter inflation is tracking about 2.6% against a projected 3.4%, and growth is tracking 0-0.5% annualised against 0.8%. The UK miss is smaller: November CPI of 3.6% compares with a Bank of England projection of 3.9%. Underlying price pressure also differs, with UK core at 2.8% and services at 3.7% against Canadian CPI-trim of 1.7% and CPI-median of 2.0%. Slack is greater in Canada, where unemployment is 6.4% against 4.7% in the UK. The timing matters as well: the Bank of England published its lower inflation path on 17 December, whereas the Bank of Canada has yet to revise its October forecast. Confidence is held below 50 because UK activity is fading too, with the December flash composite PMI down to 50.5, and the January pay and CPI releases could be soft.",
+    "key_bilateral_metrics": [
+     "Headline CPI, November: UK 3.6% vs Canada 2.4%",
+     "Core inflation, November: UK 2.8% vs Canada CPI-trim 1.7% and CPI-median 2.0%",
+     "Miss against central bank projection: UK 0.3 points (November) vs Canada about 0.8 points (fourth quarter)",
+     "Unemployment: UK 4.7% (August-October) vs Canada 6.4% (November)",
+     "Third-quarter GDP, year on year: UK 1.8% vs Canada 1.6%"
+    ],
+    "what_is_priced": "Markets have absorbed Canada's November inflation miss for the January meeting but still hold about 15bp of tightening by 3 March. Weak releases on 8 and 18 January would challenge that residual pricing.",
+    "citations": [
+     1,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The UK's advantage fades beyond the next few weeks. Independent forecasters surveyed by HM Treasury expect UK growth to slow to 1.3% in 2027, with real regular pay growth already at zero and household energy bills 26% higher from 1 January. Official Canadian projections are stronger, at 2.0% from the Bank of Canada and 1.7% in the federal budget, although we expect 1.2-1.5% because of tariffs and a weaker housing market. On our numbers the two economies therefore grow at similar rates. UK inflation will probably rise toward 4% in the first half, but that is an energy effect the Bank of England has already published, and higher inflation with flat real incomes is not clearly good for a currency. Canada faces its own two-way risk, since budget measures support demand while tariffs weaken output and raise costs. There is no durable growth or inflation gap here that the market has missed.",
+    "key_bilateral_metrics": [
+     "2027 growth: UK 1.3% (survey average) vs Canada 1.7-2.0% official and 1.2-1.5% on our estimate",
+     "UK inflation projected to peak around 4% in mid-2027; Canadian CPI projected at 3.1% for 2027 in October, before the November miss",
+     "UK real regular pay growth: 0.0% (August-October); Canadian average hourly wages +2.4% (November)",
+     "UK household energy price cap: +26% from 1 January 2027"
+    ],
+    "what_is_priced": "The expected rise in UK inflation and the softness in Canadian prices are both widely known. Relative growth expectations for 2027 are close enough that neither currency has a clear unpriced advantage.",
+    "citations": [
+     1,
+     10,
+     14,
+     16,
+     35,
+     41,
+     45
+    ]
+   },
+   "horizon_split": "The tactical stance is Bullish because Canada's data miss is larger and its central bank has yet to mark down its forecast. That adjustment should be complete after 27 January, and slower UK growth then removes the advantage, which returns the factor to Neutral.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 3,
+   "factor_name": "Risk Appetite & Sentiment",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.1,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Neither currency is responding much to risk appetite at present. Sterling's 60-day beta to the S&P 500 is 0.03 against the US dollar, and the Canadian dollar's equivalent correlation is close to zero. Neither is a haven, so a change in equity sentiment has no obvious winner between them. The backdrop is mixed: the VIX had fallen to 16.82 by 30 December from a November peak of 35.89, while US high-yield spreads of 356bp remain wider than a year earlier. A sharp equity fall would probably lift the US dollar against both currencies and leave the cross driven by whichever leg moved more. Canada's closer trade link to the United States is offset by the UK's reliance on financial services. We see no basis for a directional score.",
+    "key_bilateral_metrics": [
+     "Sterling's 60-day beta to the S&P 500, measured against the US dollar: 0.03",
+     "Canadian dollar's 60-day correlation with the S&P 500, measured through USD/CAD: -0.04",
+     "VIX: 16.82 on 30 December against 35.89 on 20 November",
+     "US high-yield spread: 356bp on 30 December"
+    ],
+    "what_is_priced": "Equity volatility implies a calm January while credit spreads are more cautious. Neither reading separates sterling from the Canadian dollar, so there is no relative mispricing to act on.",
+    "citations": [
+     39,
+     40
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 49,
+    "evidence_type": "cross_asset",
+    "bilateral_analysis": "Over several months the main risk to sentiment is a reassessment of technology spending and the credit that funds it. Fund managers surveyed in December ranked an AI bubble and a related credit event as their two largest tail risks. Canada's equity market leans toward energy and financials, which gives it some insulation, but its exports depend on US demand. The UK is exposed through its financial sector and through the gilt market, where stress has at times hit sterling directly. These vulnerabilities differ in kind without pointing to a consistent winner. A benign outcome in which the Federal Reserve stops hiking would help both currencies against the US dollar and leave the cross little changed. The factor would matter only if a shock were clearly specific to one country.",
+    "key_bilateral_metrics": [
+     "Top tail risks in the December fund manager survey: AI bubble 35%, AI credit event 34%",
+     "Fund manager cash level: 3.5% in December, a low buffer against shocks",
+     "US high-yield spread: 356bp on 30 December against a 2026 peak of 391bp"
+    ],
+    "what_is_priced": "Markets lean toward a soft landing, with limited protection against a credit shock. The likely effect of such a shock on sterling relative to the Canadian dollar is unclear, so no edge is claimed.",
+    "citations": [
+     39,
+     40
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral because neither currency currently trades as a risk proxy against the other. Confidence is slightly lower over the longer horizon, which leaves more time for a country-specific shock.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 4,
+   "factor_name": "Flows & Positioning",
+   "tactical_weight_default": 0.1,
+   "tactical_weight_applied": 0.13,
+   "strategic_weight_default": 0.06,
+   "strategic_weight_applied": 0.09,
+   "weight_adjustment_reason": "Raised by 0.03 on both horizons because positioning is lopsided between the legs: a large speculative short in the Canadian dollar faces an almost flat position in sterling.",
+   "tactical": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Futures positioning is heavily one-sided in the Canadian dollar and close to flat in sterling. CFTC data for 28 December show non-commercial accounts net short 141,473 Canadian dollar contracts, about 44% of open interest. The same group is net short only 8,437 sterling contracts, about 3% of open interest. If sentiment turns, there is a large Canadian dollar short to cover and almost no sterling short to match it, which would push the pair lower. Most of the Canadian short belongs to asset managers, who built it during December, while leveraged funds reduced theirs over the month. Selling pressure has also slowed, with the net short growing by only 2,789 contracts in the latest week. The signal needs a trigger, and sellers of Canadian dollars earn carry against the US dollar while they wait, so confidence stays at 50.",
+    "key_bilateral_metrics": [
+     "Non-commercial net position, 28 December: CAD -141,473 contracts vs GBP -8,437",
+     "Share of open interest: CAD about 44% vs GBP about 3%",
+     "Asset managers: CAD -98,647 contracts vs GBP -23,517",
+     "One-year percentile: CAD non-commercial net at the 18th; combined GBP position at its least short in 52 weeks",
+     "Latest weekly change: CAD -2,789 contracts vs GBP +12,501"
+    ],
+    "what_is_priced": "Canadian dollar options show almost no skew, so the market is not paying for protection against a short-covering rally. The size of the short is public, but the risk of a disorderly exit does not appear to be priced.",
+    "citations": [
+     18,
+     19
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 50,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Securities flows point the same way as the futures data. Foreign investors bought C$210.2bn of Canadian securities in the first ten months of 2026, and October alone brought a net inflow of C$45.7bn once Canadian sales of foreign assets are included. In the UK, non-residents reduced their portfolio holdings by GBP 6.8bn in the third quarter, and bank flows covered much of the external financing. The Canadian inflow has not supported the currency because pension funds cut their currency hedges as hedging costs rose. That drag can reverse if the US-Canada rate gap stops widening. Sterling has already used up its equivalent support, since asset managers cut a net short of 145,735 contracts in mid-October to 23,517 by 28 December. Over several months, the scope for forced or deferred buying is therefore greater in the Canadian dollar than in sterling.",
+    "key_bilateral_metrics": [
+     "Foreign purchases of Canadian securities: C$210.2bn in January-October 2026",
+     "Canadian net portfolio inflow: C$45.7bn in October 2026",
+     "UK portfolio liabilities to non-residents: down GBP 6.8bn in the third quarter of 2026",
+     "Sterling asset-manager net short: 145,735 contracts on 13 October to 23,517 on 28 December",
+     "Overseas investors held 33.4% of gilts at end-June 2026"
+    ],
+    "what_is_priced": "Bank forecasts for a stronger Canadian dollar against the US dollar assume some of the short is covered. Forward rates reflect only the interest differential, so the positioning gap between the two legs is not in the price of the cross.",
+    "citations": [
+     18,
+     19,
+     20,
+     21,
+     42
+    ]
+   },
+   "horizon_split": "Both horizons are Bearish with equal confidence. The futures imbalance dominates over four weeks, while over several months portfolio inflows and the possible rebuilding of Canadian hedges add to it.",
+   "carry_analysis": null,
+   "contrarian_analysis": {
+    "tactical": {
+     "combined_positioning_signal": "Short Canadian dollars against a near-flat sterling position. For the cross this amounts to one-sided exposure that would be closed by buying Canadian dollars, which is bearish for the pair.",
+     "unwind_trigger": "A US-Canada agreement that suspends the higher auto duty is the cleanest trigger because it affects only the Canadian leg. A Federal Reserve hold on 27 January would also force covering, but it would lift sterling too and dilute the effect on the cross.",
+     "historical_analogue": "We found no well-documented positioning-driven reversal in GBP/CAD itself. The closest recent parallel is in sterling futures, where asset managers closed 84% of their net short between 13 October and 28 December 2026.",
+     "contrarian_case": "The crowd is short Canadian dollars because of the US rate gap and the trade dispute, and both reasons are still valid. The case against it is that the position is large, was built recently and is held mainly by asset managers, while new selling has nearly stopped. Good news on trade would meet a market with many sellers to cover and little protection in place."
+    },
+    "strategic": {
+     "combined_positioning_signal": "The Canadian dollar has unused buying power from short-covering and hedge rebuilding. Sterling's short has already been closed, so its equivalent support is spent.",
+     "unwind_trigger": "Evidence that the Federal Reserve has finished hiking, together with lower hedging costs for Canadian pension funds, or a signed trade agreement with the United States.",
+     "historical_analogue": "No GBP/CAD episode was found that isolates this effect. The fourth-quarter closure of the sterling short shows how quickly asset managers can leave a position of this size.",
+     "contrarian_case": "The short can persist for months because it earns carry against the US dollar, and the trade dispute could deepen. The opposing argument is that foreign investors have kept buying Canadian securities on a large scale throughout. If hedging behaviour changes, those flows would begin to support the currency instead of being offset."
+    }
+   },
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 5,
+   "factor_name": "External Balance & Terms of Trade",
+   "tactical_weight_default": 0.06,
+   "tactical_weight_applied": 0.08,
+   "strategic_weight_default": 0.16,
+   "strategic_weight_applied": 0.18,
+   "weight_adjustment_reason": "Raised by 0.02 on both horizons because the pair sets a net energy importer against a net energy exporter, so energy prices and external balances affect the two legs in opposite directions.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": [
+     "trade_balance",
+     "cross_asset"
+    ],
+    "bilateral_analysis": "Oil is the main short-term channel, and its risks run both ways. Brent settled at USD 90.33 on 31 December after a one-day jump of about 7% on reports that Washington was considering new strikes on Iran. Higher crude helps Canada and hurts the UK, so a further rise would weigh on the pair. Against that, forecasters expect supply to exceed demand in 2027, and the risk premium could fade quickly if no strike follows. Canada also gains less than the headline price implies, because its heavy crude traded USD 22.40 below WTI on 11 December. The UK has had separate relief from wholesale gas, which ended the year 37% below its October peak. The Canadian trade surplus slipped to C$4.5bn in October, so neither side has a clear improvement to point to over four weeks.",
+    "key_bilateral_metrics": [
+     "Current account, third quarter 2026: UK deficit 1.8% of GDP excluding precious metals vs Canadian surplus of about 0.5%",
+     "Brent USD 90.33 and WTI USD 80.87 at the 31 December settlement",
+     "Western Canadian Select discount: USD 22.40 below WTI (11 December)",
+     "UK wholesale gas: 163p a therm on 31 December against a 257.6p peak on 30 October",
+     "Bilateral goods trade in 2025 on IMF data: UK exports USD 8.5bn, UK imports USD 13.0bn, a UK deficit of USD 4.6bn"
+    ],
+    "what_is_priced": "Crude carries a fresh geopolitical premium after the year-end jump, while forecasts for 2027 sit below the current price. The next move depends on a military decision that cannot be forecast with an edge.",
+    "citations": [
+     21,
+     22,
+     26,
+     43,
+     47
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 45,
+    "evidence_type": [
+     "trade_balance",
+     "valuation"
+    ],
+    "bilateral_analysis": "Canada enters 2027 with the stronger external position and the cheaper currency. Its current account was in surplus for a second straight quarter, while the UK's underlying deficit almost doubled in the third quarter, and the OBR projects a deficit of 3.1% of GDP for 2027. Valuation has not adjusted to that gap. Sterling's real effective exchange rate reached 113.35 in November, its highest since June 2025, whereas Canada's was 95.03 in October, its lowest since at least January 2024. On purchasing power parity sterling is about 5-6% expensive against the Canadian dollar. The direct trade balance has also moved Canada's way, although gold made up 55% of UK goods imports from Canada in the year to June 2026 and probably generates little demand for the cross. The opposing force is oil: the EIA expects Brent to average USD 85 in 2027, and US tariffs hurt Canadian exports. That is why confidence is only 45.",
+    "key_bilateral_metrics": [
+     "Current account outlook: UK deficit 3.1% of GDP in 2027 (OBR) vs a Canadian surplus of C$4.5bn in the third quarter of 2026",
+     "Real effective exchange rates (BIS): UK 113.35 in November vs Canada 95.03 in October 2026",
+     "Purchasing power parity: sterling about 5-6% overvalued against the Canadian dollar",
+     "UK goods balance with Canada: deficit of GBP 5.5bn in the year to June 2026, against GBP 358m a year earlier",
+     "UK overall balance with Canada: surplus of GBP 2.0bn in the year to June 2026, helped by services"
+    ],
+    "what_is_priced": "Lower oil prices in 2027 are already the consensus and are reflected in futures. The combination of a wider UK deficit, a rich real exchange rate for sterling and a cheap one for Canada receives less attention.",
+    "citations": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     27
+    ]
+   },
+   "horizon_split": "Over four weeks the only moving part is oil, where risks are balanced. Over several months the external deficit and the valuation gap have time to matter, which turns the factor Bearish, with falling oil prices as the main reason for modest confidence.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": {
+    "base_commodity_profile": "The UK is a net energy importer, with import dependency of 41% in the third quarter of 2026. Higher oil and gas prices widen its trade deficit and squeeze household incomes, which is negative for sterling.",
+    "quote_commodity_profile": "Canada is a large net exporter of crude oil. Higher oil prices lift export income and support the Canadian dollar, although a wide discount on heavy crude reduces the gain.",
+    "net_effect_calculation": "Oil up: strongly positive for the Canadian dollar and negative for sterling, so the two effects add together and the pair falls. Oil down: the Canadian dollar loses export income while UK import costs ease, so the pair rises. Natural gas up: negative for sterling with little effect on Canada, so the pair falls. Gold has no reliable net effect, because the large bilateral gold shipments are mostly priced and settled in US dollars. The net position is therefore short energy prices.",
+    "scenario_oil_up_10pct": "Negative for the pair. Both legs push the same way, though the Canadian dollar's 60-day correlation with crude has been weak, which argues for a modest move.",
+    "scenario_oil_down_10pct": "Positive for the pair. The effect is larger if the heavy-crude discount widens at the same time and UK gas prices fall with oil.",
+    "dominant_commodity_driver": "Crude oil, with UK wholesale gas as a secondary driver that acts only through sterling."
+   },
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 6,
+   "factor_name": "Guidance & Credibility",
+   "tactical_weight_default": 0.07,
+   "tactical_weight_applied": 0.07,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.12,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Bullish",
+    "confidence": 45,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "The two central banks left December with different messages. The Bank of England held by five votes to four and kept a February hike openly on the table. The Bank of Canada raised its rate but removed its earlier hint that more might be needed, and its deliberations described 2.75% as the middle of its neutral range. The order of meetings matters here. Canada reports first, on 27 January, with a Monetary Policy Report that has to address an October inflation projection well above recent data. The next UK decision follows on 4 February, just beyond the four-week window, and no UK policy speech on rates is scheduled before it. The only formal guidance due inside the window is therefore likely to lean against the Canadian dollar. Confidence is limited because markets already expect a softer Canadian forecast, and this argument partly overlaps with the data argument above.",
+    "key_bilateral_metrics": [
+     "UK vote on 17 December: 5-4 to hold, with four members favouring 4.25%",
+     "Canadian decision on 9 December: +25bp to 2.75%, with the tightening hint removed",
+     "Canada's October projection: inflation of 3.4% for the fourth quarter, against tracking of about 2.6%",
+     "Canadian neutral range: 2.25-3.25%, with the policy rate at its midpoint"
+    ],
+    "what_is_priced": "A Canadian hold on 27 January is about 84% priced. The size of the forecast cut is less certain, and about 15bp of tightening by 3 March would be hard to sustain if the cut is large.",
+    "citations": [
+     1,
+     4,
+     5,
+     8,
+     16
+    ]
+   },
+   "strategic": {
+    "stance": "Bearish",
+    "confidence": 48,
+    "evidence_type": "policy_comms",
+    "bilateral_analysis": "After January the guidance risk shifts to sterling. The UK market curve peaks near 4.65%, while the Governor has described one more increase followed by a more conditional approach, and the Bank's own survey of market participants has a median peak of 4.50%. In November the Bank's projections showed inflation below target by late 2029 on the market path, its usual way of signalling that pricing is too high. The Monetary Policy Reports of 4 February and 29 April each give it a chance to repeat that message with a lower starting point for inflation. Canada will by then have made its adjustment, so its guidance and market pricing should be close together. The Canadian governor's departure on 2 June adds uncertainty but has no clear direction. The view fails if UK services inflation stays high enough for the four dissenters to win the argument.",
+    "key_bilateral_metrics": [
+     "UK market-implied peak: about 4.65%, against our expected plateau of 4.25%",
+     "Bank of England survey median: peak of 4.50%, falling to 3.50% by end-2028",
+     "November projection on the market path: UK inflation of 1.8% in late 2029",
+     "Canadian implied rate after 3 March: 2.90%, against our expected 2.75%"
+    ],
+    "what_is_priced": "About 40bp of UK tightening beyond our expected plateau remains in the curve at its peak. The comparable Canadian excess is smaller and should largely disappear after the January report.",
+    "citations": [
+     1,
+     3,
+     29,
+     30,
+     32
+    ]
+   },
+   "horizon_split": "The stance reverses between horizons because of the meeting order. Canada's report on 27 January is the next chance for a softer message and weighs on the Canadian dollar first; the UK reports of 4 February and 29 April then put the larger gap between guidance and pricing under test.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 7,
+   "factor_name": "Event Risk & Geopolitics",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.05,
+   "strategic_weight_applied": 0.05,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "Two geopolitical risks dominate the next four weeks, and they pull the pair in opposite directions. The first is the US order of 31 December lifting duties on Canadian vehicles and core parts to 35%. Implementation would hurt the Canadian dollar, especially if Ottawa retaliates. Yet the rate is below the 50% threatened in August, no start date has been set, and talks continue, so a delay or a deal would produce a larger move the other way. We put 55% on implementation in January, 25% on a deal and 20% on further delay. Weighted by likely size, those outcomes roughly cancel. The second risk is renewed US strikes on Iran, which would raise oil prices and favour Canada over the UK. Together they argue for larger moves in either direction, not for a directional lean.",
+    "key_bilateral_metrics": [
+     "US duty on Canadian vehicles and core parts: 25% rising to 35%, with no effective date set as of 31 December",
+     "Our January probabilities: implementation 55%, deal 25%, further delay 20%",
+     "United States share of Canadian exports: 68% in October 2026",
+     "Brent: USD 90.33 on 31 December after reports of possible strikes on Iran"
+    ],
+    "what_is_priced": "The tariff order is public, but its timing, the Canadian response and the chance of a deal are not settled. Canadian dollar options show little event premium, which suggests the market is not prepared for either outcome.",
+    "citations": [
+     26,
+     28,
+     48
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 48,
+    "evidence_type": "geopolitics",
+    "bilateral_analysis": "Each country faces its own political risks over the coming months, and we do not see a clear net direction. Canada's main exposure is trade with the United States. We put a 45% chance on an interim agreement by June, which would help the Canadian dollar, while failed talks could bring wider tariffs. The UK has a Spring Forecast in March with a thin fiscal margin, followed by local elections on 6 May that may increase pressure to spend. Direct relations between the two countries are stable: the trans-Pacific trade pact has applied between them since 1 September 2026 alongside their existing agreement. That helps trade at the margin but is too slow to move the exchange rate. Energy risk remains two-way, since a settlement with Iran would favour the UK and an escalation would favour Canada.",
+    "key_bilateral_metrics": [
+     "Our probability of an interim US-Canada trade deal by June 2027: 45%",
+     "Our probability of a UK fiscal credibility episode within six months: 15%",
+     "UK Spring Forecast due in March, date not announced; local elections on 6 May 2027",
+     "Trans-Pacific trade pact in force between the UK and Canada since 1 September 2026"
+    ],
+    "what_is_priced": "Forecasts for a stronger Canadian dollar generally assume progress on trade, while gilts show little concern about UK fiscal policy. Both assumptions could prove wrong, and the two errors would move the pair in opposite directions.",
+    "citations": [
+     23,
+     28,
+     37,
+     49
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Near term the tariff notice and oil risk offset each other; further out a possible trade deal is set against UK fiscal and electoral events. Event risk here widens the range of outcomes and does not shift its centre.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 8,
+   "factor_name": "Fiscal & Sovereign Risk",
+   "tactical_weight_default": 0.04,
+   "tactical_weight_applied": 0.04,
+   "strategic_weight_default": 0.07,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 58,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "Canada has the stronger public finances, but nothing due in the next four weeks should bring that into play. Its federal deficit is projected at 1.8% of GDP in 2026-27 and S&P reaffirmed its AAA rating in December. The UK deficit is projected at 4.2% of GDP, with an AA rating from the same agency. UK news has recently been better than planned: borrowing from April to November came in GBP 8.5bn below the official profile. The December public finances on 22 January are the only UK fiscal release in the window, and the more important January tax receipts arrive on 19 February. No Canadian budget is due. The gap in credit quality is long-standing and already reflected in the ratings and in the yield difference between the two bond markets.",
+    "key_bilateral_metrics": [
+     "Deficit, 2026-27: UK 4.2% of GDP vs Canadian federal 1.8%",
+     "S&P rating: UK AA vs Canada AAA",
+     "UK borrowing, April-November: GBP 117.1bn, GBP 8.5bn below the official profile",
+     "UK public sector net debt: 95.8% of GDP at end-November"
+    ],
+    "what_is_priced": "Investors treat both governments as sound borrowers, and the UK's weaker position is well known. No scheduled event before late January is likely to change that assessment.",
+    "citations": [
+     23,
+     33,
+     34,
+     35,
+     36
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 52,
+    "evidence_type": "macro_data",
+    "bilateral_analysis": "The balance of fiscal risk leans against sterling over several months, but not strongly enough to score. The UK meets its main fiscal rule with a margin of only GBP 14.5bn, and the OBR gives it a 56% chance of being met. Tax receipts published on 19 February and the Spring Forecast in March will test that margin. In its favour, ten-year gilt yields are below their Budget-day level, which lowers projected interest costs, and borrowing has undershot so far. Canada's debt ratio is stable near 40% of GDP at the federal level, though its deficits stay above C$50bn a year and tariffs could weaken growth. A UK fiscal episode would probably push the pair lower, but we put its probability at only 15%. A tail risk of that size belongs in the risk assessment and not in the directional score.",
+    "key_bilateral_metrics": [
+     "UK margin against its main fiscal rule: GBP 14.5bn, with a 56% probability of being met",
+     "Canadian federal debt: 39.9% of GDP in 2026-27",
+     "Canadian federal deficit: C$62.3bn in 2026-27 and C$62.5bn in 2027-28",
+     "UK ten-year yield: 5.14% on 31 December against 5.32% on Budget day, 28 October"
+    ],
+    "what_is_priced": "Gilts carry little sign of fiscal stress, so a poor set of receipts or a thinner margin in March would be a surprise. Canada's stronger position is recognised but has not been a driver of its currency.",
+    "citations": [
+     7,
+     23,
+     33,
+     35
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral. Confidence is lower over the longer one because the February receipts and the Spring Forecast could expose the UK's thin fiscal margin, while nothing comparable is due within four weeks.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  },
+  {
+   "factor_number": 9,
+   "factor_name": "Market Structure & Volatility",
+   "tactical_weight_default": 0.05,
+   "tactical_weight_applied": 0.05,
+   "strategic_weight_default": 0.03,
+   "strategic_weight_applied": 0.03,
+   "weight_adjustment_reason": null,
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 45,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "Options on the two legs describe a quiet cross with a slight concern about sterling. Implied volatility for the pair is estimated at 4.77% at about five weeks and 4.59% at about fourteen weeks. These are derived from sterling and Canadian dollar options on CME and not quoted directly, and estimates of this type tend to run low. Short-dated volatility is only slightly above longer-dated, so little extra is being charged for the January and early February policy meetings. Skew differs between the legs: one-month sterling options favour puts by 0.94 points, while Canadian dollar options show almost no preference. That says investors are paying to protect against weaker sterling, but the cost is visible and already in the market. It is a sign of caution and not enough for a directional score.",
+    "key_bilateral_metrics": [
+     "Estimated implied volatility: 4.77% at 37 days, 4.59% at 100 days and 4.65% at 191 days (30 December)",
+     "One-month 25-delta skew: GBP -0.94 points (puts favoured) vs CAD -0.02 (flat)",
+     "Realised correlation between the two legs against the US dollar: 0.77"
+    ],
+    "what_is_priced": "Options imply modest movement in the cross and a small premium for sterling downside. Given the clustering of data and policy events in late January, the volatility estimate looks low, but it does not favour one direction.",
+    "citations": []
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 46,
+    "evidence_type": "positioning",
+    "bilateral_analysis": "The longer-dated options picture is almost the same. Estimated volatility of 4.65% at about six months barely differs from the shorter tenors, so the market is not charging for the UK Spring Forecast, the tariff negotiations or the change of governor in Canada. Sterling's put skew extends along the curve, at -0.97 points for six months, while the Canadian equivalent is flat. The low volatility estimate depends on the two currencies continuing to move together against the US dollar, which they have done with a correlation of 0.77. A shock specific to either country, such as a trade agreement for Canada or fiscal stress in the UK, would weaken that link and raise volatility in the cross. The implication is a wider range of outcomes than options suggest, with no clear skew in direction.",
+    "key_bilateral_metrics": [
+     "Estimated implied volatility: 4.65% at 191 days (30 December)",
+     "Six-month 25-delta skew: GBP -0.97 points vs CAD -0.01",
+     "Realised correlation between the two legs: 0.77, the key input to the low volatility estimate"
+    ],
+    "what_is_priced": "The market assumes both currencies keep moving together against the US dollar. Country-specific shocks that would break that pattern appear to be underpriced, which affects the size of moves more than their direction.",
+    "citations": []
+   },
+   "horizon_split": "Both horizons are Neutral. Options show caution about sterling at every tenor, but that caution is already paid for, and volatility is too low and too uncertain to support a directional reading.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": {
+    "vol_landscape_summary": "Volatility is low and the curve is nearly flat. The pair has no listed option of its own, so the figures are estimates that probably understate the true level.",
+    "directional_expression": "No directional position is justified by the four-week view. For the bearish view over several months, low volatility makes limited-risk option exposure worth comparing with spot, because a spot short pays about 147bp a year in carry.",
+    "event_timing_consideration": "The 27 January Canadian decision and the 4 February UK decision fall just over a week apart. Waiting for the first removes the main near-term argument for a higher pair before the longer-term view is expressed.",
+    "liquidity_note": "GBP/CAD is a secondary cross that is usually priced through the US dollar legs. Spreads can widen around data releases and in thin early-January trading. Price levels are set in the trade plan."
+   }
+  },
+  {
+   "factor_number": 10,
+   "factor_name": "USD Liquidity & Funding",
+   "tactical_weight_default": 0.11,
+   "tactical_weight_applied": 0.06,
+   "strategic_weight_default": 0.12,
+   "strategic_weight_applied": 0.07,
+   "weight_adjustment_reason": "Reduced by 0.05 on both horizons because the US dollar is in neither leg. Dollar funding affects both currencies in a similar way and largely cancels in the cross.",
+   "tactical": {
+    "stance": "Neutral",
+    "confidence": 55,
+    "evidence_type": "rates",
+    "bilateral_analysis": "US dollar conditions matter to this pair only if they affect one leg more than the other, and at present they do not. Funding markets passed year-end calmly: the secured overnight rate was 4.20% on 30 December, within the Federal Reserve's administered range, and central bank swap lines were barely used. A Federal Reserve hike on 27 January is about 84% priced and would support the US dollar against both sterling and the Canadian dollar. Canada has the wider policy gap to the United States, at 137.5bp against 12.5bp for the UK, so an unexpectedly firm US message could hurt the Canadian dollar slightly more. Canada's closer economic ties to the United States complicate that reading. No quoted cross-currency basis was available for either leg, which limits what can be said about relative funding costs.",
+    "key_bilateral_metrics": [
+     "Policy gap to the US midpoint of 4.125%: UK -12.5bp vs Canada -137.5bp",
+     "Secured overnight financing rate: 4.20% on 30 December 2026",
+     "Federal Reserve swap line usage: about USD 0.35bn (30 December)",
+     "Priced probability of a US hike on 27 January: 84% (30 December)"
+    ],
+    "what_is_priced": "Markets expect a US hike on 27 January and no funding stress. Both outcomes affect the two legs in broadly the same direction, so little of it carries through to the cross.",
+    "citations": [
+     44,
+     50
+    ]
+   },
+   "strategic": {
+    "stance": "Neutral",
+    "confidence": 50,
+    "evidence_type": "rates",
+    "bilateral_analysis": "The end of the US tightening cycle would weaken the US dollar broadly, but its effect on this pair is less obvious. The Canadian dollar has the wider rate gap to the United States and the larger speculative short, so it could recover faster once US rates peak. Sterling would also benefit, and it has historically gained when the US dollar falls across the board. Liquidity itself should ease in the first half, since the Federal Reserve has stopped shrinking its balance sheet and the US debt limit is likely to push Treasury cash into the banking system. Neither development separates the two currencies clearly. The possible Canadian advantage from short-covering is already counted under positioning, and scoring it again here would count the same evidence twice.",
+    "key_bilateral_metrics": [
+     "Federal Reserve median projection for end-2027: 4.6%",
+     "Federal Reserve balance sheet: USD 6.75trn on 30 December, with runoff ended",
+     "US Treasury cash balance: about USD 899bn in late December",
+     "Cross-currency basis for GBP and CAD: no quoted level available"
+    ],
+    "what_is_priced": "Markets expect US rates to peak around mid-2027 with ample liquidity. A change in that view would move both legs against the US dollar, with an uncertain net effect on the cross.",
+    "citations": [
+     39,
+     44,
+     51
+    ]
+   },
+   "horizon_split": "Both horizons are Neutral because US dollar conditions are largely common to the two legs. Confidence is lower over the longer horizon because the end of US tightening could help one currency more than the other.",
+   "carry_analysis": null,
+   "contrarian_analysis": null,
+   "net_commodity_exposure": null,
+   "expression_assessment": null
+  }
+ ],
+ "synthesis": {
+  "weight_adjustments": {
+   "adjustments_made": true,
+   "adjustments": [
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "default_weight": 0.1,
+     "applied_weight": 0.13,
+     "reason": "Tactical: A large Canadian dollar short faces a near-flat sterling position, so positioning is more informative than usual for this cross."
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "default_weight": 0.06,
+     "applied_weight": 0.09,
+     "reason": "Strategic: The same imbalance, reinforced by strong foreign buying of Canadian securities."
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "default_weight": 0.06,
+     "applied_weight": 0.08,
+     "reason": "Tactical: An energy importer is paired with an energy exporter, so oil moves the two legs in opposite directions."
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "default_weight": 0.16,
+     "applied_weight": 0.18,
+     "reason": "Strategic: The same energy contrast, together with opposite current account positions."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.11,
+     "applied_weight": 0.06,
+     "reason": "Tactical: The US dollar is in neither leg, and funding conditions are largely common to both currencies."
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "default_weight": 0.12,
+     "applied_weight": 0.07,
+     "reason": "Strategic: The US dollar is in neither leg, and funding conditions are largely common to both currencies."
+    }
+   ]
+  },
+  "tactical": {
+   "net_stance": "Neutral",
+   "conviction": 1,
+   "overall_confidence": 44,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.24,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 1,
+     "confidence": 45,
+     "conf_adj_score": 0.45,
+     "weight": 0.18,
+     "weighted_contribution": 0.081
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.13,
+     "weighted_contribution": -0.065
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.08,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": 1,
+     "confidence": 45,
+     "conf_adj_score": 0.45,
+     "weight": 0.07,
+     "weighted_contribution": 0.0315
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 58,
+     "conf_adj_score": 0.0,
+     "weight": 0.04,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 45,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 55,
+     "conf_adj_score": 0.0,
+     "weight": 0.06,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": 0.0475,
+   "score_interpretation": "A score of +0.0475 is inside the Neutral band. Softer Canadian data and guidance lean toward a higher pair, and the large Canadian dollar short offsets most of that. Seven of the ten factors give no direction. A total of +0.10 or more is Bullish, -0.10 or less is Bearish, and anything between is Neutral.",
+   "rationale": "The four-week view is Neutral. The heaviest factor, relative interest rates, does not score because the market already expects what we expect: a Canadian hold on 27 January and a likely UK hike on 4 February. Two factors favour a higher pair. Canadian inflation and growth are further below their central bank's projections than the UK's are, and the Bank of Canada still has to acknowledge that in its January report. These two arguments overlap, so they should not be read as independent evidence. Positioning points the other way, because speculators are heavily short the Canadian dollar and nearly flat in sterling. The net score of +0.0475 would have to roughly double before it became a directional call. Our standalone views are bearish on both currencies, but mostly because of US dollar strength, which largely cancels in this cross. The likely path is a pair that reacts to individual releases without settling into a trend, with a mild upward lean around soft Canadian data. Key dates are the Canadian jobs report on 8 January, Canadian CPI and the business survey on 18 January, UK pay data on 19 January, UK CPI on 20 January and the Canadian decision on 27 January. The US auto tariff notice could arrive at any point and would matter more than most of these. Conviction is 1 because the evidence is balanced and the largest event risks run in both directions. It is not a statement that the pair will be quiet.",
+   "g10_relative_ranking": "GBP/CAD ranks low among tactical opportunities in both currencies. The bearish sterling view is clearer against the US dollar, where the rate gap is moving, and the bearish Canadian dollar view is clearer in USD/CAD for the same reason. Setting two weak currencies against each other removes the US dollar driver that supports both views.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "GBP/CAD 1.8380",
+     "timeframe": "By 2027-01-29 (four weeks)",
+     "conditions": [
+      "The Bank of Canada holds on 27 January and lowers its inflation projection",
+      "Canadian December CPI prints 2.2-2.4% on 18 January",
+      "UK December CPI prints 3.4-3.6% on 20 January",
+      "No US-Canada deal is signed"
+     ],
+     "path": "Move from spot: +49 pips (+0.27%). Two-way trading between 1.8230 and 1.8530, about two average days either side of the target. A daily close below 1.8230 or above 1.8530 breaks the range."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/CAD 1.8600",
+     "conditions": [
+      "The 35% US auto duty takes effect and Canada retaliates",
+      "UK CPI prints 3.8% or higher, or Canadian CPI prints 2.1% or lower"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/CAD 1.8080",
+     "conditions": [
+      "An interim US-Canada agreement suspends the higher auto duty",
+      "UK CPI prints 3.3% or lower and the priced chance of a February hike falls below 60%"
+     ]
+    }
+   },
+   "path_expectation": "We expect a range with two Canadian pushes higher and a UK setback between them. Trading should stay thin until the 8 January jobs report, with the 31 December low of 1.8284 as the first test. Soft Canadian jobs and inflation data would carry the pair toward 1.8437, the top of the eight-touch band. UK pay and CPI on 19-20 January are the most likely cause of a pullback toward 1.8284. The Bank of Canada report then supports the pair into month-end, near 1.8380. Our four-week levels for GBP/USD (1.2550) and USD/CAD (1.4520) multiply to 1.8223, 157 pips below this target. The gap is less than one standard deviation for the period, and it is one more reason not to act on the upward lean.",
+   "conviction_ladder": {
+    "current": 1,
+    "increase_conditions": [
+     "Increase to 2, Bullish, if: Canadian unemployment prints 6.6% or higher on 8 January and December CPI prints 2.1% or lower on 18 January; or the auto duty takes effect with retaliation and the pair has a daily close above 1.8530",
+     "Increase to 2, Bearish, if: a signed US-Canada agreement suspends the auto duty; or UK CPI prints 3.3% or lower and the pair has a daily close below 1.8230",
+     "Increase to 3 in either direction if: both conditions listed for that direction are met before 27 January"
+    ],
+    "decrease_conditions": [
+     "Not applicable, because 1 is the lowest level",
+     "No lower step exists; the base-case range itself breaks on a daily close below 1.8230 or above 1.8530"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "+49 pips (+0.27%) for a holder of sterling, plus about 20 pips of carry",
+    "downside_case_loss": "-251 pips (-1.37%)",
+    "risk_reward_ratio": "0.20:1 on the base case against the downside; 1.07:1 on the two tails (269 against 251 pips)",
+    "expected_value": "(0.50 × 49) + (0.25 × 269) - (0.25 × 251) = +29 pips, well under one average day's range of 76 pips. The upside case is +269 pips (+1.47%) from spot and the downside case -251 pips (-1.37%), both by 2027-01-29.",
+    "asymmetry_assessment": "The distribution is close to symmetric and the expected gain is too small to pay for the event risk. Trade plan: no position on this horizon."
+   }
+  },
+  "strategic": {
+   "net_stance": "Bearish",
+   "conviction": 2,
+   "overall_confidence": 46,
+   "weighted_score_calculation": [
+    {
+     "factor_number": 1,
+     "factor_name": "Policy & Rates (Relative)",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.24,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 2,
+     "factor_name": "Inflation & Growth Dynamics",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0.0,
+     "weight": 0.1,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 3,
+     "factor_name": "Risk Appetite & Sentiment",
+     "stance_score": 0,
+     "confidence": 49,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 4,
+     "factor_name": "Flows & Positioning",
+     "stance_score": -1,
+     "confidence": 50,
+     "conf_adj_score": -0.5,
+     "weight": 0.09,
+     "weighted_contribution": -0.045
+    },
+    {
+     "factor_number": 5,
+     "factor_name": "External Balance & Terms of Trade",
+     "stance_score": -1,
+     "confidence": 45,
+     "conf_adj_score": -0.45,
+     "weight": 0.18,
+     "weighted_contribution": -0.081
+    },
+    {
+     "factor_number": 6,
+     "factor_name": "Guidance & Credibility",
+     "stance_score": -1,
+     "confidence": 48,
+     "conf_adj_score": -0.48,
+     "weight": 0.12,
+     "weighted_contribution": -0.0576
+    },
+    {
+     "factor_number": 7,
+     "factor_name": "Event Risk & Geopolitics",
+     "stance_score": 0,
+     "confidence": 48,
+     "conf_adj_score": 0.0,
+     "weight": 0.05,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 8,
+     "factor_name": "Fiscal & Sovereign Risk",
+     "stance_score": 0,
+     "confidence": 52,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 9,
+     "factor_name": "Market Structure & Volatility",
+     "stance_score": 0,
+     "confidence": 46,
+     "conf_adj_score": 0.0,
+     "weight": 0.03,
+     "weighted_contribution": 0.0
+    },
+    {
+     "factor_number": 10,
+     "factor_name": "USD Liquidity & Funding",
+     "stance_score": 0,
+     "confidence": 50,
+     "conf_adj_score": 0.0,
+     "weight": 0.07,
+     "weighted_contribution": 0.0
+    }
+   ],
+   "net_weighted_score": -0.1836,
+   "score_interpretation": "A score of -0.1836 is a modest Bearish reading built from three factors, none with confidence above 50. No factor scores the other way, so the result reflects agreement among moderate signals and not one strong one. On default weights the score would be -0.1596, which gives the same stance.",
+   "rationale": "Over one to six months the view is Bearish with conviction 2. Three factors produce the score: the external balance, central bank guidance and positioning. The UK runs a growing current account deficit with a real exchange rate near the top of its recent range, while Canada has a small surplus and a currency at the cheap end of its range. UK markets price a peak in Bank Rate about 40bp above the level we expect, and the Monetary Policy Reports of 4 February and 29 April give the Bank of England two opportunities to push back. Speculators hold a large short in the Canadian dollar with no matching position in sterling, so any good news for Canada has more covering behind it. Relative rates, the heaviest factor, stay Neutral because both curves look too high by similar amounts. Our standalone views are bearish on both currencies, and the argument here is only that sterling has more left to adjust once the Bank of Canada has delivered its January revision. The path is unlikely to be direct: soft Canadian data could lift the pair first, with the balance turning from early February. Carry is a real cost, since a short position pays about 0.74% over six months on the futures roll, and the view has to earn more than that. Canadian decisions on 3 March and 28 April and the UK decision on 18 March are further tests. Conviction is not higher because lower oil prices, a deeper trade dispute with the United States or persistent UK services inflation could each defeat the view. It is not lower because the three signals rest on different kinds of evidence and none of the ten factors points to a higher pair.",
+   "g10_relative_ranking": "GBP/CAD is a mid-table bearish sterling idea. It avoids a direct bet on the US dollar, which is an advantage over GBP/USD if the Federal Reserve stops hiking, but the carry cost is greater. GBP/JPY offers a clearer story of narrowing yields at a higher carry cost. Among ways to own the Canadian dollar, CAD/CHF pays carry where this cross costs it.",
+   "scenarios": {
+    "base_case": {
+     "probability_pct": 50,
+     "pair_target": "GBP/CAD 1.8100",
+     "timeframe": "By 2027-06-30 (about six months)",
+     "conditions": [
+      "Bank Rate peaks at 4.25% and the February and April reports describe a plateau",
+      "The Bank of Canada holds at 2.75%",
+      "The non-commercial Canadian dollar short falls below 110,000 contracts",
+      "Brent averages USD 80-90"
+     ],
+     "path": "Move from spot: -231 pips (-1.26%). A first-quarter decline to about 1.8200 by 2027-03-31, then slower progress into the 1.8030-1.8156 support band."
+    },
+    "upside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/CAD 1.8750",
+     "conditions": [
+      "The Bank of England hikes twice to 4.50% with services inflation at 3.9% or higher",
+      "US-Canada talks fail and tariffs widen",
+      "Brent falls below USD 75"
+     ]
+    },
+    "downside_case": {
+     "probability_pct": 25,
+     "pair_target": "GBP/CAD 1.7800",
+     "conditions": [
+      "A signed US-Canada agreement forces broad short-covering",
+      "The Bank of England holds at 4.00% in February, or the Spring Forecast damages UK fiscal credibility"
+     ]
+    }
+   },
+   "path_expectation": "We expect a delayed and then front-loaded decline. January is two-way, and a rise toward 1.8440 around the Bank of Canada report is the better selling opportunity. The turn should come between 27 January and the Bank of England report on 4 February, with a break of 1.8284 confirming it. The pair then works toward 1.8200 by the end of March as the UK curve loses part of its excess. Progress slows in the second quarter, because the 200-week average reaches about 1.8060 by end-March and about 1.8220 by end-June at its present pace. Reaching 1.8100 by June therefore requires weekly closes below that average, which is the main structural obstacle to the target. Realised volatility should rise from 3.8% toward 5% around the February and March meetings.",
+   "conviction_ladder": {
+    "current": 2,
+    "increase_conditions": [
+     "Increase to 3 if: the February report projects UK inflation at or below 2.0% at the two-year point on the market path; or the pair has a daily close below 1.8156 with the UK-Canada two-year yield gap below 135bp",
+     "Increase to 4 if: a signed US-Canada agreement suspends the auto duty and the pair has a weekly close below its 200-week average"
+    ],
+    "decrease_conditions": [
+     "Decrease to 1 if: UK services inflation prints 3.9% or higher on 20 January or 17 February; or the non-commercial Canadian dollar short falls below 60,000 contracts while the pair holds above 1.8284",
+     "Move to Neutral and exit if: two consecutive daily closes above 1.8630"
+    ]
+   },
+   "risk_reward": {
+    "base_case_payoff": "231 pips (1.26%) for a short, measured from spot",
+    "downside_case_loss": "-419 pips (-2.29%) for a short, if the upside case for the pair occurs",
+    "risk_reward_ratio": "0.55:1",
+    "expected_value": "Expected value for the pair is (0.50 × -231) + (0.25 × -531) + (0.25 × 419) = -144 pips. Six months of carry costs a short about 135 pips, leaving about +9 pips. The upside case is +419 pips (+2.29%) from spot and the downside case -531 pips (-2.90%), both by 2027-06-30.",
+    "asymmetry_assessment": "Selling at 1.8331 is not worth the risk, even though the direction is right on our numbers. Entry level decides whether this view pays."
+   }
+  },
+  "consensus_divergence": {
+   "bank_consensus_forecast": "No survey of bank forecasts for GBP/CAD was found, so the comparison is with individual banks. National Bank (December): 1.87, 1.85, 1.84 and 1.82 for the 2027 quarter-ends, prepared before the Bank of England held on 17 December. TD (December): 1.85 for March and June, 1.86 for September and December. RBC (August 2026, old): 1.82 in March, 1.80 in June and 1.77 in the second half.",
+   "bank_consensus_forecast_source": "National Bank of Canada, Forex, December 2026 [37]; TD Economics, Latest Forecast Tables, December 2026 [54]; RBC Capital Markets, Currency Report Card, August 2026 [55]",
+   "our_tactical_view": "Neutral, conviction 1: GBP/CAD near 1.8380 by 2027-01-29, no position",
+   "our_strategic_view": "Bearish, conviction 2: GBP/CAD 1.8200 at end-March 2027 and 1.8100 at end-June 2027",
+   "divergence_direction": "Below the December forecasts of National Bank and TD",
+   "divergence_magnitude": "End-March 2027: -500 pips vs National Bank and -300 pips vs TD. End-June 2027: -400 pips vs National Bank and -400 pips vs TD.",
+   "why_we_differ": "The difference is mainly timing. National Bank also has the pair falling, but only later in 2027. We give more weight to the gap between UK market pricing and the Bank of England's own message, which could begin to close as early as 4 February, and to the imbalance in futures positioning. Scotiabank is the clearest disagreement on the UK leg: sterling keeps its favourable rating there on the assumption that Bank Rate climbs further [52]. On the Canadian leg it is more hawkish than we are, and an overnight rate three quarter-points higher by mid-year is its central case [52]. That second assumption would push GBP/CAD lower, so Scotiabank's two calls partly offset each other in this cross.",
+   "payoff_if_right": "A short from 1.8440 earns 340 pips before carry.",
+   "risk_if_wrong": "If the December bank forecasts are right and the pair trades at 1.85-1.87 in the first half, the short loses on both price and carry, and two consecutive daily closes above 1.8630 would end it."
+  },
+  "cross_horizon_consistency": {
+   "aligned": false,
+   "tactical_stance": "Neutral",
+   "strategic_stance": "Bearish",
+   "explanation": "The horizons are not aligned: Neutral over four weeks and Bearish over one to six months. The horizons differ because of the order in which the two central banks report. Canada's softer data and its 27 January forecast revision come first and give the pair some support, which offsets the positioning argument over four weeks. Once that revision is out, attention moves to UK rate pricing, where the gap to the central bank's message is larger, and the external balance has more time to matter.",
+   "inflection_point": "Between 27 January and 4 February 2027, when the Bank of Canada and then the Bank of England publish Monetary Policy Reports.",
+   "trading_implication": "There is no case for a directional position on the four-week view alone. The bearish view is better considered after the Canadian report on 27 January, when the main near-term argument for a higher pair has played out. A US-Canada trade deal would bring that timing forward. Strategic trade plan: short GBP/CAD, sell at 1.8440, active only after the Bank of Canada report on 27 January; cancel if unfilled by 2027-02-12. Exit if wrong on two consecutive daily closes above 1.8630. Target 1.8100 by 2027-06-30. Gross reward and risk are 340 pips against 190 pips, 1.79:1. Carry cost is about 23 pips a month, or 113 pips over five months. Risk 0.5% of capital, sized on 266 pips (the 190-pip distance plus one average day), which is a notional of about 0.35 times capital. The exit level is both the trade stop and the point where the view is wrong. It is the top of a six-touch band and the current 50-day average, and because the test uses closes, the realised loss can exceed 190 pips. After carry, the trade needs to succeed between 46% and 51% of the time to break even, depending on how long it is held. We put the chance of success at about 55%, which gives an expected gain near 30 pips, and that thin margin is why the position is small. If the pair falls without first reaching 1.8440, the move is missed. We accept that cost, because selling near 1.8280 would put the exit 350 pips away against a target less than 200 pips away."
+  },
+  "forward_vs_spot": {
+   "current_spot": 1.8331,
+   "forward_1m": "1.8308 (-22 pips, -1.47% annualised); expected spot 1.8380, edge +72 pips, which favours holding sterling but is less than an average day's range",
+   "forward_3m": "1.8263 (-67 pips, -1.47% annualised)",
+   "forward_6m": "1.8196 (-135 pips, -1.47% annualised). Forwards slope down because sterling yields more, so the market's break-even path already falls 0.74% over six months.",
+   "expected_rate_3m": "1.8200",
+   "expected_rate_6m": "1.8100",
+   "edge_3m": "-63 pips (expected minus forward)",
+   "edge_6m": "-96 pips (expected minus forward). Only 96 of the 231 pips we expect are more than the forward already implies."
+  }
+ },
+ "catalysts": [
+  {
+   "date": "2027-01-08",
+   "event": "Canadian Labour Force Survey (December)",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "November's fall in Canadian unemployment to 6.4% reflected fewer people looking for work more than stronger hiring. We expect a rise to 6.5%, which would weaken the case for another Canadian hike and support the pair. US payrolls are due the same morning and could dominate the reaction in the dollar legs.",
+   "priced_in": "Partially",
+   "citations": [
+    14
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "event": "US notice implementing the 35% duty on Canadian vehicles and core parts (approximate timing; no date has been set)",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "Seven days is the longest gap allowed between the Commerce Department's filing and the start of collection, and as of 31 December the department had filed nothing. The blow is softened for cars that meet the regional trade pact's rules, because importers pay only on content made outside the United States. Implementation followed by retaliation would weaken the Canadian dollar and lift the pair, while a suspension or an interim deal would trigger covering of a large short and push the pair lower, probably by more.",
+   "priced_in": "Partially",
+   "citations": [
+    18,
+    28,
+    53,
+    56
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "event": "Canadian CPI (December) and Bank of Canada Business Outlook Survey",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "We expect inflation near 2.3%, which would leave the Bank of Canada's October projection clearly too high nine days before its next report. The business survey is the main risk to that reading, because evidence that firms plan to pass on higher costs would revive expectations of another hike.",
+   "priced_in": "Partially",
+   "citations": [
+    13,
+    16,
+    31
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "event": "UK labour market data (September-November)",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Private-sector regular pay growth had slowed to 3.0% in the previous release, and the members who voted to hold in December pointed to a looser jobs market. Another soft figure would reduce the 82% priced for a February hike and weigh on sterling against the Canadian dollar.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    2,
+    10,
+    46
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "event": "UK CPI (December)",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "We expect 3.4-3.6% against 3.6% in November. Because most of a February hike is already priced, a weak figure should move sterling more than a firm one. The January rise in household energy bills will not appear until the February release, so this report may look softer than those that follow.",
+   "priced_in": "Partially",
+   "citations": [
+    2,
+    9,
+    46
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "event": "Bank of Canada decision with Monetary Policy Report",
+   "expected_impact": "Bullish",
+   "which_leg_affected": "Quote",
+   "rationale": "A hold at 2.75% is widely expected, so the new forecasts matter most, and a clear cut to the inflation projection would challenge the tightening still priced for 3 March. The risk is the output side: slack has already disappeared on Scotiabank's reading, and the new report could concede the point, which would support the Canadian dollar. The Federal Reserve also decides that day, but its message should affect both legs in a similar direction.",
+   "priced_in": "Partially",
+   "citations": [
+    4,
+    8,
+    16,
+    52
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "event": "Bank of England decision with Monetary Policy Report",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "The market puts 82% on a hike and we put 65%. A hold would be a clear negative for sterling. A hike could also fade if the new projections show inflation below target on the market's rate path, because that would signal that the priced peak is too high. This is the first major test of the bearish view.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    2,
+    29
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "event": "UK public sector finances (January), including self-assessment tax receipts",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Base",
+   "rationale": "January is the most important month for UK tax receipts, and the official forecast relies on GBP 9.5bn from changes to the taxation of non-domiciled residents. A shortfall would put pressure on a thin fiscal margin before the Spring Forecast, while a good result would remove one risk to sterling.",
+   "priced_in": "Not priced",
+   "citations": [
+    23,
+    33
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "event": "Bank of Canada decision",
+   "expected_impact": "Neutral",
+   "which_leg_affected": "Quote",
+   "rationale": "We expect no change. About 15bp of tightening was priced by this meeting at the end of December, so a hold would be mildly negative for the Canadian dollar unless the January report has already removed that pricing. An unexpected hike would support the bearish view on the pair.",
+   "priced_in": "Partially",
+   "citations": [
+    5,
+    8
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "event": "Bank of England decision",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "If rates rise in February, this meeting will show whether the committee is ready to pause at 4.25%. Guidance toward a plateau would bring down the later part of the UK curve and narrow sterling's expected advantage over the Canadian dollar. A second hike would challenge our view.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    3
+   ]
+  },
+  {
+   "date": "2027-04-28",
+   "event": "Bank of Canada decision with Monetary Policy Report",
+   "expected_impact": "Ambiguous",
+   "which_leg_affected": "Quote",
+   "rationale": "This is the last full forecast before the governor's term ends on 2 June. It will show whether tariffs are weakening growth or raising prices more. Firmer inflation would reopen the case for a hike and weigh on the pair, while weaker growth would have the opposite effect.",
+   "priced_in": "Not priced",
+   "citations": [
+    32
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "event": "Bank of England decision with Monetary Policy Report",
+   "expected_impact": "Bearish",
+   "which_leg_affected": "Base",
+   "rationale": "Coming a day after the Canadian report, this is the second opportunity for the Bank of England to describe a lower rate path than the market's. We expect it to confirm a plateau near 4.25%. Evidence of rising pay or services inflation would be the main reason for a different outcome.",
+   "priced_in": "Partially",
+   "citations": [
+    1,
+    3,
+    29
+   ]
+  }
+ ],
+ "invalidators": [
+  {
+   "condition": "Two consecutive daily closes above 1.8630",
+   "new_stance": "Neutral",
+   "mechanism": "The pair would have cleared a six-touch resistance band and its 50-day average, showing that sterling's yield advantage is attracting more buying than Canadian short-covering can offset.",
+   "monitor_indicator": "GBP/CAD daily close",
+   "monitor_frequency": "Daily",
+   "probability_pct": 35
+  },
+  {
+   "condition": "UK services inflation prints 3.9% or higher and the February report projects inflation at or above 2.0% at the two-year point on the market path",
+   "new_stance": "Neutral",
+   "mechanism": "The Bank of England would be validating a peak near 4.65% while Canada stays at 2.75%, widening the policy gap beyond the 158bp already priced.",
+   "monitor_indicator": "UK services CPI and the Bank of England projection",
+   "monitor_frequency": "Monthly and per report",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The United States extends its 50% duties to further Canadian sectors or gives notice of withdrawal from the trade agreement",
+   "new_stance": "Neutral",
+   "mechanism": "The damage falls on the Canadian leg alone and would justify the existing short.",
+   "monitor_indicator": "US Trade Representative and White House announcements",
+   "monitor_frequency": "Daily in January, weekly afterwards",
+   "probability_pct": 15
+  },
+  {
+   "condition": "Brent holds below USD 75 for two weeks with the Western Canadian Select discount wider than USD 25",
+   "new_stance": "Neutral",
+   "mechanism": "Cheaper energy improves the UK external balance and worsens Canada's at the same time, removing the largest contributor to the strategic score.",
+   "monitor_indicator": "Brent futures and the Hardisty differential",
+   "monitor_frequency": "Daily",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The non-commercial Canadian dollar short falls below 60,000 contracts while GBP/CAD stays above 1.8284",
+   "new_stance": "Neutral",
+   "mechanism": "The covering would be finished without having lowered the pair, as already happened with the sterling short in the fourth quarter.",
+   "monitor_indicator": "CFTC Commitments of Traders",
+   "monitor_frequency": "Weekly",
+   "probability_pct": 15
+  },
+  {
+   "condition": "The market-implied Bank of Canada rate for mid-2027 falls below 2.60%",
+   "new_stance": "Neutral",
+   "mechanism": "Pricing for Canadian cuts would widen the policy gap from the Canadian side and offset the fall we expect in UK pricing.",
+   "monitor_indicator": "Canadian overnight rate futures",
+   "monitor_frequency": "Daily",
+   "probability_pct": 10
+  }
+ ],
+ "signposts": [
+  {
+   "indicator": "UK-Canada Two-Year Yield Gap",
+   "current_level": "+149bp (UK 4.72% on 31 December 2026, Canada 3.23% on 30 December 2026)",
+   "confirms_if": "Below +135bp for five sessions",
+   "invalidates_if": "Above +165bp for five sessions",
+   "bilateral_importance": "It captures both central banks' expected paths in one number. Each currency's own gap to US yields can move sharply while this one does not.",
+   "source": "https://www.bankofcanada.ca/rates/interest-rates/canadian-bonds/",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Priced Probability of a UK Hike on 4 February",
+   "current_level": "82% (31 December 2026)",
+   "confirms_if": "65% or lower after the 19-20 January data",
+   "invalidates_if": "95% or higher",
+   "bilateral_importance": "It is the largest remaining policy repricing on either side of the pair, and it comes a week after Canada's own report.",
+   "source": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-england-interest-rate-forecast",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "Futures Positioning Imbalance",
+   "current_level": "Non-commercial net CAD -141,473 and GBP -8,437 contracts (28 December 2026)",
+   "confirms_if": "The CAD short falls below 110,000 contracts while the pair declines",
+   "invalidates_if": "The CAD short falls below 60,000 contracts while the pair holds above 1.8284",
+   "bilateral_importance": "Only the difference between the two legs matters here, because covering in both currencies at once would cancel in the cross.",
+   "source": "https://www.cftc.gov/dea/futures/deacmesf.htm",
+   "frequency": "Weekly"
+  },
+  {
+   "indicator": "Brent Crude",
+   "current_level": "USD 90.33 (31 December 2026 settlement)",
+   "confirms_if": "Above USD 95 for five sessions",
+   "invalidates_if": "Below USD 75 for two weeks",
+   "bilateral_importance": "The UK imports energy and Canada exports it, so the two effects add together in this pair.",
+   "source": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "frequency": "Daily"
+  },
+  {
+   "indicator": "US-Canada Tariff Status",
+   "current_level": "25% in force and 35% ordered, with no implementing notice published as of 31 December 2026",
+   "confirms_if": "A signed agreement suspends the higher auto duty",
+   "invalidates_if": "The 35% duty takes effect with full retaliation and US duties extend to further sectors",
+   "bilateral_importance": "It moves only the Canadian leg, so the cross receives the whole effect without a US dollar offset from sterling.",
+   "source": "https://www.federalregister.gov/",
+   "frequency": "Daily in January, weekly afterwards"
+  },
+  {
+   "indicator": "GBP/CAD Closing Price",
+   "current_level": "1.8331 (31 December 2026)",
+   "confirms_if": "Daily close below 1.8284",
+   "invalidates_if": "Two consecutive daily closes above 1.8630",
+   "bilateral_importance": "The band at 1.8284-1.8437 has been touched eight times, so a close below it would clear the most tested level near the market.",
+   "source": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/",
+   "frequency": "Daily"
+  }
+ ],
+ "assumptions": [
+  "Price data: Daily prices cover 130 weekday sessions from 2026-07-03 to 2026-12-31, with spot of 1.83307 at the 31 December 2026 close. The valuation date is 1 January 2027, a market holiday, so all levels and distances are measured from the 31 December close. Moving averages, realised volatility and support and resistance bands use the full history of 4,964 weekday sessions from 2007-12-24 to 2026-12-31, together with 1,019 weekly and 504 monthly observations. No weekend prices are included.",
+  "Support and resistance bands: These group weekly and monthly turning points. A weekly and a monthly point can record the same event, so touch counts are approximate. Spot is inside the 1.8284-1.8437 band, so distances are shown both to its edges and to its midpoint.",
+  "Role of price: No stance rests on how the pair has recently traded. Price history sets entries, targets, exits and scenario levels only.",
+  "Scoring: Stances are scored +1, 0 or -1, multiplied by confidence and by the applied weight. A total of +0.10 or more is Bullish, -0.10 or less is Bearish, and anything between is Neutral.",
+  "Yields: UK yields are indicative quotes for 31 December and Canadian yields are closes for 30 December 2026, so spreads between them mix two dates.",
+  "Policy pricing: The UK hike probability of 82% is dated 31 December, but the forward curve used for the June and peak rates is dated 17 December and is an older reading. Implied Canadian rates of 2.81% and 2.90% are derived from interest rate futures on 31 December. The 84% probability of a January hold was reported in mid-December and is also old.",
+  "Implied volatility: The figures are estimates built from options on each currency against the US dollar and a realised correlation of 0.77. They are not market quotes, they tend to run low, and no percentile can be given.",
+  "Carry and forwards: The futures roll of about 147bp a year combines the interest differential with any cross-currency basis. No separate basis quote was available for either currency. Forward points are calculated from this roll.",
+  "Trade data: IMF data for 2025 show UK imports from Canada of USD 13.0bn, while Canadian-reported exports to the UK are USD 33.5bn. Gold shipped through London probably explains much of the difference, so the larger figure is not treated as demand for the currency pair.",
+  "External balances: The UK current account figure excludes precious metals. The Canadian figure of about 0.5% of GDP is an estimate based on the published C$4.5bn surplus.",
+  "Valuation: Real effective exchange rates are BIS readings for November 2026 (UK) and October 2026 (Canada) and are compared only with data since January 2024. The purchasing power parity range of 5-6% reflects two data vintages.",
+  "Fiscal data: UK and Canadian debt figures use different definitions of government, so they are not directly comparable.",
+  "Older commodity reading: The Western Canadian Select discount of USD 22.40 is dated 11 December and is the latest found.",
+  "Judgements: Scenario, tariff, hike and invalidator probabilities are our own unless described as priced by the market. The trade plan's 55% success estimate is also a judgement.",
+  "200-week average: Projections of its future level assume it keeps rising at the current 12.5 pips a week.",
+  "Tariff timing: The start date of the higher US auto duty had not been announced as of 31 December. The date in the catalyst list is an approximation based on a Canadian government source.",
+  "Formatting note: The report does not state the dossier dates, so the valuation date is used for both. The 52-week range fields use the closing range, to match the 20th percentile reading. Support and resistance arrays list the band edge nearest to spot."
+ ],
+ "complete_citations": [
+  {
+   "id": 1,
+   "title": "Monetary Policy Summary and Minutes of the Monetary Policy Committee meeting, December 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-december-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 2,
+   "title": "The Bank of England interest rate forecast (SONIA OIS-implied probabilities)",
+   "publisher": "BlueGamma",
+   "url": "https://www.bluegamma.io/central-banks/central-bank-interest-rate-forecasts/the-bank-of-england-interest-rate-forecast",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 3,
+   "title": "Yield curves: latest OIS and gilt yield curve data",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/statistics/yield-curves/latest-yield-curve-data.zip",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 4,
+   "title": "Press release: policy rate announcement, 9 December 2026",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 5,
+   "title": "Summary of Governing Council deliberations: fixed announcement date of December 9, 2026",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 6,
+   "title": "Overnight rate target and Government of Canada benchmark yields",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/valet/observations/V39079,BD.CDN.2YR.DQ.YLD,BD.CDN.3YR.DQ.YLD,BD.CDN.5YR.DQ.YLD,BD.CDN.7YR.DQ.YLD,BD.CDN.10YR.DQ.YLD,BD.CDN.LONG.DQ.YLD,BD.CDN.RRB.DQ.YLD,AVG.INTWO/json?recent=12",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 7,
+   "title": "United Kingdom 10-Year Government Bond Yield",
+   "publisher": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 8,
+   "title": "Economists expect Bank of Canada hold as inflation falls to 2.4%",
+   "publisher": "Wealth Professional",
+   "url": "https://www.wealthprofessional.ca/news/industry-news/economists-expect-bank-of-canada-hold-as-inflation-falls-to-24/394255",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 9,
+   "title": "Consumer price inflation, UK: November 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 10,
+   "title": "Labour market overview, UK: December 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 11,
+   "title": "GDP quarterly national accounts, UK: July to September 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/julytoseptember2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 12,
+   "title": "UK December flash services PMI 50.5 vs 52.9 expected",
+   "publisher": "investingLive",
+   "url": "https://investinglive.com/news/uk-december-flash-services-pmi-50-5-vs-52-9-expected/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 13,
+   "title": "Consumer Price Index, November 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 14,
+   "title": "Labour Force Survey, November 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 15,
+   "title": "Canada: real GDP by industry, 23 December 2026",
+   "publisher": "Desjardins Economic Studies",
+   "url": "https://www.desjardins.com/en/savings-investment/economic-studies/canada-real-gdp-industry-23-december-2026.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 16,
+   "title": "Monetary Policy Report, October 2026: Projections",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2026-10-28/projections/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 17,
+   "title": "Canadian inflation eased in November",
+   "publisher": "RBC Economics",
+   "url": "https://rbc.com/en/economics/canadian-analysis/data-flashes/canadian-inflation-eased-in-november/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 18,
+   "title": "Commitments of Traders, futures only: Chicago Mercantile Exchange (legacy report)",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/deacmesf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 19,
+   "title": "Traders in Financial Futures, futures only",
+   "publisher": "Commodity Futures Trading Commission",
+   "url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 20,
+   "title": "Canada's international transactions in securities, October 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261217/dq261217a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 21,
+   "title": "Balance of payments, UK: July to September 2026",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/bulletins/balanceofpayments/julytoseptember2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 22,
+   "title": "Canada's balance of international payments, third quarter 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 23,
+   "title": "Economic and fiscal outlook, October 2026",
+   "publisher": "Office for Budget Responsibility",
+   "url": "https://assets.publishing.service.gov.uk/media/6ae4a7a9ec36e258a1998484/economic-and-fiscal-outlook-october-2026-web-accessible.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 24,
+   "title": "Real broad effective exchange rate for the United Kingdom (BIS series)",
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "url": "https://fred.stlouisfed.org/data/RBGBBIS.txt",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 25,
+   "title": "Short-Term Energy Outlook: Global oil markets",
+   "publisher": "US Energy Information Administration",
+   "url": "https://www.eia.gov/outlooks/steo/report/global_oil.php",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 26,
+   "title": "Brent posts biggest annual gain in five years as Iran looms over 2027",
+   "publisher": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 27,
+   "title": "Canada: UK trade and investment factsheet, 21 December 2026",
+   "publisher": "UK Government",
+   "url": "https://assets.publishing.service.gov.uk/media/6b1a8238aa474bcabefc4546/canada-trade-and-investment-factsheet-2026-12-21.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 28,
+   "title": "White House plans tariffs hike on Canadian automobiles, parts to 35%",
+   "publisher": "CBC News",
+   "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 29,
+   "title": "Monetary Policy Report, November 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-report/2026/november/monetary-policy-report-november-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 30,
+   "title": "Market Participants Survey results, December 2026",
+   "publisher": "Bank of England",
+   "url": "https://www.bankofengland.co.uk/markets/market-intelligence/survey-results/2026/market-participants-survey-results-december-2026",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 31,
+   "title": "Bank of Canada publishes its 2027 schedule for policy interest rate announcements and other major publications",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 32,
+   "title": "Bank of Canada Governor Tiff Macklem to step down in June 2027",
+   "publisher": "Bank of Canada",
+   "url": "https://www.bankofcanada.ca/2026/11/bank-of-canada-governor-tiff-macklem-to-step-down-in-june-2027/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 33,
+   "title": "Commentary on the public sector finances: November 2026",
+   "publisher": "Office for Budget Responsibility",
+   "url": "https://obr.uk/docs/c53d5010c9f9662e6de02a1e2f6abad2/PSF_commentary_November_2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 34,
+   "title": "S&P Global reaffirms Canada's AAA long-term credit rating",
+   "publisher": "The Canadian Press via CP24",
+   "url": "https://www.cp24.com/news/canada/2026/12/15/sp-global-reaffirms-canadas-aaa-long-term-credit-rating/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 35,
+   "title": "Canadian Federal Budget 2026",
+   "publisher": "TD Economics",
+   "url": "https://economics.td.com/canadian-federal-budget?linkId=207459581",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 36,
+   "title": "United Kingdom 'AA/A-1+' ratings affirmed; outlook stable",
+   "publisher": "S&P Global Ratings",
+   "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3641386",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 37,
+   "title": "Forex, December 2026",
+   "publisher": "National Bank of Canada",
+   "url": "https://www.nbc.ca/content/dam/bnc/taux-analyses/analyse-eco/mensuel/forex.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 38,
+   "title": "Foreign Exchange Outlook, December 17, 2026",
+   "publisher": "Scotiabank Economics",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.foreign-exchange.foreign-exchange-outlook--december-17--2026-.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 39,
+   "title": "Minutes of the Federal Open Market Committee, 8-9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 40,
+   "title": "Global investors stay bullish in December despite AI fears: BofA survey",
+   "publisher": "Kitco News",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-15/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 41,
+   "title": "Forecasts for the UK economy: a comparison of independent forecasts, December 2026",
+   "publisher": "HM Treasury",
+   "url": "https://assets.publishing.service.gov.uk/media/6b224f25963d6bb841d0c88b/Forecasts_for_the_UK_Economy_-_December_2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 42,
+   "title": "FX Analysis, December 2026",
+   "publisher": "Desjardins Economic Studies",
+   "url": "https://www.desjardins.com/content/dam/pdf/en/personal/savings-investment/economic-studies/fx-analysis-december-2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 43,
+   "title": "Discount on Western Canada Select oil narrows",
+   "publisher": "Reuters via BOE Report",
+   "url": "https://boereport.com/2026/12/11/discount-on-western-canada-select-oil-narrows-4/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 44,
+   "title": "Factors Affecting Reserve Balances (H.4.1)",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/releases/h41/current/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 45,
+   "title": "Energy price cap to rise by 26% from January 2027",
+   "publisher": "Ofgem",
+   "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 46,
+   "title": "Release calendar",
+   "publisher": "Office for National Statistics",
+   "url": "https://www.ons.gov.uk/releasecalendar",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 47,
+   "title": "Canadian international merchandise trade, October 2026",
+   "publisher": "Statistics Canada",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261208/dq261208a-eng.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 48,
+   "title": "Monthly trade, 8 December 2026",
+   "publisher": "Scotiabank Economics",
+   "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.insights-and-views.monthly-trade--december-8--2026-.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 49,
+   "title": "Minister Sidhu announces Canada's ratification of the United Kingdom's CPTPP Accession Protocol",
+   "publisher": "Global Affairs Canada",
+   "url": "https://www.canada.ca/en/global-affairs/news/2026/07/minister-sidhu-announces-canadas-ratification-of-the-united-kingdoms-cptpp-accession-protocol.html",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 50,
+   "title": "Secured Overnight Financing Rate data",
+   "publisher": "Federal Reserve Bank of New York",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/8.json",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 51,
+   "title": "Summary of Economic Projections, 9 December 2026",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 52,
+   "title": "Foreign Exchange Outlook, December 2026 (PDF)",
+   "publisher": "Scotiabank Economics",
+   "url": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/foreign-exchange-outlook/fxoutlookDecember2026.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 53,
+   "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+   "publisher": "The White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 54,
+   "title": "Latest Forecast Tables, December 2026",
+   "publisher": "TD Economics",
+   "url": "https://economics.td.com/ca-forecast-tables",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 55,
+   "title": "Currency Report Card, August 2026",
+   "publisher": "RBC Capital Markets",
+   "url": "https://www.rbccm.com/assets/rbccm/docs/fx/currency-report-card.pdf",
+   "date_accessed": "2027-01-01"
+  },
+  {
+   "id": 56,
+   "title": "Trump to slap 35% tariff on Canadian cars and auto parts",
+   "publisher": "NBC News",
+   "url": "https://www.nbcnews.com/business/economy/trump-hit-canadian-cars-auto-parts-35-tariff-rcna617286",
+   "date_accessed": "2027-01-01"
+  }
+ ]
+}
